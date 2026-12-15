@@ -37,4 +37,5 @@ The project partially funded by grant "Disassembly plans that take into account 
 
 * M. Kojouharov, D. Ho, D. Rowland, R. Mykhailyshyn, L. Sentis, A. Majewicz Fey, Soft Vortex Gripper for Dexterous Manipulation using Hand-Like Robots. <i>IEEE International Conference on Robotics & Automation (ICRA)</i>, pp. 1679-1686, 2026,  DOI: [10.1109/ICRA57385.2026.11696920](https://doi.org/10.1109/ICRA57385.2026.11696920).
 * R. Mykhailyshyn, Y. Domae, K. Harada, ARTiS: An Adaptive Robotic Gripper for Enhanced Tool Manipulation in Assembly and Disassembly Applications, <i>IEEE Transactions on Automation Science and Engineering</i>, 2026, DOI: [10.1109/TASE.2026.3731571](https://doi.org/10.1109/TASE.2026.3731571).
+* R. Mykhailyshyn, R. Putra, F. Erich, K. Harada,  Y. Domae, STIFF: Sectional Three-Dimensional Interactive Fin-Ray Fingers: Design, Grasping, and Learning in Robotics, <i>The International Journal of Robotics Research</i>, Under Review.
 * M. J. DeMoor, R. Mykhailyshyn, A. Majewicz Fey, Bio-Inspired Suction Cup. In process.
