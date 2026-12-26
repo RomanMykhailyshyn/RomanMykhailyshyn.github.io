@@ -3,7 +3,7 @@ permalink: /
 title: "Roman Mykhailyshyn"
 hide_title: true
 seo_title: "Roman Mykhailyshyn - Robotics Researcher at AIST, Tokyo"
-description: "Roman Mykhailyshyn is a Senior Research Scientist at AIST, Tokyo, working on robotic grasping and manipulation, gripper design, and physical interfaces for robot learning."
+description: "Roman Mykhailyshyn, Senior Research Scientist at AIST, Tokyo: robotic grasping and manipulation, gripper design, and physical interfaces for robot learning."
 excerpt: "About me"
 author_profile: true
 redirect_from:
