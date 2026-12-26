@@ -6,10 +6,7 @@ $research-ink    : #1b2b4b;
 $research-blue   : #2f6db3;
 $research-teal   : #128287;
 $research-orange : #c5500e;
-
-/* flowing bands: from the two fields to the middle, and from there to the three cards */
-$research-bands-in  : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 60' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a' gradientUnits='userSpaceOnUse' x1='245' x2='490'%3E%3Cstop stop-color='%232f6db3' stop-opacity='0.3'/%3E%3Cstop offset='1' stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' gradientUnits='userSpaceOnUse' x1='755' x2='510'%3E%3Cstop stop-color='%23128287' stop-opacity='0.3'/%3E%3Cstop offset='1' stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23a)' d='M217 0C217 30 441 30 441 60H497C497 30 273 30 273 0z'/%3E%3Cpath fill='url(%23b)' d='M727 0C727 30 503 30 503 60H559C559 30 783 30 783 0z'/%3E%3C/svg%3E");
-$research-bands-out : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 60' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a' gradientUnits='userSpaceOnUse' x1='470' x2='160'%3E%3Cstop stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3Cstop offset='1' stop-color='%232f6db3' stop-opacity='0.5'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' gradientUnits='userSpaceOnUse' x1='0' x2='0' y1='0' y2='60'%3E%3Cstop stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3Cstop offset='1' stop-color='%23128287' stop-opacity='0.5'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' gradientUnits='userSpaceOnUse' x1='530' x2='840'%3E%3Cstop stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3Cstop offset='1' stop-color='%23e0691f' stop-opacity='0.55'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23a)' d='M410 0C410 30 133 30 133 60H189C189 30 466 30 466 0z'/%3E%3Cpath fill='url(%23c)' d='M534 0C534 30 811 30 811 60H867C867 30 590 30 590 0z'/%3E%3Cpath fill='url(%23b)' d='M472 0C472 30 472 30 472 60H528C528 30 528 30 528 0z'/%3E%3C/svg%3E");
+$research-line   : #a5b5cc;
 
 /* places of the devices in the drawings: left, top, width, height */
 $research-places-fields: (
@@ -412,7 +409,7 @@ $research-shapes: (
   text-align: center;
 }
 
-/* Wide enough for the whole diagram with its flowing bands */
+/* Wide enough for the whole diagram with its connecting lines */
 @container (min-width: 540px) {
   .research .research__hint {
     position: absolute;
@@ -443,7 +440,7 @@ $research-shapes: (
     grid-area: auto;
     position: absolute;
     top: 100%;
-    padding-top: 0.75em;
+    padding-top: 0.6em;
 
     span:nth-child(3)::before {
       content: "\A";
@@ -453,18 +450,64 @@ $research-shapes: (
   }
 
   .research__field--mechanics .research__gives {
-    right: 58%;
+    right: 50%;
+    padding-right: 1em;
     text-align: right;
   }
 
   .research__field--robotics .research__gives {
-    left: 58%;
+    left: 50%;
+    padding-left: 1em;
+  }
+
+  /* Thin lines from the two fields to the middle, and from there to the three cards */
+  .research__field::after,
+  .research__hub::after,
+  .research__thrust::before {
+    content: "";
+    position: absolute;
+    box-sizing: border-box;
+    border: 0 solid $research-line;
+  }
+
+  .research__field::after {
+    top: 100%;
+    width: 52.05%;
+    height: 3.6em;
+    border-bottom-width: 2px;
+  }
+
+  .research__field--mechanics::after {
+    left: 50%;
+    border-left-width: 2px;
+    border-bottom-left-radius: 1em;
+  }
+
+  .research__field--robotics::after {
+    right: 50%;
+    border-right-width: 2px;
+    border-bottom-right-radius: 1em;
   }
 
   .research__hub {
-    height: 9.4em;
+    position: relative;
+    align-items: flex-start;
+    height: 7.8em;
     padding: 0;
-    background: $research-bands-in 0 0 / 100% 3.5em no-repeat, $research-bands-out 0 100% / 100% 3.5em no-repeat;
+
+    &::after {
+      top: 3.6em;
+      bottom: 1.7em;
+      left: 50%;
+      margin-left: -1px;
+      border-left-width: 2px;
+    }
+
+    span {
+      position: relative;
+      z-index: 1;
+      margin-top: 2.35em; /* its middle is where the lines from the fields arrive */
+    }
   }
 
   .research__thrusts {
@@ -477,6 +520,46 @@ $research-shapes: (
     grid-row: span 4;
     grid-template-rows: subgrid;
     align-content: start;
+
+    &::before {
+      bottom: calc(100% + 0.3em);
+      height: 1.4em;
+      border-top-width: 2px;
+    }
+
+    /* arrow head at the end of the line */
+    &::after {
+      content: "";
+      position: absolute;
+      top: -0.5em;
+      left: calc(50% - 0.43em);
+      width: 0.86em;
+      height: 0.55em;
+      background: var(--research-color);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+    }
+  }
+
+  .research__thrust--grasping::before {
+    left: 50%;
+    width: calc(106.25% + 1px);
+    margin-left: -1px;
+    border-left-width: 2px;
+    border-top-left-radius: 1em;
+  }
+
+  .research__thrust--tactile::before {
+    left: 50%;
+    margin-left: -1px;
+    border-left-width: 2px;
+  }
+
+  .research__thrust--interfaces::before {
+    right: 50%;
+    width: calc(106.25% + 1px);
+    margin-right: -1px;
+    border-right-width: 2px;
+    border-top-right-radius: 1em;
   }
 
   .research__thrust--tactile h4 {
