@@ -10,7 +10,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-[<img src='/images/AIST.jpg' alt='AIST' width='140'>](https://www.aist.go.jp/index_en.html) [<img src='/images/Osaka_University_Logo.png' alt='The University of Osaka' width='140'>](https://www.osaka-u.ac.jp/en) [<img src='/images/UT.png' alt='The University of Texas at Austin' width='140'>](https://www.utexas.edu/) [<img src='/images/tntu.png' alt='Ternopil Ivan Puluj National Technical University' width='55'>](https://tntu.edu.ua/?p=uk/main) [<img src='/images/wpi.png' alt='Worcester Polytechnic Institute' width='140'>](https://www.wpi.edu/) [<img src='/images/auk.png' alt='American University Kyiv' width='140'>](https://auk.edu.ua//en/)
+[<img src='/images/AIST.webp' alt='AIST' width='140' height='40'>](https://www.aist.go.jp/index_en.html) [<img src='/images/Osaka_University_Logo.webp' alt='The University of Osaka' width='140' height='33'>](https://www.osaka-u.ac.jp/en) [<img src='/images/UT.webp' alt='The University of Texas at Austin' width='140' height='44'>](https://www.utexas.edu/) [<img src='/images/tntu.webp' alt='Ternopil Ivan Puluj National Technical University' width='55' height='56'>](https://tntu.edu.ua/?p=uk/main) [<img src='/images/wpi.webp' alt='Worcester Polytechnic Institute' width='140' height='65'>](https://www.wpi.edu/) [<img src='/images/auk.webp' alt='American University Kyiv' width='140' height='74'>](https://auk.edu.ua//en/)
 {: .logo-row}
 
 Dr. Roman Mykhailyshyn is a Senior Research Scientist at the [Embodied AI Research Team](https://eart.airc.aist.go.jp/en/), National Institute of Advanced Industrial Science and Technology ([AIST](https://www.aist.go.jp/index_en.html)), Tokyo, Japan. Also, from 2023, Dr. Mykhailyshyn is an Adjunct Professor at the EPAM School of Digital Technologies, [American University Kyiv](https://auk.edu.ua/en/) (Powered by Arizona State University).
@@ -25,10 +25,10 @@ Dr. Mykhailyshyn is an author of more than 30 articles, published in leading sch
 
 ### Membership
 {: .section-heading}
-[<img src='/images/IEEE_logo.png' alt='IEEE' width='100'>](https://www.ieee.org/)   [<img src='/images/IEEE-Ukraine.png' alt='IEEE Ukraine Section' width='180'>](https://ieee.org.ua/)   [<img src='/images/IEEE_RAS.png' alt='IEEE Robotics and Automation Society' width='150'>](https://www.ieee-ras.org/)   [<img src='/images/SICE.png' alt='The Society of Instrument and Control Engineers (SICE)' width='120'>](https://www.sice.jp/english/)
+[<img src='/images/IEEE_logo.webp' alt='IEEE' width='100' height='56'>](https://www.ieee.org/)   [<img src='/images/IEEE-Ukraine.webp' alt='IEEE Ukraine Section' width='180' height='64'>](https://ieee.org.ua/)   [<img src='/images/IEEE_RAS.webp' alt='IEEE Robotics and Automation Society' width='150' height='55'>](https://www.ieee-ras.org/)   [<img src='/images/SICE.png' alt='The Society of Instrument and Control Engineers (SICE)' width='120' height='29'>](https://www.sice.jp/english/)
 {: .logo-row .logo-row--left}
 
 ### Alumni
 {: .section-heading}
-[<img src='/images/HoE.png' alt='House of Europe' width='70'>](https://houseofeurope.org.ua/en/alumni-community)   [<img src='/images/fulbright-logo.png' alt='Fulbright' width='200'>](https://fulbrightscholars.org/) [<img src='/images/logo_SAIA.png' alt='SAIA' width='80'>](https://www.saia.sk/en/) [<img src='/images/Erasmus-Logo.jpg' alt='Erasmus+' width='90'>](https://erasmus-plus.ec.europa.eu/)
+[<img src='/images/HoE.webp' alt='House of Europe' width='70' height='46'>](https://houseofeurope.org.ua/en/alumni-community)   [<img src='/images/fulbright-logo.webp' alt='Fulbright' width='200' height='38'>](https://fulbrightscholars.org/) [<img src='/images/logo_SAIA.png' alt='SAIA' width='80' height='43'>](https://www.saia.sk/en/) [<img src='/images/Erasmus-Logo.webp' alt='Erasmus+' width='90' height='48'>](https://erasmus-plus.ec.europa.eu/)
 {: .logo-row .logo-row--left}

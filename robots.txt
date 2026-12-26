@@ -1,0 +1,2 @@
+Sitemap: https://romanmykhailyshyn.github.io/sitemap.xml
+Sitemap: https://romanmykhailyshyn.github.io/artis/sitemap.xml

@@ -1,0 +1,5 @@
+{% comment %}
+  Pictures and videos further down the page load only when the reader gets near them; the first picture loads at once.
+  Use: include lazy-media.html html=content
+{% endcomment %}
+{% assign media_html = include.html | replace: '<img ', '<img loading="lazy" ' | replace_first: '<img loading="lazy" ', '<img ' | replace: '<iframe ', '<iframe loading="lazy" ' %}{{ media_html }}

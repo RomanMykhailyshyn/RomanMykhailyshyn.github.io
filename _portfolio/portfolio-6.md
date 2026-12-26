@@ -1,7 +1,8 @@
 ---
 title: "Optimization of Design Parameters of Contactless Jet Gripping Devices of Industrial Robots"
-excerpt: "<br/><img src='/images/proj_5.jpg' alt='Airflow simulations and a smoke test of a Bernoulli gripper, followed by the robot cell used for the experiments'>"
+excerpt: "<br/><img src='/images/proj_5.jpg' alt='Airflow simulations and a smoke test of a Bernoulli gripper, followed by the robot cell used for the experiments' width='1600' height='501'>"
 collection: portfolio
+share_image: share/portfolio-6.jpg
 description: "Design optimization of contactless Bernoulli and jet grippers for fragile, hot or easily deformed objects."
 ---
 ## Description

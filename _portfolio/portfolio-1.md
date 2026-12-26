@@ -1,7 +1,8 @@
 ---
 title: "Grasping and Manipulation Deformable Objects"
-excerpt: "<br/><img src='/images/proj_1.jpg' alt='Jet gripper on a robot arm: airflow made visible with smoke, force test stand, and a fabric strip being grasped and lifted'>"
+excerpt: "<br/><img src='/images/proj_1.jpg' alt='Jet gripper on a robot arm: airflow made visible with smoke, force test stand, and a fabric strip being grasped and lifted' width='1600' height='652'>"
 collection: portfolio
+share_image: share/portfolio-1.jpg
 description: "Grippers and manipulation methods that let robots grasp textiles and other deformable, porous materials, including jet and Bernoulli grippers."
 ---
 ## Description
@@ -26,21 +27,21 @@ This project was supported in part by the U.S. Department of State (DOS), Bureau
 |    |           | of friction | [g/cm*cm] | [mm]        |                                             |
 |    |           | with GD     |           |             |                                             |
 | -- | ------    | ------      | ------    | ------      | ------------------------------------------- |
-| 0  | Linen     | 0.32        | 0.0181    | 0.23        | <br/><img src='/images/0.jpg' alt='Linen under the microscope at x20 and x150 magnification'>              |
+| 0  | Linen     | 0.32        | 0.0181    | 0.23        | <br/><a href='/images/0.jpg'><img src='/images/small/0.jpg' alt='Linen under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
 | 1  | Film      | 0.19        | 0.0047    | 0.05        |                                             |
-| 2  | Woven     | 0.40        | 0.0175    | 0.27        | <br/><img src='/images/2.jpg' alt='Woven fabric under the microscope at x20 and x150 magnification'>              |
-| 3  | Flannel   | 0.37        | 0.0102    | 0.13        | <br/><img src='/images/3.jpg' alt='Flannel under the microscope at x20 and x150 magnification'>              |
-| 4  | Polyester | 0.29        | 0.0072    | 0.12        | <br/><img src='/images/4.jpg' alt='Polyester, material 4, under the microscope at x20 and x150 magnification'>              |
-| 5  | Stretch   | 0.33        | 0.0124    | 0.26        | <br/><img src='/images/5.jpg' alt='Stretch fabric under the microscope at x20 and x150 magnification'>              |
-| 6  | Polyester | 0.34        | 0.0154    | 0.22        | <br/><img src='/images/6.jpg' alt='Polyester, material 6, under the microscope at x20 and x150 magnification'>              |
-| 7  | Satin     | 0.39        | 0.0165    | 0.41        | <br/><img src='/images/7.jpg' alt='Satin under the microscope at x20 and x150 magnification'>              |
-| 8  | Satin (100% Polyester)                             | 0.21       | 0.008   | 0.15    | <br/><img src='/images/8.jpg' alt='Polyester satin under the microscope at x20 and x150 magnification'>              |
-| 9  | Poly Cotton (65% Polyester/ 35% Cotton)            | 0.39      | 0.01    | 0.19    | <br/><img src='/images/9.jpg' alt='Poly cotton under the microscope at x20 and x150 magnification'>              |
-| 10 | Cotton (80% Polyester/ 20% Cotton)                 | 0.49      | 0.012   | 0.2     | <br/><img src='/images/10.jpg' alt='Cotton with 80% polyester under the microscope at x20 and x150 magnification'>             |
-| 11 | 600Denier Cordura Outdoor Canvas Waterproof Fabric | 0.57      | 0.031    | 0.4    | <br/><img src='/images/11.jpg' alt='Cordura 600 denier canvas under the microscope at x20 and x150 magnification'>             |
-| 12 | Thin (5 oz per sq. yard) Denim Cotton (100%)           | 0.5        | 0.014    | 0.28        | <br/><img src='/images/12.jpg' alt='Thin cotton denim under the microscope at x20 and x150 magnification'>             |
-| 13 | Heavyweight (10 oz per sq. yard) Denim Natural Cotton (100%)   | 0.44        | 0.031    | 0.62        | <br/><img src='/images/13.jpg' alt='Heavyweight natural cotton denim under the microscope at x20 and x150 magnification'>             |
-| 14 | Heavyweight (11 oz. per sq. yard) Denim Cotton (100%)  | 0.35        | 0.036    | 0.74        | <br/><img src='/images/14.jpg' alt='Heavyweight blue cotton denim under the microscope at x20 and x150 magnification'>             |
+| 2  | Woven     | 0.40        | 0.0175    | 0.27        | <br/><a href='/images/2.jpg'><img src='/images/small/2.jpg' alt='Woven fabric under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 3  | Flannel   | 0.37        | 0.0102    | 0.13        | <br/><a href='/images/3.jpg'><img src='/images/small/3.jpg' alt='Flannel under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 4  | Polyester | 0.29        | 0.0072    | 0.12        | <br/><a href='/images/4.jpg'><img src='/images/small/4.jpg' alt='Polyester, material 4, under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 5  | Stretch   | 0.33        | 0.0124    | 0.26        | <br/><a href='/images/5.jpg'><img src='/images/small/5.jpg' alt='Stretch fabric under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 6  | Polyester | 0.34        | 0.0154    | 0.22        | <br/><a href='/images/6.jpg'><img src='/images/small/6.jpg' alt='Polyester, material 6, under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 7  | Satin     | 0.39        | 0.0165    | 0.41        | <br/><a href='/images/7.jpg'><img src='/images/small/7.jpg' alt='Satin under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 8  | Satin (100% Polyester)                             | 0.21       | 0.008   | 0.15    | <br/><a href='/images/8.jpg'><img src='/images/small/8.jpg' alt='Polyester satin under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 9  | Poly Cotton (65% Polyester/ 35% Cotton)            | 0.39      | 0.01    | 0.19    | <br/><a href='/images/9.jpg'><img src='/images/small/9.jpg' alt='Poly cotton under the microscope at x20 and x150 magnification' width='1600' height='626'></a>              |
+| 10 | Cotton (80% Polyester/ 20% Cotton)                 | 0.49      | 0.012   | 0.2     | <br/><a href='/images/10.jpg'><img src='/images/small/10.jpg' alt='Cotton with 80% polyester under the microscope at x20 and x150 magnification' width='1600' height='626'></a>             |
+| 11 | 600Denier Cordura Outdoor Canvas Waterproof Fabric | 0.57      | 0.031    | 0.4    | <br/><a href='/images/11.jpg'><img src='/images/small/11.jpg' alt='Cordura 600 denier canvas under the microscope at x20 and x150 magnification' width='1600' height='626'></a>             |
+| 12 | Thin (5 oz per sq. yard) Denim Cotton (100%)           | 0.5        | 0.014    | 0.28        | <br/><a href='/images/12.jpg'><img src='/images/small/12.jpg' alt='Thin cotton denim under the microscope at x20 and x150 magnification' width='1600' height='626'></a>             |
+| 13 | Heavyweight (10 oz per sq. yard) Denim Natural Cotton (100%)   | 0.44        | 0.031    | 0.62        | <br/><a href='/images/13.jpg'><img src='/images/small/13.jpg' alt='Heavyweight natural cotton denim under the microscope at x20 and x150 magnification' width='1600' height='626'></a>             |
+| 14 | Heavyweight (11 oz. per sq. yard) Denim Cotton (100%)  | 0.35        | 0.036    | 0.74        | <br/><a href='/images/14.jpg'><img src='/images/small/14.jpg' alt='Heavyweight blue cotton denim under the microscope at x20 and x150 magnification' width='1600' height='626'></a>             |
 | -  | -         | -           | -         | -           | -                                           |
 
 ### Surface cover from which the object is grasping
@@ -52,7 +53,7 @@ This project was supported in part by the U.S. Department of State (DOS), Bureau
 | -  | -                                               | -     | -    | -    | -    | -    |
 
 ### Multipurpose Neoprene
-<br/><img src='/images/cert.jpg' alt='Manufacturer certificate for the neoprene sheet with hardness, tensile strength and temperature range' width='300'> 
+<br/><img src='/images/cert.jpg' alt='Manufacturer certificate for the neoprene sheet with hardness, tensile strength and temperature range' width='300' height='370'> 
 
 ## Results
 
@@ -87,4 +88,4 @@ This project was supported in part by the U.S. Department of State (DOS), Bureau
 
 ## Awards
 * Scientific Photography “Smoked air-flow of modified Bernoulli-based gripper for grasping textile materials” was selected as a finalist in the [Wiki Science Competition 2025](https://commons.wikimedia.org/wiki/Commons:Wiki_Science_Competition_2025/Winners/Image_sets):
-<br/><img src='/images/Jet_gripper_air-flow.jpg' alt='Smoke showing the air jet of a modified Bernoulli gripper in three photos, each with a different flow direction' width='300'>
+<br/><img src='/images/Jet_gripper_air-flow.jpg' alt='Smoke showing the air jet of a modified Bernoulli gripper in three photos, each with a different flow direction' width='300' height='471'>

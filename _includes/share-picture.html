@@ -1,0 +1,21 @@
+{% comment %}
+  The picture that LinkedIn, Facebook and other sites show when this page is shared. Result: seo_image. The first of:
+  1. share_image in the settings of the page: a file in /images/, best 1200 x 630 pixels
+  2. the first picture on the page (posts and talks)
+  3. the picture of the project to which the paper or talk belongs
+  4. the portrait (og_image in _config.yml)
+{% endcomment %}
+{% assign seo_image = page.share_image %}
+{% if seo_image == nil and page.collection == "posts" or seo_image == nil and page.collection == "talks" %}
+  {% assign picture_parts = page.content | replace: "'", '"' | split: 'src="/images/' %}
+  {% if picture_parts.size > 1 %}
+    {% assign seo_image = picture_parts[1] | split: '"' | first %}
+  {% endif %}
+{% endif %}
+{% if seo_image == nil and page.collection == "publications" or seo_image == nil and page.collection == "talks" %}
+  {% include related-project.html paper=page %}
+  {% assign seo_image = related_project.share_image %}
+{% endif %}
+{% if seo_image == nil %}
+  {% assign seo_image = site.og_image %}
+{% endif %}

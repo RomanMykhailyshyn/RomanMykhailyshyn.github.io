@@ -7,7 +7,7 @@ venue: "Robotics Engineering Colloquium Series, Department of Robotics Engineeri
 date: 2021-10-29
 location: "Worcester MA, USA"
 ---
-<br/><img src='/images/wpi_col.jpg' alt='Roman Mykhailyshyn and the lecture hall during the colloquium talk at Worcester Polytechnic Institute' width='500'>
+<br/><img src='/images/wpi_col.jpg' alt='Roman Mykhailyshyn and the lecture hall during the colloquium talk at Worcester Polytechnic Institute' width='500' height='398'>
 <br />
 [More information here](https://www.wpi.edu/news/calendar/events/rbe-colloquium-series-dr-roman-mykhailyshyn-bernoulli-grippers-manipulating)
 

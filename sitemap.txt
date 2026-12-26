@@ -1,0 +1,20 @@
+---
+layout: null
+sitemap: false
+---
+{% comment %} The same pages as in sitemap.xml, one address per line: a second format that Google also reads {% endcomment %}
+{%- assign listed = "" | split: "" -%}
+{%- for collection in site.collections -%}
+  {%- if collection.output -%}
+    {%- for doc in collection.docs -%}
+      {%- unless doc.sitemap == false or doc.robots contains "noindex" -%}
+{{ doc.url | replace: "/index.html", "/" | absolute_url }}
+{% endunless -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- for doc in site.html_pages -%}
+  {%- unless doc.sitemap == false or doc.url == "/404.html" or doc.robots contains "noindex" or doc.redirect -%}
+{{ doc.url | replace: "/index.html", "/" | absolute_url }}
+{% endunless -%}
+{%- endfor -%}

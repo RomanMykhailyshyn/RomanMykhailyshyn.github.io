@@ -1,7 +1,8 @@
 ---
 title: "Bio-Inspired Grasping Systems"
-excerpt: "<br/><img src='/images/proj_2_1.jpg' alt='How nature inspires grippers: a human hand closing around tools, and a clingfish suction disc copied with 3D printing for a robot arm'>"
+excerpt: "<br/><img src='/images/proj_2_1.jpg' alt='How nature inspires grippers: a human hand closing around tools, and a clingfish suction disc copied with 3D printing for a robot arm' width='1600' height='750'>"
 collection: portfolio
+share_image: share/portfolio-2.jpg
 description: "Bio-inspired robotic grippers for assembly, disassembly and tool manipulation, including the ARTiS adaptive gripper."
 ---
 ## Description
@@ -22,11 +23,11 @@ The project partially funded by grant "Disassembly plans that take into account 
 ## Projects
 
 * [Soft Vortex Gripper for Dexterous Manipulation using Hand-Like Robots](https://doi.org/10.1109/ICRA57385.2026.11696920)
-    <br/><img src='/images/hand_f.jpg' alt='Vortex airflow in robot fingertips adds adhesion, so the hand can pick up a single card and pull out a Jenga block' width='600'><br />
+    <br/><img src='/images/hand_f.jpg' alt='Vortex airflow in robot fingertips adds adhesion, so the hand can pick up a single card and pull out a Jenga block' width='600' height='200'><br />
 * [ARTiS: Adaptive Robotic Gripper for Enhanced Tool Manipulation in Assembly and Disassembly Applications](https://romanmykhailyshyn.github.io/artis/)
-    <br/><img src='/images/ARTiS_w.jpg' alt='Human hand grasping a hammer and a screwdriver, next to the ARTiS gripper holding a screwdriver with its jamming palm and adaptive fingertips' width='600'><br />
+    <br/><img src='/images/ARTiS_w.jpg' alt='Human hand grasping a hammer and a screwdriver, next to the ARTiS gripper holding a screwdriver with its jamming palm and adaptive fingertips' width='600' height='326'><br />
 * [STIFF: Sectional Three-Dimensional Interactive Fin-Ray Fingers: Design, Grasping, and Learning in Robotics](https://romanmykhailyshyn.github.io/stiff/)
-    <br/><img src='/images/Orange_1.jpg' alt='STIFF gripper with black and orange fin-ray fingers bending around a round orange object' width='300'><br />
+    <br/><img src='/images/Orange_1.jpg' alt='STIFF gripper with black and orange fin-ray fingers bending around a round orange object' width='300' height='300'><br />
 * Bio-inspiration of clingfish suction cups using PolyJet 3D printing technology.
 
 ## Results Presentation

@@ -1,0 +1,159 @@
+{% comment %}
+  Who the person is and what the page is about, in the format that search engines read (schema.org, JSON-LD).
+  Everything here is also written on the visible pages. Used by seo.html, which sets seo_title, seo_description and seo_image.
+{% endcomment %}
+{% assign home_url = "/" | absolute_url %}
+{% assign page_url = page.url | replace: "/index.html", "/" | absolute_url %}
+{% assign person_id = home_url | append: "#person" %}
+{% assign site_id = home_url | append: "#website" %}
+{% assign plain_title = page.title | default: site.title | markdownify | strip_html | strip_newlines | strip | replace: "&amp;", "&" %}
+
+{% assign section_title = "" %}
+{% assign section_url = "" %}
+{% case page.collection %}
+  {% when "publications" %}
+    {% assign section_title = "Publications" %}
+    {% assign section_url = "/publications/" %}
+  {% when "talks" %}
+    {% assign section_title = "Talks" %}
+    {% assign section_url = "/talks/" %}
+  {% when "teaching" %}
+    {% assign section_title = "Teaching" %}
+    {% assign section_url = "/teaching/" %}
+  {% when "portfolio" %}
+    {% assign section_title = "Projects" %}
+    {% assign section_url = "/portfolio/" %}
+  {% when "posts" %}
+    {% assign section_title = "Posts" %}
+    {% assign section_url = "/year-archive/" %}
+{% endcase %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {% if page.url == "/" %}
+    {
+      "@type": "WebSite",
+      "@id": {{ site_id | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "en",
+      "publisher": { "@id": {{ person_id | jsonify }} }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": {{ home_url | append: "#webpage" | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "name": {{ page.seo_title | default: site.title | jsonify }},
+      "isPartOf": { "@id": {{ site_id | jsonify }} },
+      "mainEntity": { "@id": {{ person_id | jsonify }} }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.name | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "image": {{ site.og_image | prepend: "/images/" | absolute_url | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "jobTitle": "Senior Research Scientist",
+      "affiliation": [
+        {
+          "@type": "ResearchOrganization",
+          "name": "National Institute of Advanced Industrial Science and Technology (AIST)",
+          "url": "https://www.aist.go.jp/index_en.html",
+          "department": {
+            "@type": "Organization",
+            "name": "Embodied AI Research Team (EART)",
+            "url": "https://eart.airc.aist.go.jp/en/"
+          }
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "American University Kyiv"
+        }
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Ternopil Ivan Puluj National Technical University"
+      },
+      "memberOf": [
+        { "@type": "Organization", "name": "Institute of Electrical and Electronics Engineers (IEEE)" },
+        { "@type": "Organization", "name": "IEEE Robotics and Automation Society" },
+        { "@type": "Organization", "name": "The Society of Instrument and Control Engineers (SICE)" }
+      ],
+      "knowsAbout": ["Robotics", "Robotic grasping and manipulation", "Design of gripping devices", "Bernoulli grippers", "Robot learning", "Modeling of physical systems", "Additive manufacturing"],
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+    {% else %}
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.name | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "sameAs": {{ site.social.links | jsonify }}
+    },
+    {% if page.collection == "publications" %}
+    {% include publication-parts.html paper=page %}
+    {% if page.authors %}
+      {% assign names = page.authors %}
+    {% else %}
+      {% assign names = authors | replace: " and ", "," | replace: "&", "," | split: "," %}
+    {% endif %}
+    {
+      "@type": "ScholarlyArticle",
+      "@id": {{ page_url | append: "#paper" | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "headline": {{ plain_title | jsonify }},
+      "name": {{ plain_title | jsonify }},
+      "datePublished": {{ page.date | date: "%Y" | jsonify }},
+      {% if doi != "" %}
+      "sameAs": {{ doi_url | jsonify }},
+      "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ doi | jsonify }} },
+      {% endif %}
+      "isPartOf": { "@type": "{% if page.venue contains "Lecture Notes" %}BookSeries{% else %}Periodical{% endif %}", "name": {{ page.venue | strip | jsonify }} },
+      "author": [
+        {% for name in names %}
+          {% assign author = name | strip %}
+          {% assign last_char = author | slice: -1 %}
+          {% if last_char == "." %}
+            {% assign length = author | size | minus: 1 %}
+            {% assign author = author | slice: 0, length %}
+          {% endif %}
+          {% if author == "Roman Mykhailyshyn" or author == "R. Mykhailyshyn" or author == "Mykhailyshyn Roman" or author == "Mykhailyshyn R" %}
+        { "@id": {{ person_id | jsonify }} }{% unless forloop.last %},{% endunless %}
+          {% elsif author != "" %}
+        { "@type": "Person", "name": {{ author | jsonify }} }{% unless forloop.last %},{% endunless %}
+          {% endif %}
+        {% endfor %}
+      ]
+    },
+    {% elsif page.collection == "posts" %}
+    {
+      "@type": "BlogPosting",
+      "@id": {{ page_url | append: "#post" | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "headline": {{ plain_title | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "image": {{ seo_image | jsonify }},
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ person_id | jsonify }} }
+    },
+    {% endif %}
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ site.title | jsonify }}, "item": {{ home_url | jsonify }} },
+        {% if section_url != "" %}
+        { "@type": "ListItem", "position": 2, "name": {{ section_title | jsonify }}, "item": {{ section_url | absolute_url | jsonify }} },
+        { "@type": "ListItem", "position": 3, "name": {{ plain_title | jsonify }}, "item": {{ page_url | jsonify }} }
+        {% else %}
+        { "@type": "ListItem", "position": 2, "name": {{ plain_title | jsonify }}, "item": {{ page_url | jsonify }} }
+        {% endif %}
+      ]
+    }
+    {% endif %}
+  ]
+}
+</script>

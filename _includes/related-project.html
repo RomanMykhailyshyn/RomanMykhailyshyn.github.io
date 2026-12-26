@@ -1,0 +1,33 @@
+{% comment %}
+  Finds the project page that lists this paper or talk, by its DOI or its title. Result: related_project (empty if there is none).
+  Use: include related-project.html paper=page
+{% endcomment %}
+{% assign related_project = nil %}
+{% assign paper_text = include.paper.citation | append: " " | append: include.paper.content | downcase | replace: '"', " " | replace: "'", " " | replace: "<", " " | replace: ")", " " | replace: "]", " " %}
+{% assign paper_doi = "" %}
+{% if paper_text contains "10." and paper_text contains "doi" %}
+  {% assign doi_words = paper_text | replace: "doi.org/", " " | replace: "doi:", " " | replace: "[", " " | split: " " %}
+  {% for word in doi_words %}
+    {% assign word_start = word | slice: 0, 3 %}
+    {% if word_start == "10." and word contains "/" %}
+      {% assign paper_doi = word %}
+      {% assign last_char = paper_doi | slice: -1 %}
+      {% if last_char == "." or last_char == "," %}
+        {% assign length = paper_doi | size | minus: 1 %}
+        {% assign paper_doi = paper_doi | slice: 0, length %}
+      {% endif %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% assign paper_title = include.paper.title | strip | downcase %}
+{% for project in site.portfolio %}
+  {% assign project_text = project.content | downcase %}
+  {% if project_text contains paper_title %}
+    {% assign related_project = project %}
+    {% break %}
+  {% elsif paper_doi != "" and project_text contains paper_doi %}
+    {% assign related_project = project %}
+    {% break %}
+  {% endif %}
+{% endfor %}

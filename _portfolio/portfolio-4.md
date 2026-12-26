@@ -1,7 +1,8 @@
 ---
 title: "Robotic Grasping and Manipulation Soft Tissues in Medical Applications"
-excerpt: "<br/><img src='/images/p2_2.jpg' alt='Tissue marks left by two mechanical grippers, adhesions between organs, and a vortex gripper lifting an intestine model'>"
+excerpt: "<br/><img src='/images/p2_2.jpg' alt='Tissue marks left by two mechanical grippers, adhesions between organs, and a vortex gripper lifting an intestine model' width='1600' height='514'>"
 collection: portfolio
+share_image: share/portfolio-4.jpg
 description: "Pneumatic vortex grippers for low-contact handling of delicate soft tissue in medical robotics, with open datasets."
 ---
 ## Description
@@ -28,8 +29,8 @@ The first step is the development of a low-contact gripper that would be able gr
 
  | Grasping | Grasping | Grasping |
  | :---: | :---: | :---: |
- | <br/><img src='/images/vortex/1_1.jpg' alt='Vortex gripper holding a yellow ball with small spikes' width='140'> | <br/><img src='/images/vortex/2.jpg' alt='Vortex gripper holding an orange ball with dents' width='140'>    | <br/><img src='/images/vortex/3_1.jpg' alt='Vortex gripper holding a green ball with ridges' width='140'>  |
- | <br/><img src='/images/vortex/4_2.jpg' alt='Vortex gripper holding a purple ball with round bumps' width='140'> | <br/><img src='/images/vortex/5_2.jpg' alt='Vortex gripper holding a blue ball with deep grooves' width='140'>  | <br/><img src='/images/vortex/6_1.jpg' alt='Vortex gripper holding a pink ball with long knobs' width='140'>  |
+ | <br/><img src='/images/vortex/1_1.jpg' alt='Vortex gripper holding a yellow ball with small spikes' width='140' height='161'> | <br/><img src='/images/vortex/2.jpg' alt='Vortex gripper holding an orange ball with dents' width='140' height='161'>    | <br/><img src='/images/vortex/3_1.jpg' alt='Vortex gripper holding a green ball with ridges' width='140' height='161'>  |
+ | <br/><img src='/images/vortex/4_2.jpg' alt='Vortex gripper holding a purple ball with round bumps' width='140' height='161'> | <br/><img src='/images/vortex/5_2.jpg' alt='Vortex gripper holding a blue ball with deep grooves' width='140' height='161'>  | <br/><img src='/images/vortex/6_1.jpg' alt='Vortex gripper holding a pink ball with long knobs' width='140' height='161'>  |
  | - | - | - |
 
 <iframe src="/files/Investigating_a_Fluidic_Vortex_Grasping_Mechanism_for_Complex_Objects_and_Bio-Inspired_Tissue.pdf" width="100%" height="600px">

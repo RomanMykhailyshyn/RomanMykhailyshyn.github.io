@@ -1,7 +1,8 @@
 ---
 title: "Physical Interfaces for Robot Learning"
-excerpt: "<br/><img src='/images/proj_3_in.jpg' alt='Two-arm robot workspace with cameras for imitation learning, and a snail-inspired gripper with fin-ray fingers'>"
+excerpt: "<br/><img src='/images/proj_3_in.jpg' alt='Two-arm robot workspace with cameras for imitation learning, and a snail-inspired gripper with fin-ray fingers' width='1600' height='670'>"
 collection: portfolio
+share_image: share/portfolio-3.jpg
 description: "Co-designing adaptive grippers, tactile sensing, teleoperation and learning algorithms as physical interfaces for robot learning."
 ---
 ## Description
