@@ -50,7 +50,7 @@ atom_feed:
   path                   : # blank (default) uses feed.xml
 
 # SEO Related
-google_site_verification :
+google_site_verification : "Cpct-oT9h3uyAC9X7YROs6lxSCjHudMxc0cqFeaX1tY"
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
@@ -195,6 +195,11 @@ collections:
 
 # Defaults
 defaults:
+  # Google Search Console file: published, but not listed in sitemap.xml
+  - scope:
+      path: "google135beec7d677e5b2.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
