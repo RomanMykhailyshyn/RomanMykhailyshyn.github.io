@@ -19,7 +19,7 @@ This project was supported by the research work VK55-16 "Development of models f
 
 ## Results Presentation
 
-* R. Mykhailyshyn, V. Savkiv, I. Diahovchenko, F. Duchon, R. Trembach (2019). “Research of Energy Efficiency of Manipulation of Dimensional Objects With the Use of Pneumatic Gripping Devices.” IEEE 2nd Ukraine Conference on Electrical and Computer Engineering UKRCON-2019. 527 – 532. doi: 10.1109/UKRCON.2019.8879957.
+* R. Mykhailyshyn, V. Savkiv, F. Duchon, R. Trembach, I. Diahovchenko (2019). “Research of Energy Efficiency of Manipulation of Dimensional Objects With the Use of Pneumatic Gripping Devices.” IEEE 2nd Ukraine Conference on Electrical and Computer Engineering UKRCON-2019. 527 – 532. doi: 10.1109/UKRCON.2019.8879957.
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, P. Maruschak, O. Prentkovskis, (2018). “Substantiation of Bernoulli Grippers Parameters at Non-Contact Transportation of Objects with a Displaced Center of Mass.” 22nd International Scientific Conference Transport Means. 1370 – 1375. Download the paper.
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, V. Koloskov, I. Diahovchenko, (2018). “Investigation of the energy consumption on performance of handling operations taking into account parameters of the grasping system.” IEEE 3rd International Conference on Intelligent Energy and Power Systems (IEPS). 295 – 300. doi: 10.1109/IEPS.2018.8559586.
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, V. Koloskov, I. Diahovchenko, (2018). “Analysis of frontal resistance force influence during manipulation of dimensional objects.” IEEE 3rd International Conference on Intelligent Energy and Power Systems (IEPS). 301 – 305. doi: 10.1109/IEPS.2018.8559527.

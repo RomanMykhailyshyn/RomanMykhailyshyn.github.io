@@ -18,10 +18,10 @@ This project was supported by the grant of the State Fund For Fundamental Resear
 
 ## Results Presentation
 
-* R. Mykhailyshyn, V. Savkiv, F. Duchon, V. Medvid, V. Piscio, I. Diahovchenko, Investigation of the Accuracy of the Base of the Object of Manipulation of Bernoulli Gripping Devices. 2021. IEEE 3rd Ukrainian Conference on Electrical and Computer Engineering. pp. 421-425.
+* V. Savkiv, R. Mykhailyshyn, F. Duchon, V. Piscio, V. Medvid, I. Diahovchenko, Investigation of the Accuracy of the Base of the Object of Manipulation of Bernoulli Gripping Devices. 2021. IEEE 3rd Ukrainian Conference on Electrical and Computer Engineering. pp. 421-425.
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, L. Chovanec, Experimental Investigations of the Dynamics of Contactless Transportation by Bernoulli Grippers. IEEE 6th International Conference on Methods and Systems of Navigation and Motion Control (MSNMC). pp. 97-100. 2020. 
-* R. Mykhailyshyn, V. Savkiv, P. Maruschak, L. Chovanec, E. Prada, I. Virgala, O. Prentkovskis, (2019). “Optimization of design parameters of Bernoulli gripper with an annular nozzle.” Transport Means - Proceedings of the International Conference. 423 - 428.
-* V. Savkiv, R. Mykhailyshyn, P. Maruschak, F. Duchon, L. Chovanec, (2019). “The Analysis of Influence of a Nozzle Form of the Bernoulli Gripping Devices on its Energy Efficiency.” Proceedings of ICCPT 2019. 66 – 74. doi: 10.5281/zenodo.3387275.
+* V. Savkiv, R. Mykhailyshyn, P. Maruschak, L. Chovanec, E. Prada, I. Virgala, O. Prentkovskis, (2019). “Optimization of design parameters of Bernoulli gripper with an annular nozzle.” Transport Means - Proceedings of the International Conference. 423 - 428.
+* P. Maruschak, V. Savkiv, R. Mykhailyshyn, F. Duchon, L. Chovanec, (2019). “The Analysis of Influence of a Nozzle Form of the Bernoulli Gripping Devices on its Energy Efficiency.” Proceedings of ICCPT 2019. 66 – 74. doi: 10.5281/zenodo.3387275.
 
 ## Publications
 Total Published: journal articles and conference papers (Scopus and/or WoS) - 5; published articles in Ukrainian journals - 2; abstracts of conferences - 12.
