@@ -6,7 +6,7 @@ excerpt: ''
 date: 2019-01-01
 venue: 'Energetika'
 paperurl: ''
-citation: 'I. Diahovchenko, R. Mykhailyshyn, D. Danylchenko, S. Shevchenko, (2019). &quot;Rogowsky Coil Applications for Power Measurement Under Non-Sinusoidal Field Conditions.&quot; <i>Energetika</i>. 65(1). 14 – 20.'
+citation: 'I. Diahovchenko, R. Mykhailyshyn, D. Danylchenko, S. Shevchenko, (2019). &quot;Rogowsky Coil Applications for Power Measurement Under Non-Sinusoidal Field Conditions.&quot; <i>Energetika</i>. 65(1). 14 – 20. https://doi.org/10.6001/energetika.v65i1.3972.'
 ---
 [Download paper here](https://158.129.159.152/ojs/index.php/energetika/article/view/3972)
 

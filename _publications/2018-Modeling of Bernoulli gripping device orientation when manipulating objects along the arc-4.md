@@ -6,7 +6,7 @@ excerpt: ''
 date: 2018-01-01
 venue: 'International Journal of Advanced Robotic Systems'
 paperurl: ''
-citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2018). &quot;Modeling of Bernoulli Gripping Device Orientation when Manipulating Objects Along the Arc.&quot; <i>International Journal of Advanced Robotic Systems</i>. doi: 1729881418762670.'
+citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2018). &quot;Modeling of Bernoulli Gripping Device Orientation when Manipulating Objects Along the Arc.&quot; <i>International Journal of Advanced Robotic Systems</i>. 15(2). doi: 10.1177/1729881418762670.'
 ---
 [Download paper here](https://journals.sagepub.com/doi/full/10.1177/1729881418762670)
 

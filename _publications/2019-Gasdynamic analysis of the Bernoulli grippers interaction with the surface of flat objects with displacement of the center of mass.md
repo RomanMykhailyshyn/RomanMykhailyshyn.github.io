@@ -6,7 +6,7 @@ excerpt: ''
 date: 2019-01-01
 venue: 'Vacuum'
 paperurl: ''
-citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, (2019). &quot;Gasdynamic Analysis of the Bernoulli Grippers Interaction with the Surface of Flat Objects with Displacement of the Center of Mass.&quot; <i>Vacuum</i>. 159. 524 – 533.'
+citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, (2019). &quot;Gasdynamic Analysis of the Bernoulli Grippers Interaction with the Surface of Flat Objects with Displacement of the Center of Mass.&quot; <i>Vacuum</i>. 159. 524 – 533. https://doi.org/10.1016/j.vacuum.2018.11.005.'
 ---
 [Download paper here](https://doi.org/10.1016/j.vacuum.2018.11.005)
 

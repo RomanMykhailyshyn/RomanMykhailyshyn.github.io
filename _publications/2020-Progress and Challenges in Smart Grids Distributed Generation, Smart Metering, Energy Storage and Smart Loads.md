@@ -6,7 +6,7 @@ excerpt: ''
 date: 2020-01-01
 venue: 'Iranian Journal of Science and Technology, Transactions of Electrical Engineering'
 paperurl: ''
-citation: 'I. Diahovchenko, M. Kolcun, Z. Čonka, V. Savkiv, R. Mykhailyshyn, (2020). &quot;Progress and Challenges in Smart Grids: Distributed Generation, Smart Metering, Energy Storage and Smart Loads.&quot; <i>Iranian Journal of Science and Technology, Transactions of Electrical Engineering</i>. 44. 1319 – 1333.'
+citation: 'I. Diahovchenko, M. Kolcun, Z. Čonka, V. Savkiv, R. Mykhailyshyn, (2020). &quot;Progress and Challenges in Smart Grids: Distributed Generation, Smart Metering, Energy Storage and Smart Loads.&quot; <i>Iranian Journal of Science and Technology, Transactions of Electrical Engineering</i>. 44. 1319 – 1333. https://doi.org/10.1007/s40998-020-00322-8.'
 ---
 [Download paper here](https://link.springer.com/article/10.1007/s40998-020-00322-8)
 

@@ -28,7 +28,7 @@ This project was supported by the research work VK55-16 "Development of models f
 ## Publications
 Total Published: articles and conference papers (Scopus and/or WoS) - 8; published articles in Ukrainian journals - 3; and foreign - 1; abstracts of conferences - 8; patents - 2; PhD thesis defended - 1.
 
-* R. Mykhailyshyn, V. Savkiv, F. Duchon, M. Mikhalishin, (2018). "Modeling of Bernoulli Gripping Device Orientation when Manipulating Objects Along the Arc." International Journal of Advanced Robotic Systems. doi: 1729881418762670.
+* R. Mykhailyshyn, V. Savkiv, F. Duchon, M. Mikhalishin, (2018). "Modeling of Bernoulli Gripping Device Orientation when Manipulating Objects Along the Arc." International Journal of Advanced Robotic Systems. 15(2). doi: 10.1177/1729881418762670.
 * R. Mykhailyshyn, V. Savkiv., O. Fendo, M. Mykhailyshyn, (2017). "Orientation Modeling of Bernoulli Gripper Device with Off-Centered Masses of the Manipulating Object." Procedia Engineering. 187, 264 – 271.
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, O. Fendo, (2017). "Justification of Design and Parameters of Bernoulli-Vacuum Gripping Device." International Journal of Advanced Robotic Systems. doi:10.1177/1729881417741740.
 * V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2017). "Energy Efficiency Analysis of the Manipulation Process by the Industrial Objects With the Use of Bernoulli Gripping Devices." Journal of Electrical Engineering. 68(6). 496 – 502.
