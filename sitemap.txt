@@ -18,3 +18,7 @@ sitemap: false
 {{ doc.url | replace: "/index.html", "/" | absolute_url }}
 {% endunless -%}
 {%- endfor -%}
+{%- assign artis = "/artis/ /artis/hardware.html /artis/CAD.html /artis/purchase_list.html" | split: " " -%}
+{%- for address in artis -%}
+{{ address | absolute_url }}
+{% endfor -%}
