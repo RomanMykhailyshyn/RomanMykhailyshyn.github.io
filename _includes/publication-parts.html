@@ -1,0 +1,50 @@
+{% comment %}
+  Splits the citation of one paper into: authors, journal, details, doi, doi_url.
+  Use: include publication-parts.html paper=post
+  The "citation" field is written like this:
+    A. Author, B. Author, (2026). &quot;Title.&quot; <i>Journal</i>. 1(2), 3-4. https://doi.org/10.1000/xyz.
+  If it is written in another way, all five stay empty.
+{% endcomment %}
+{% assign year_mark = include.paper.date | date: "(%Y)" %}
+{% assign parts = include.paper.citation | split: "&quot;" %}
+{% assign authors = "" %}
+{% assign journal = "" %}
+{% assign details = "" %}
+{% assign doi = "" %}
+{% assign doi_url = "" %}
+
+{% if parts.size == 3 and parts[0] contains year_mark and parts[2] contains "</i>" %}
+  {% assign authors = parts[0] | split: year_mark | first | strip %}
+  {% assign last_char = authors | slice: -1 %}
+  {% if last_char == "," %}
+    {% assign length = authors | size | minus: 1 %}
+    {% assign authors = authors | slice: 0, length %}
+  {% endif %}
+
+  {% assign source = parts[2] | split: "</i>" %}
+  {% assign journal = source[0] | strip | append: "</i>" %}
+  {% assign details = source[1] | strip %}
+
+  {% comment %} The DOI is the last item: "https://doi.org/10..." or "doi: 10...". With text after it, it stays plain text {% endcomment %}
+  {% if details contains "https://doi.org/10." %}
+    {% assign split_details = details | split: "https://doi.org/" %}
+  {% elsif details contains "doi:10." %}
+    {% assign split_details = details | split: "doi:" %}
+  {% elsif details contains "doi: 10." %}
+    {% assign split_details = details | split: "doi: " %}
+  {% else %}
+    {% assign split_details = "" %}
+  {% endif %}
+  {% assign last_item = split_details[1] | strip %}
+  {% if last_item != "" and last_item contains " " %}{% assign last_item = "" %}{% endif %}
+  {% if split_details.size == 2 and last_item != "" %}
+    {% assign details = split_details[0] | strip %}
+    {% assign doi = last_item %}
+    {% assign last_char = doi | slice: -1 %}
+    {% if last_char == "." %}
+      {% assign length = doi | size | minus: 1 %}
+      {% assign doi = doi | slice: 0, length %}
+    {% endif %}
+    {% assign doi_url = doi | prepend: "https://doi.org/" %}
+  {% endif %}
+{% endif %}

@@ -7,6 +7,7 @@ date: 2022-12-01
 venue: 'Robotics'
 paperurl: 'https://www.mdpi.com/2218-6581/11/6/140'
 citation: 'Mykhailyshyn, R.; Duchoň, F.; Mykhailyshyn, M.; Majewicz Fey, A. (2022). &quot;Three-Dimensional Printing of Cylindrical Nozzle Elements of Bernoulli Gripping Devices for Industrial Robots.&quot; <i>Robotics</i>. 11(6), 140. https://doi.org/10.3390/robotics11060140.'
+authors: ["Roman Mykhailyshyn", "František Duchoň", "Mykhailo Mykhailyshyn", "Ann Majewicz Fey"]
 ---
 [Download paper here](https://www.mdpi.com/2218-6581/11/6/140)
 

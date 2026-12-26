@@ -7,6 +7,7 @@ date: 2022-10-01
 venue: 'Machines'
 paperurl: 'https://www.mdpi.com/2075-1702/10/10/916'
 citation: 'Miková Ľ, Prada E, Kelemen M, Krys V, Mykhailyshyn R, Sinčák PJ, Merva T, Leštach L. (2022). &quot;Upgrade of Biaxial Mechatronic Testing Machine for Cruciform Specimens and Verification by FEM Analysis.&quot; <i>Machines</i>. 10(10), 916. https://doi.org/10.3390/machines10100916.'
+authors: ["Ľubica Miková", "Erik Prada", "Michal Kelemen", "Václav Krys", "Roman Mykhailyshyn", "Peter Ján Sinčák", "Tomáš Merva", "Lukáš Leštach"]
 ---
 [Download paper here](https://www.mdpi.com/2075-1702/10/10/916)
 
