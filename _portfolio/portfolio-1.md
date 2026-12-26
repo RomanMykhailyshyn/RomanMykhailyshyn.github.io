@@ -1,5 +1,5 @@
 ---
-title: "Grasping and Manipulation Deformable Objects"
+title: "Grasping and Manipulation of Deformable Objects"
 excerpt: "<br/><img src='/images/proj_1.jpg' alt='Jet gripper on a robot arm: airflow made visible with smoke, force test stand, and a fabric strip being grasped and lifted' width='1600' height='652'>"
 collection: portfolio
 share_image: share/portfolio-1.jpg

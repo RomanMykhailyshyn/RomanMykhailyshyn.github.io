@@ -1,5 +1,5 @@
 ---
-title: "Topic10_Pneumatic Actuators and Gripper Design"
+title: "Topic 10: Pneumatic Actuators and Gripper Design"
 collection: teaching
 type: "Guest Lecture"
 permalink: /teaching/2023-Topic10_Pneumatic Actuators and Gripper Design

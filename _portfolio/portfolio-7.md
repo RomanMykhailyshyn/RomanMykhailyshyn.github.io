@@ -1,5 +1,5 @@
 ---
-title: "Optimization the Orientation of the Robot Arm Wrist"
+title: "Optimization of the Orientation of the Robot Arm Wrist"
 excerpt: "<br/><img src='/images/P1.jpg' alt='Optimizing the wrist orientation of a robot arm: force diagram, test setup, wrist angles along a path and a drawing of the gripper' width='1472' height='519'>"
 collection: portfolio
 share_image: share/portfolio-7.jpg
