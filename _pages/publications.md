@@ -12,6 +12,12 @@ author_profile: true
 
 {% include base_path %}
 
+{% assign shown_year = "" %}
 {% for post in site.publications reversed %}
-  {% include archive-single.html %}
+{% assign year = post.date | date: "%Y" %}
+{% if year != shown_year %}
+<h2 id="{{ year }}" class="archive__subtitle">{{ year }}</h2>
+{% assign shown_year = year %}
+{% endif %}
+{% include archive-single-publication.html %}
 {% endfor %}

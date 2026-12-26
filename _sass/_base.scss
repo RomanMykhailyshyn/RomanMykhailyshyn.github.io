@@ -70,6 +70,11 @@ ins {
   }
 }
 
+/* links are already underlined */
+a u {
+  border-bottom: 0;
+}
+
 del a {
   color: inherit;
 }

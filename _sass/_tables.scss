@@ -15,6 +15,14 @@ table {
   }
 }
 
+/* On phones a wide table scrolls inside its own box instead of widening the page */
+@include breakpoint(max-width $small) {
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
 thead {
   background-color: $lighter-gray;
   border-bottom: 1px solid $light-gray;

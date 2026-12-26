@@ -48,11 +48,36 @@
   font-size: $type-size-4;
 }
 
+/* Text of a page, with the citation or date shown above it */
+.page__inner-wrap > header,
+.page__content {
+  line-height: $text-line-height;
+  overflow-wrap: break-word; /* long web addresses must not stick out on phones */
+
+  a {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  a:not(.btn):hover {
+    color: $link-color-hover;
+  }
+}
+
 .page__content {
 
   h2 {
     padding-bottom: 0.5em;
-    border-bottom: 1px solid $border-color;
+    border-bottom: 1px solid $heading-line-color;
+  }
+
+  ul {
+    margin: 1.2em 0 1.4em;
+    padding-left: 1.2em;
+  }
+
+  li ul {
+    margin: 0.5em 0;
   }
 
   p, li, dl {
@@ -105,6 +130,14 @@
     margin-top: -1.5em;
     padding-left: 1.25rem;
   }
+}
+
+/* Small heading with a thin line below it */
+.section-heading {
+  margin: 2em 0 0.9em;
+  padding-bottom: 0.4em;
+  font-size: 1.1rem;
+  border-bottom: 1px solid $heading-line-color;
 }
 
 /* Logos that always stay on one line: they shrink together to fit the width */
@@ -245,7 +278,7 @@
 
 .page__meta {
   margin-top: 2em;
-  color: mix(#fff, $gray, 25%);
+  color: $muted-text-color;
   font-family: $sans-serif;
   font-size: $type-size-6;
 
