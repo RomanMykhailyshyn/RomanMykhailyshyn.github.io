@@ -27,7 +27,7 @@ The project partially funded by grant "Disassembly plans that take into account 
 * [ARTiS: Adaptive Robotic Gripper for Enhanced Tool Manipulation in Assembly and Disassembly Applications](https://romanmykhailyshyn.github.io/artis/)
     <br/><img src='/images/ARTiS_w.jpg' alt='Human hand grasping a hammer and a screwdriver, next to the ARTiS gripper holding a screwdriver with its jamming palm and adaptive fingertips' width='600' height='326'><br />
 * [STIFF: Sectional Three-Dimensional Interactive Fin-Ray Fingers: Design, Grasping, and Learning in Robotics](https://romanmykhailyshyn.github.io/stiff/)
-    <br/><img src='/images/Orange_1.jpg' alt='STIFF gripper with black and orange fin-ray fingers bending around a round orange object' width='300' height='300'><br />
+    <br/><a href='https://romanmykhailyshyn.github.io/stiff/#figure-1'><picture><source media='(max-width: 600px)' srcset='/images/STIFF_figure1_phone.webp' width='1000' height='1483'><img src='/images/STIFF_figure1.webp' alt='STIFF fingers grasping a pear, a digital twin showing deformation, a sensorized YCB orange and the robot learning process' width='1600' height='1078'></picture></a><br />
 * Bio-inspiration of clingfish suction cups using PolyJet 3D printing technology.
 
 ## Results Presentation
