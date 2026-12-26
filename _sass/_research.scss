@@ -88,14 +88,6 @@ $research-shapes: (
   }
 }
 
-/* The diagram uses the free space on the right of the text */
-@include breakpoint($large) {
-  .research,
-  .section-heading--wide {
-    margin-right: -27.4%;
-  }
-}
-
 .research__map {
   max-width: 540px;
 }
@@ -269,7 +261,7 @@ $research-shapes: (
   background: $research-ink;
   box-shadow: 0 3px 10px rgba($research-ink, 0.35);
   color: #fff;
-  font-size: 0.87em;
+  font-size: max(0.9em, 10.5px);
   font-weight: bold;
   line-height: 2em;
   white-space: nowrap;
@@ -379,7 +371,7 @@ $research-shapes: (
 
 .research__thrust {
   h4 {
-    margin: 1.2em 1.05em 0; /* in line with the text below, which is smaller */
+    margin: 1.5em 1.05em 0; /* in line with the text below, which is smaller */
   }
 
   p {
@@ -423,7 +415,7 @@ $research-shapes: (
     padding: 1.5em 1.5em 1.6em;
     border-radius: 20px;
     background: linear-gradient(#eef3f9, #f7f9fc);
-    font-size: clamp(0.67rem, 1.52cqi, 0.83rem);
+    font-size: clamp(11px, 1.62cqi, 14px);
   }
 
   .research__fields {
@@ -432,7 +424,7 @@ $research-shapes: (
   }
 
   .research__field {
-    grid-template-columns: 1fr 47%;
+    grid-template-columns: 1fr 39%;
     padding-bottom: 1.1em;
   }
 
@@ -567,16 +559,20 @@ $research-shapes: (
   }
 
   .research__number {
-    top: -0.85em;
-    left: -0.6em;
-    font-size: 1.05em;
+    top: -0.95em;
+    left: -0.75em;
+    font-size: 0.95em;
   }
 }
 
-@container (min-width: 860px) {
+@container (min-width: 640px) {
+  .research__field {
+    grid-template-columns: 1fr 47%;
+  }
+
   .research__number {
-    top: -0.55em;
-    left: -0.4em;
-    font-size: 1.12em;
+    top: -0.85em;
+    left: -0.6em;
+    font-size: 1.05em;
   }
 }
