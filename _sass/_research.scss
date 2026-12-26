@@ -6,22 +6,52 @@ $research-ink    : #1b2b4b;
 $research-blue   : #2f6db3;
 $research-teal   : #128287;
 $research-orange : #c5500e;
-$research-line   : 2px;
+
+/* flowing bands: from the two fields to the middle, and from there to the three cards */
+$research-bands-in  : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 60' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a' gradientUnits='userSpaceOnUse' x1='245' x2='490'%3E%3Cstop stop-color='%232f6db3' stop-opacity='0.3'/%3E%3Cstop offset='1' stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' gradientUnits='userSpaceOnUse' x1='755' x2='510'%3E%3Cstop stop-color='%23128287' stop-opacity='0.3'/%3E%3Cstop offset='1' stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23a)' d='M217 0C217 30 441 30 441 60H497C497 30 273 30 273 0z'/%3E%3Cpath fill='url(%23b)' d='M727 0C727 30 503 30 503 60H559C559 30 783 30 783 0z'/%3E%3C/svg%3E");
+$research-bands-out : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 60' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a' gradientUnits='userSpaceOnUse' x1='470' x2='160'%3E%3Cstop stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3Cstop offset='1' stop-color='%232f6db3' stop-opacity='0.5'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' gradientUnits='userSpaceOnUse' x1='0' x2='0' y1='0' y2='60'%3E%3Cstop stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3Cstop offset='1' stop-color='%23128287' stop-opacity='0.5'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' gradientUnits='userSpaceOnUse' x1='530' x2='840'%3E%3Cstop stop-color='%231b2b4b' stop-opacity='0.95'/%3E%3Cstop offset='1' stop-color='%23e0691f' stop-opacity='0.55'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23a)' d='M410 0C410 30 133 30 133 60H189C189 30 466 30 466 0z'/%3E%3Cpath fill='url(%23c)' d='M534 0C534 30 811 30 811 60H867C867 30 590 30 590 0z'/%3E%3Cpath fill='url(%23b)' d='M472 0C472 30 472 30 472 60H528C528 30 528 30 528 0z'/%3E%3C/svg%3E");
+
+/* places of the devices in the drawings: left, top, width, height */
+$research-places-fields: (
+  nozzle-drawing: (208 7 141 141),
+  gear: (9 25 174 174),
+  stress-analysis: (144 114 208 160),
+  camera: (10 7 182 220),
+  robot-arm: (113 55 236 194),
+  control-response: (5 147 94 102),
+  policy-learning: (260 9 98 85)
+);
+$research-places-thrusts: (
+  deformable-materials-gripper: (8 0 260 255),
+  artis-gripper: (321 0 162 257),
+  fin-ray-finger: (21 16 212 239),
+  tactile-contact-map: (214 67 290 136),
+  hand-force-sensor: (16 10 206 158),
+  slip-signals: (21 181 196 68),
+  two-arm-robot: (235 0 274 248)
+);
+
+/* devices that overlap others react only on their own shape */
+$research-shapes: (
+  stress-analysis: "polygon(44% 43%, 5% 66%, 1% 72%, 0% 79%, 4% 91%, 9% 95%, 15% 96%, 59% 84%, 66% 87%, 83% 100%, 91% 99%, 97% 93%, 100% 85%, 100% 78%, 98% 71%, 86% 52%, 85% 40%, 88% 18%, 86% 9%, 82% 4%, 72% 0%, 63% 5%, 59% 11%, 51% 34%)",
+  robot-arm: "polygon(10% 22%, 5% 23%, 5% 78%, 7% 79%, 7% 100%, 95% 100%, 95% 89%, 91% 88%, 91% 59%, 88% 58%, 60% 2%, 56% 0%, 51% 1%, 47% 5%, 14% 17%)"
+);
 
 .research {
+  position: relative;
   container-type: inline-size;
-  margin: 0 0 1.5em;
   break-inside: avoid;
+  margin: 0 0 2.2em;
+  color: $text-color;
+  font-size: 0.92rem;
+  line-height: 1.42;
   -webkit-print-color-adjust: exact; /* keep the colors on paper */
   print-color-adjust: exact;
-  color: $text-color;
-  font-size: 0.9rem;
-  line-height: 1.42;
 
   h4 {
     margin: 0;
     color: $research-ink;
-    font-size: 1.12em;
+    font-size: 1.14em;
     line-height: 1.25;
     text-wrap: balance;
   }
@@ -44,8 +74,8 @@ $research-line   : 2px;
 
   li {
     position: relative;
-    margin: 0 0 0.24em;
-    padding-left: 0.95em;
+    margin: 0 0 0.3em;
+    padding-left: 1em;
     font-size: 1em;
 
     &::before {
@@ -53,17 +83,19 @@ $research-line   : 2px;
       position: absolute;
       top: 0.5em;
       left: 0;
-      width: 0.4em;
-      height: 0.4em;
+      width: 0.42em;
+      height: 0.42em;
       border-radius: 50%;
       background: var(--research-color);
     }
   }
+}
 
-  img {
-    display: block;
-    width: 100%;
-    height: auto;
+/* The diagram uses the free space on the right of the text */
+@include breakpoint($large) {
+  .research,
+  .section-heading--wide {
+    margin-right: -27.4%;
   }
 }
 
@@ -71,46 +103,218 @@ $research-line   : 2px;
   max-width: 540px;
 }
 
+.research .research__hint {
+  margin-bottom: 1.2em;
+  color: mix(#fff, $text-color, 25%);
+  font-size: 0.9em;
+
+  @media print {
+    display: none;
+  }
+}
+
 .research__field,
 .research__thrust {
   position: relative;
-  border: 1px solid var(--research-border);
-  border-radius: 10px;
+  border-radius: 14px;
   background: #fff;
+  box-shadow: 0 0 0 1px rgba($research-ink, 0.05), 0 1px 3px rgba($research-ink, 0.08), 0 8px 22px rgba($research-ink, 0.08);
 }
 
 .research__field--mechanics,
 .research__thrust--grasping {
   --research-color: #{$research-blue};
-  --research-border: #c3d8ee;
-  --research-tint: #f1f7fd;
+  --research-light: #6fa3dd;
+  --research-tint: #dbe9f9;
 }
 
 .research__field--robotics,
 .research__thrust--tactile {
   --research-color: #{$research-teal};
-  --research-border: #b5dcda;
-  --research-tint: #eef9f8;
+  --research-light: #3fb5b0;
+  --research-tint: #d3efec;
 }
 
 .research__thrust--interfaces {
   --research-color: #{$research-orange};
-  --research-border: #f3cfb8;
-  --research-tint: #fef5ee;
+  --research-light: #f08a45;
+  --research-tint: #fde3d2;
+}
+
+/* Drawing: every device in it is a link to a project or paper */
+@mixin research-places($places, $width, $height, $free-left) {
+  &::before {
+    content: "";
+    display: block;
+    padding-top: percentage($height / $width);
+  }
+
+  @each $name, $place in $places {
+    $left: nth($place, 1);
+    $top: nth($place, 2);
+    $across: nth($place, 3);
+    $down: nth($place, 4);
+
+    .research__device--#{$name} {
+      top: percentage($top / $height);
+      left: percentage($left / $width);
+      width: percentage($across / $width);
+      height: percentage($down / $height);
+
+      /* the name stands under the device, on the lower edge of the drawing, and never outside of the card */
+      .research__label {
+        top: percentage(($height - $top) / $down);
+        --research-middle: min(max(50%, #{percentage(-$left / $across)} + #{$free-left}), #{percentage(($width - $left) / $across)} - 5.8em);
+      }
+    }
+  }
+}
+
+@mixin research-lit {
+  img {
+    box-shadow: none;
+    filter: drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff) drop-shadow(0 5px 8px rgba($research-ink, 0.4));
+    transform: scale(1.05);
+  }
+
+  .research__label {
+    opacity: 1;
+    transform: translateY(-12%);
+  }
+}
+
+.research__scene {
+  position: relative;
+
+  .research__field & {
+    @include research-places($research-places-fields, 360, 284, 0em);
+  }
+
+  .research__thrust & {
+    @include research-places($research-places-thrusts, 526, 276, 6em);
+    border-radius: 14px 14px 0 0;
+    background: radial-gradient(circle at 50% 50%, rgba(#fff, 0.85) 0, rgba(#fff, 0) 62%), var(--research-tint);
+    clip-path: inset(0 -3em -3em); /* parts that hang from the top end at the edge */
+
+    img {
+      transform-origin: 50% 0;
+    }
+  }
+
+  .research__device {
+    position: absolute;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      transition: filter 0.25s ease, transform 0.25s ease;
+      pointer-events: none;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--research-color);
+      outline-offset: 2px;
+      @include research-lit;
+    }
+
+    @media (hover: hover) {
+      &:hover {
+        @include research-lit;
+      }
+    }
+
+    &:active img {
+      transform: scale(1.02);
+    }
+  }
+}
+
+.research__scene .research__device--gear,
+.research__scene .research__device--policy-learning {
+  border-radius: 50%;
+}
+
+@each $name, $shape in $research-shapes {
+  .research__device--#{$name} {
+    pointer-events: none;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      clip-path: #{$shape};
+      pointer-events: auto;
+    }
+  }
+}
+
+.research__label {
+  position: absolute;
+  right: calc(100% - var(--research-middle) - 7em);
+  left: calc(var(--research-middle) - 7em);
+  z-index: 1;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 0 0.85em;
+  border-radius: 2em;
+  background: $research-ink;
+  box-shadow: 0 3px 10px rgba($research-ink, 0.35);
+  color: #fff;
+  font-size: 0.87em;
+  font-weight: bold;
+  line-height: 2em;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(15%);
+  transition: opacity 0.2s ease, transform 0.25s ease;
+  pointer-events: none;
+
+  &::after {
+    content: "\2192";
+    margin-left: 0.45em;
+    font-weight: normal;
+  }
+}
+
+/* The other devices step back */
+@media (hover: hover) {
+  .research__scene:has(.research__device:hover) .research__device:not(:hover) {
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research__scene .research__device,
+  .research__scene .research__device img,
+  .research__label {
+    transition: none;
+  }
 }
 
 /* Two fields at the top: text on the left, drawing on the right */
 .research__fields {
   display: grid;
-  gap: 0.9em;
+  gap: 1.1em;
 }
 
 .research__field {
   display: grid;
   grid-template: "title drawing" auto "list drawing" 1fr "gives gives" auto / 1fr 41%;
   column-gap: 0.6em;
-  padding: 0.95em 1em 0.85em 1.05em;
-  background: linear-gradient(150deg, var(--research-tint), #fff 75%);
+  padding: 1.1em 1.1em 1em 1.3em;
+  background: linear-gradient(120deg, var(--research-tint), #fff 62%);
 
   h4 {
     grid-area: title;
@@ -120,9 +324,10 @@ $research-line   : 2px;
     &::after {
       content: "";
       display: block;
-      width: 1.9em;
-      height: 2px;
-      margin: 0.45em 0 0.65em;
+      width: 2.2em;
+      height: 3px;
+      margin: 0.5em 0 0.75em;
+      border-radius: 2px;
       background: var(--research-color);
     }
   }
@@ -131,7 +336,7 @@ $research-line   : 2px;
     grid-area: list;
   }
 
-  img {
+  .research__scene {
     grid-area: drawing;
     align-self: center;
   }
@@ -152,17 +357,18 @@ $research-line   : 2px;
 
 .research__hub {
   display: flex;
+  align-items: center;
   justify-content: center;
-  padding: 1.1em 0;
+  padding: 1.3em 0;
 
   span {
-    position: relative;
-    z-index: 1;
-    padding: 0.42em 1.2em;
+    padding: 0 1.5em;
     border-radius: 2em;
     background: $research-ink;
+    box-shadow: 0 4px 14px rgba($research-ink, 0.28);
     color: #fff;
     font-weight: bold;
+    line-height: 2.5em;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     white-space: nowrap;
@@ -171,56 +377,56 @@ $research-line   : 2px;
 
 .research__thrusts {
   display: grid;
-  gap: 0.9em;
+  gap: 1.5em;
 }
 
 .research__thrust {
-  img {
-    background: var(--research-tint);
-    border-bottom: 1px solid var(--research-border);
-    border-radius: 9px 9px 0 0;
-  }
-
-  h4,
-  p,
-  ul {
-    margin-right: 1.05em;
-    margin-left: 1.05em;
-  }
-
   h4 {
-    display: flex;
-    align-items: center;
-    gap: 0.6em;
-    margin-top: 0.85em;
+    margin: 1.2em 1.05em 0; /* in line with the text below, which is smaller */
   }
 
   p {
-    margin-top: 0.55em;
+    margin: 0.5em 1.2em 0;
   }
 
   ul {
-    margin-top: 0.6em;
-    margin-bottom: 0.9em;
+    margin: 0.75em 1.2em 1.05em;
   }
 }
 
+/* Number on the corner of the card */
 .research__number {
-  flex: none;
-  width: 1.75em;
-  height: 1.75em;
+  position: absolute;
+  top: -0.55em;
+  left: -0.4em;
+  width: 2em;
+  height: 2em;
+  border: 3px solid #fff;
   border-radius: 50%;
-  background: var(--research-color);
+  background: linear-gradient(135deg, var(--research-light), var(--research-color) 70%);
+  box-shadow: 0 2px 6px rgba($research-ink, 0.25);
+  box-sizing: content-box;
   color: #fff;
-  line-height: 1.75em;
+  font-size: 1.12em;
+  line-height: 2em;
   text-align: center;
 }
 
-/* Wide enough for the whole diagram with its connecting lines */
+/* Wide enough for the whole diagram with its flowing bands */
 @container (min-width: 540px) {
+  .research .research__hint {
+    position: absolute;
+    right: 0;
+    bottom: 100%;
+    margin-bottom: 1.95em;
+  }
+
   .research__map {
     max-width: none;
-    font-size: clamp(0.68rem, 1.78cqi, 0.77rem);
+    padding: 1.5em 1.5em 1.6em;
+    border-radius: 20px;
+    background: linear-gradient(#eef3f9, #f7f9fc);
+    font-size: clamp(0.67rem, 1.52cqi, 0.83rem);
   }
 
   .research__fields {
@@ -230,38 +436,14 @@ $research-line   : 2px;
 
   .research__field {
     grid-template-columns: 1fr 47%;
-    padding-bottom: 0.95em;
-
-    /* line from the field to the middle */
-    &::after {
-      content: "";
-      position: absolute;
-      top: 100%;
-      box-sizing: border-box;
-      width: 52.05%;
-      height: calc(2.35em + 2px);
-      border: 0 solid var(--research-color);
-      border-bottom-width: $research-line;
-    }
-  }
-
-  .research__field--mechanics::after {
-    left: 50%;
-    border-left-width: $research-line;
-    border-bottom-left-radius: 0.9em;
-  }
-
-  .research__field--robotics::after {
-    right: 50%;
-    border-right-width: $research-line;
-    border-bottom-right-radius: 0.9em;
+    padding-bottom: 1.1em;
   }
 
   .research__gives {
     grid-area: auto;
     position: absolute;
     top: 100%;
-    padding-top: 0.6em;
+    padding-top: 0.75em;
 
     span:nth-child(3)::before {
       content: "\A";
@@ -271,73 +453,18 @@ $research-line   : 2px;
   }
 
   .research__field--mechanics .research__gives {
-    right: 50%;
-    padding-right: 0.9em;
+    right: 58%;
     text-align: right;
   }
 
   .research__field--robotics .research__gives {
-    left: 50%;
-    padding-left: 0.9em;
+    left: 58%;
   }
 
   .research__hub {
-    position: relative;
-    height: 6.8em;
+    height: 9.4em;
     padding: 0;
-
-    /* line down to the point where the three branches start */
-    &::before {
-      content: "";
-      position: absolute;
-      top: 3.4em;
-      bottom: 1.7em;
-      left: 50%;
-      margin-left: -$research-line / 2;
-      border-left: $research-line solid $research-ink;
-    }
-
-    &::after {
-      content: "";
-      position: absolute;
-      bottom: 1.7em;
-      left: 50%;
-      z-index: 1;
-      width: 0.62em;
-      height: 0.62em;
-      margin: 0 0 calc(-0.31em - 1px) -0.31em;
-      background: $research-ink;
-      transform: rotate(45deg);
-    }
-
-    span {
-      height: 2.3em;
-      margin-top: 1.2em;
-      padding: 0 1.5em;
-      line-height: 2.3em;
-
-      /* arrow heads */
-      &::before,
-      &::after {
-        content: "";
-        position: absolute;
-        top: 50%;
-        margin-top: -0.45em;
-        border: 0.45em solid transparent;
-      }
-
-      &::before {
-        right: 100%;
-        border-right-width: 0;
-        border-left: 0.7em solid $research-blue;
-      }
-
-      &::after {
-        left: 100%;
-        border-left-width: 0;
-        border-right: 0.7em solid $research-teal;
-      }
-    }
+    background: $research-bands-in 0 0 / 100% 3.5em no-repeat, $research-bands-out 0 100% / 100% 3.5em no-repeat;
   }
 
   .research__thrusts {
@@ -350,51 +477,23 @@ $research-line   : 2px;
     grid-row: span 4;
     grid-template-rows: subgrid;
     align-content: start;
-
-    /* line from the middle to the card */
-    &::before {
-      content: "";
-      position: absolute;
-      bottom: 100%;
-      box-sizing: border-box;
-      width: calc(106.25% + 3px);
-      height: 1.7em;
-      border: 0 solid var(--research-color);
-      border-top-width: $research-line;
-    }
-
-    &::after {
-      content: "";
-      position: absolute;
-      top: -0.36em;
-      left: 50%;
-      width: 0.72em;
-      height: 0.72em;
-      margin-left: -0.36em;
-      border-radius: 50%;
-      background: var(--research-color);
-    }
   }
 
-  .research__thrust--grasping::before {
-    left: 50%;
-    margin-left: -$research-line / 2;
-    border-left-width: $research-line;
-    border-top-left-radius: 0.9em;
+  .research__thrust--tactile h4 {
+    max-width: 11em; /* two lines, like its neighbors */
   }
 
-  .research__thrust--interfaces::before {
-    right: 50%;
-    margin-right: -$research-line / 2;
-    border-right-width: $research-line;
-    border-top-right-radius: 0.9em;
+  .research__number {
+    top: -0.85em;
+    left: -0.6em;
+    font-size: 1.05em;
   }
+}
 
-  .research__thrust--tactile::before {
-    left: 50%;
-    width: 0;
-    margin-left: -$research-line / 2;
-    border-top-width: 0;
-    border-left-width: $research-line;
+@container (min-width: 860px) {
+  .research__number {
+    top: -0.55em;
+    left: -0.4em;
+    font-size: 1.12em;
   }
 }
