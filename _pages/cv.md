@@ -8,7 +8,7 @@ redirect_from:
   - /resume
 ---
 
-<a class="link-button" href="/files/CV_Mykhailyshyn_2026.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+<a class="link-button" href="/files/CV_Mykhailyshyn.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
 
 Education
 ======

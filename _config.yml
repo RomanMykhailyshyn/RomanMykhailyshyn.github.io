@@ -204,11 +204,6 @@ defaults:
       path: "google135beec7d677e5b2.html"
     values:
       sitemap: false
-  # Second copy of the CV: only files/CV_Mykhailyshyn_2026.pdf should be listed in sitemap.xml
-  - scope:
-      path: "files/vortex/CV_Mykhailyshyn_2026.pdf"
-    values:
-      sitemap: false
   # _posts
   - scope:
       path: ""
