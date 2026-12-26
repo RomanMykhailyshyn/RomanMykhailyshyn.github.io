@@ -10,6 +10,10 @@
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 
+{% if page.seo_title %}
+  {% assign seo_title = page.seo_title %}
+{% endif %}
+
 {% if seo_title %}
   {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
 {% endif %}
@@ -20,9 +24,26 @@
 
 <title>{{ seo_title | default: site.title }}{% if paginator %}{% unless paginator.page == 1 %} {{ site.title_separator }} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}{% endif %}</title>
 
-{% assign seo_description = page.description | default: page.excerpt | default: site.description %}
-{% if seo_description %}
-  {% assign seo_description = seo_description | markdownify | strip_html | strip_newlines | escape_once %}
+{% assign seo_description = page.description | default: page.excerpt | markdownify | strip_html | strip_newlines | strip %}
+{% if page.collection == "publications" or page.collection == "talks" %}
+  {% capture seo_description %}{{ page.title }}. {{ page.venue }}, {{ page.date | date: "%Y" }}. Co-authored by {{ site.name }}.{% endcapture %}
+{% endif %}
+{% if seo_description == "" %}
+  {% assign seo_description = site.description %}
+{% endif %}
+{% assign seo_description = seo_description | truncate: 200 | escape_once %}
+
+{% if page.header.image %}
+  {% assign seo_image = page.header.image %}
+{% elsif page.header.overlay_image %}
+  {% assign seo_image = page.header.overlay_image %}
+{% else %}
+  {% assign seo_image = site.og_image %}
+{% endif %}
+{% if seo_image %}
+  {% unless seo_image contains "://" %}
+    {% assign seo_image = seo_image | prepend: "/images/" | prepend: base_path %}
+  {% endunless %}
 {% endif %}
 
 {% assign seo_author = page.author | default: page.author[0] | default: site.author[0] %}
@@ -48,8 +69,11 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
-  <meta property="og:description" content="{{ seo_description }}">
+<meta name="description" content="{{ seo_description }}">
+<meta property="og:description" content="{{ seo_description }}">
+{% if seo_image %}
+  <meta property="og:image" content="{{ seo_image }}">
+  <meta name="twitter:card" content="summary_large_image">
 {% endif %}
 
 {% if site.twitter.username %}
@@ -57,16 +81,6 @@
   <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
   <meta name="twitter:description" content="{{ seo_description }}">
   <meta name="twitter:url" content="{{ canonical_url }}">
-
-  {% if page.header.image %}
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="{% if page.header.image contains "://" %}{{ page.header.image }}{% else %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-  {% else %}
-    <meta name="twitter:card" content="summary">
-    {% if site.og_image %}
-      <meta name="twitter:image" content="{{ site.og_image | prepend: "/images/" | prepend: base_path }}">
-    {% endif %}
-  {% endif %}
 
   {% if seo_author_twitter %}
     <meta name="twitter:creator" content="@{{ seo_author_twitter }}">
@@ -83,12 +97,6 @@
   {% endif %}
 {% endif %}
 
-{% if page.header.image %}
-  <meta property="og:image" content="{% if page.header.image contains "://" %}{{ page.header.image }}{% else %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-{% elsif page.header.overlay_image %}
-  <meta property="og:image" content="{% if page.header.overlay_image contains "://" %}{{ page.header.overlay_image }}{% else %}{{ page.header.overlay_image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-{% endif %}
-
 {% if page.date %}
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
@@ -101,23 +109,19 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.og_image %}
-  <script type="application/ld+json">
-    {
-      "@context": "http://schema.org",
-      "@type": "Organization",
-      "url": {{ seo_url | jsonify }},
-      "logo": {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }}
-    }
-  </script>
-{% endif %}
-
 {% if site.social %}
   <script type="application/ld+json">
     {
       "@context" : "http://schema.org",
       "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
+      "name" : {{ site.social.name | default: site.name | jsonify }},
+      "jobTitle" : "Senior Research Scientist",
+      "affiliation" : {
+        "@type" : "Organization",
+        "name" : "National Institute of Advanced Industrial Science and Technology (AIST)",
+        "url" : "https://www.aist.go.jp/index_en.html"
+      },
+      "image" : {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }},
       "url" : {{ seo_url | jsonify }},
       "sameAs" : {{ site.social.links | jsonify }}
     }

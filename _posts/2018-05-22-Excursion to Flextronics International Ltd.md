@@ -3,9 +3,8 @@ title: 'Excursion to Flextronics International Ltd'
 date: 2018-05-22
 permalink: /posts/2018/05/Excursion to Flextronics International Ltd/
 tags:
-  - cool posts
-  - category1
-  - category2
+  - teaching
+  - outreach
 ---
 Mukachevo, Zakarpattia region, Ukraine
 ======

@@ -3,9 +3,8 @@ title: 'Interview with Dr. Mykhailyshyn about the House of Europe program'
 date: 2020-08-26
 permalink: /posts/2020/11/Interview/
 tags:
-  - cool posts
-  - category1
-  - category2
+  - media
+  - research visits
 ---
 [House of Europe is an EU-funded programme fostering professional and creative exchange between Ukrainians and their colleagues in EU countries.](https://eunicglobal.eu/projects/how-ukrainians-are-establishing-cultural-and-professional-links-with-the-european-union)
 <br/><img src='/images/EU.jpg' width='500'>

@@ -2,6 +2,7 @@
 title: "Robotic Grasping and Manipulation Soft Tissues in Medical Applications"
 excerpt: "<br/><img src='/images/p2_2.jpg'>"
 collection: portfolio
+description: "Pneumatic vortex grippers for low-contact handling of delicate soft tissue in medical robotics, with open datasets."
 ---
 ## Description
 This project develops robotic grasping systems and manipulation methods for delicate soft tissues, with the goal of minimizing direct contact and reducing the risk of tissue damage in medical applications. The research focuses on pneumatic vortex grippers, which use controlled swirling airflow to generate a low-pressure region and produce lifting force. This approach offers an alternative to conventional tissue grasping through mechanical pinching, while addressing the challenges of handling compliant objects with complex surface geometries.
@@ -11,7 +12,7 @@ The project combines gripper design, experimental characterization, and data-dri
 Beyond lifting and holding, the research examines vortex-induced torque to understand how airflow and object geometry affect rotational behavior during manipulation. These investigations support the development of design guidelines and predictive models for more reliable low-contact grasping. The long-term objective is to establish a foundation for robotic tissue-handling technologies that balance secure manipulation with gentle interaction, supporting future applications in medical and surgical robotics.
 
 
-## Colaboration
+## Collaboration
 * National Institute of Advanced Industrial Science and Technology (Japan).
 * Texas Robotics, The University of Texas at Austin (USA).
 * Walker Department of Mechanical Engineering, The University of Texas at Austin (USA).

@@ -2,6 +2,7 @@
 title: "Grasping and Manipulation Deformable Objects"
 excerpt: "<br/><img src='/images/proj_1.jpg'>"
 collection: portfolio
+description: "Grippers and manipulation methods that let robots grasp textiles and other deformable, porous materials, including jet and Bernoulli grippers."
 ---
 ## Description
 Grasping and manipulating non-rigid and porous objects is an important challenge for manufacturing, which many scientists are currently engaged in. Now there are many problems in handling non-rigid (textile) materials from a stack or oriented in space. The goal of this project is to development of gripping devices, their control systems and manipulation methods for non-rigid objects. Such grippers and new methods of manipulation would allow to automate manufacturing where non-rigid objects are used. In addition, important aspects are the use of household robotic systems with the ability to grasping and manipulate a flexible object, which is practically not used now due to its complexity.
@@ -9,7 +10,7 @@ Grasping and manipulating non-rigid and porous objects is an important challenge
 ## Funding
 This project was supported in part by the U.S. Department of State (DOS), Bureau of Educational and Cultural Affairs (ECA), Exchange Visitor Program #G-1-00005 with the cooperation of the Institute of International Education (IIE) under Fulbright Grant PS00322778. Also this project was supported by JST CREST, Japan, Grant Number JPMJCR2553, and is based on results obtained from a project, JPNP26013, commissioned by the New Energy and Industrial Technology Development Organization (NEDO). 
 
-## Colaboration
+## Collaboration
 * Department of Systems Innovation, Osaka University (Japan).
 * National Institute of Advanced Industrial Science and Technology (AIST, Japan).
 * Department of Robotics Engineering, Worcester Polytechnic Institute (USA).
@@ -27,15 +28,15 @@ This project was supported in part by the U.S. Department of State (DOS), Bureau
 | -- | ------    | ------      | ------    | ------      | ------------------------------------------- |
 | 0  | Linen     | 0.32        | 0.0181    | 0.23        | <br/><img src='/images/0.jpg'>              |
 | 1  | Film      | 0.19        | 0.0047    | 0.05        |                                             |
-| 2  | Woven     | 0.40        | 0.0175    | 0.27        | <br/><img src='/images/2.png'>              |
+| 2  | Woven     | 0.40        | 0.0175    | 0.27        | <br/><img src='/images/2.jpg'>              |
 | 3  | Flannel   | 0.37        | 0.0102    | 0.13        | <br/><img src='/images/3.jpg'>              |
-| 4  | Polyester | 0.29        | 0.0072    | 0.12        | <br/><img src='/images/4.png'>              |
-| 5  | Stretch   | 0.33        | 0.0124    | 0.26        | <br/><img src='/images/5.png'>              |
+| 4  | Polyester | 0.29        | 0.0072    | 0.12        | <br/><img src='/images/4.jpg'>              |
+| 5  | Stretch   | 0.33        | 0.0124    | 0.26        | <br/><img src='/images/5.jpg'>              |
 | 6  | Polyester | 0.34        | 0.0154    | 0.22        | <br/><img src='/images/6.jpg'>              |
-| 7  | Satin     | 0.39        | 0.0165    | 0.41        | <br/><img src='/images/7.png'>              |
-| 8  | Satin (100% Polyester)                             | 0.21       | 0.008   | 0.15    | <br/><img src='/images/8.png'>              |
-| 9  | Poly Cotton (65% Polyester/ 35% Cotton)            | 0.39      | 0.01    | 0.19    | <br/><img src='/images/9.png'>              |
-| 10 | Cotton (80% Polyester/ 20% Cotton)                 | 0.49      | 0.012   | 0.2     | <br/><img src='/images/10.png'>             |
+| 7  | Satin     | 0.39        | 0.0165    | 0.41        | <br/><img src='/images/7.jpg'>              |
+| 8  | Satin (100% Polyester)                             | 0.21       | 0.008   | 0.15    | <br/><img src='/images/8.jpg'>              |
+| 9  | Poly Cotton (65% Polyester/ 35% Cotton)            | 0.39      | 0.01    | 0.19    | <br/><img src='/images/9.jpg'>              |
+| 10 | Cotton (80% Polyester/ 20% Cotton)                 | 0.49      | 0.012   | 0.2     | <br/><img src='/images/10.jpg'>             |
 | 11 | 600Denier Cordura Outdoor Canvas Waterproof Fabric | 0.57      | 0.031    | 0.4    | <br/><img src='/images/11.jpg'>             |
 | 12 | Thin (5 oz per sq. yard) Denim Cotton (100%)           | 0.5        | 0.014    | 0.28        | <br/><img src='/images/12.jpg'>             |
 | 13 | Heavyweight (10 oz per sq. yard) Denim Natural Cotton (100%)   | 0.44        | 0.031    | 0.62        | <br/><img src='/images/13.jpg'>             |

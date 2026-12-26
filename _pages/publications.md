@@ -2,6 +2,7 @@
 layout: archive
 title: "Publications"
 permalink: /publications/
+description: "Journal articles by Roman Mykhailyshyn on robotic grasping, pneumatic and Bernoulli grippers, and manipulation of deformable materials."
 author_profile: true
 ---
 

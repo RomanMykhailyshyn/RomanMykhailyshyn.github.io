@@ -2,12 +2,13 @@
 layout: archive
 title: "CV"
 permalink: /cv/
+description: "Curriculum vitae of Roman Mykhailyshyn, Senior Research Scientist at AIST: education, positions, awards, editorial work and publications."
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-<a href="http://romanMykhailyshyn.github.io/files/CV_Mykhailyshyn_2026.pdf" target="_blank" rel="noopener">CV_pdf</a>
+<a href="/files/CV_Mykhailyshyn_2026.pdf" target="_blank" rel="noopener">CV_pdf</a>
 
 Education
 ======

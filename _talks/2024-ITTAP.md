@@ -1,7 +1,7 @@
 ---
 title: "Mathematical and numerical modeling of nonlinear deformation processes"
 collection: talks
-type: "Section Talk"
+type: "Session Talk"
 permalink: /talks/2024-ITTAP
 venue: "The 4th International Workshop on Information Technologies: Theoretical and Applied Problems"
 date: 2024-11-01

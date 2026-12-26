@@ -2,11 +2,12 @@
 title: "Optimization the Orientation of the Robot Arm Wrist"
 excerpt: "<br/><img src='/images/P1.png'>"
 collection: portfolio
+description: "Optimizing the wrist orientation of industrial robot arms during object manipulation with pneumatic grippers."
 ---
 ## Funding
 This project was supported by the research work VK55-16 "Development of models for optimizing the orientation of the wrist of an industrial robot" State registration number: 0116U005075; and part by the program National Scholarship Programme Of The Slovak Republic (SAIA).
 
-## Colaboration
+## Collaboration
 * National Center of Robotics (Slovak Republic).
 * Department of Automation Technological Processes and Manufacturing, Ternopil Ivan Puluj National Technical University (Ukraine).
 
@@ -22,7 +23,7 @@ This project was supported by the research work VK55-16 "Development of models f
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, P. Maruschak, O. Prentkovskis, (2018). “Substantiation of Bernoulli Grippers Parameters at Non-Contact Transportation of Objects with a Displaced Center of Mass.” 22nd International Scientific Conference Transport Means. 1370 – 1375. Download the paper.
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, V. Koloskov, I. Diahovchenko, (2018). “Investigation of the energy consumption on performance of handling operations taking into account parameters of the grasping system.” IEEE 3rd International Conference on Intelligent Energy and Power Systems (IEPS). 295 – 300. doi: 10.1109/IEPS.2018.8559586.
 * R. Mykhailyshyn, V. Savkiv, F. Duchon, V. Koloskov, I. Diahovchenko, (2018). “Analysis of frontal resistance force influence during manipulation of dimensional objects.” IEEE 3rd International Conference on Intelligent Energy and Power Systems (IEPS). 301 – 305. doi: 10.1109/IEPS.2018.8559527.
-* R. Mykhailyshyn, V. Savkiv, M. Mikhalishin, F. Duchon, (2017). “Experimental Investigations of the Dynamics of Contactless Transportation by Bernoulli Grippers.” In Young Scientists Forum on Applied Physics and Engineering, International IEEE Conference. 8 – 11. doi: 10.1109/YSF.2017.8126583.
+* R. Mykhailyshyn, V. Savkiv, M. Mikhalishin, F. Duchon, (2017). “Experimental Research of the Manipulation Process by the Objects Using Bernoulli Gripping Devices.” In Young Scientists Forum on Applied Physics and Engineering, International IEEE Conference. 8 – 11. doi: 10.1109/YSF.2017.8126583.
 
 ## Publications
 Total Published: articles and conference papers (Scopus and/or WoS) - 8; published articles in Ukrainian journals - 3; and foreign - 1; abstracts of conferences - 8; patents - 2; PhD thesis defended - 1.
