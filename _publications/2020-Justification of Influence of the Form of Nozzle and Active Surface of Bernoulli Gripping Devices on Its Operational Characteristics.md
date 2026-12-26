@@ -6,7 +6,7 @@ excerpt: ''
 date: 2020-01-01
 venue: 'Lecture Notes in Intelligent Transportation and Infrastructure'
 paperurl: ''
-citation: 'V. Savkiv, R. Mykhailyshyn, P. Maruschak, F. Duchon, (2020). &quot;Justification of Influence of the Form of Nozzle and Active Surface of Bernoulli Gripping Devices on Its Operational Characteristics.&quot; <i>Lecture Notes in Intelligent Transportation and Infrastructure</i>. 263–272. doi: 10.1007/978-3-030-38666-5_28.'
+citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, P. Maruschak, (2020). &quot;Justification of Influence of the Form of Nozzle and Active Surface of Bernoulli Gripping Devices on Its Operational Characteristics.&quot; <i>Lecture Notes in Intelligent Transportation and Infrastructure</i>. 263–272. doi: 10.1007/978-3-030-38666-5_28.'
 ---
 [Download paper here](https://link.springer.com/chapter/10.1007/978-3-030-38666-5_28)
 

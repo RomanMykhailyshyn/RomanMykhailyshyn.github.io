@@ -6,7 +6,7 @@ excerpt: ''
 date: 2020-01-01
 venue: 'Lecture Notes in Intelligent Transportation and Infrastructure'
 paperurl: ''
-citation: 'V. Savkiv, R. Mykhailyshyn, P. Maruschak, F. Duchon, O. Prentkovskis, I. Diahovchenko (2020). &quot;Analysis of Operational Characteristics of Pneumatic Device of Industrial Robot for Gripping and Control of Parameters of Objects of Manipulation.&quot; <i>Lecture Notes in Intelligent Transportation and Infrastructure</i>. 504–510. doi: 10.1007/978-3-030-38666-5_53.'
+citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, O. Prentkovskis, P. Maruschak, I. Diahovchenko (2020). &quot;Analysis of Operational Characteristics of Pneumatic Device of Industrial Robot for Gripping and Control of Parameters of Objects of Manipulation.&quot; <i>Lecture Notes in Intelligent Transportation and Infrastructure</i>. 504–510. doi: 10.1007/978-3-030-38666-5_53.'
 ---
 [Download paper here](https://link.springer.com/chapter/10.1007/978-3-030-38666-5_53)
 
