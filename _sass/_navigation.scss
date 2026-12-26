@@ -452,14 +452,16 @@
   width: 44px;
   height: 44px;
   padding: 0;
-  color: $link-color;
-  background-color: rgba(#fff, 0.92);
-  border: 1px solid mix(#fff, $link-color, 60%);
+  color: #fff;
+  font-size: 1.2rem;
+  background-color: #363636; /* the same arrow as on the STIFF and ARTiS pages */
+  border: 0;
   border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
   cursor: pointer;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.2s, visibility 0.2s, color 0.2s, background-color 0.2s;
+  transition: opacity 0.2s, visibility 0.2s, background-color 0.2s;
 
   &.is-visible {
     opacity: 1;
@@ -468,7 +470,6 @@
 
   &:hover,
   &:focus-visible {
-    color: #fff;
     background-color: $link-color;
   }
 
