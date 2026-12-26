@@ -41,6 +41,7 @@
 }
 
 .page__footer-copyright {
+  padding-right: 4rem; /* room for the back to top arrow */
   font-family: $global-font-family;
   font-size: $type-size-7;
 }
