@@ -70,7 +70,7 @@ Fellowships and Awards
 * 2023:        Provost Early Career Fellowship Award, UT at Austin, USA
 * 2022:        [Outstanding Reviewer Award](https://www.mdpi.com/journal/applsci/awards.pdf/0/pdf_90_2022_9_award_63fef0febc0be.pdf?fbclid=IwAR1hqFYUn4YRLYuzbXs5k1IU4mCQL5M9UbDPKaresFUKN-PkovGi9Szcia0), Applied Sciences MDPI
 * 2022:        [Machines Young Investigator Award](https://www.mdpi.com/journal/machines/awards/1779), Machines MDPI
-* 2022 – 2024: Scholarship of the Cabinet of Ministers of Ukraine for Young Scientists, Ukraine
+* 2022 – 2023: Scholarship of the Cabinet of Ministers of Ukraine for Young Scientists, Ukraine
 * 2020 – 2022: Scholarship of the Cabinet of Ministers of Ukraine for Young Scientists, Ukraine
 * 2020:        Award of Ternopil City Council in the nomination "Young scientists and researchers", Ukraine
 * 2018:        Award of Ternopil Regional State Administration and Ternopil Regional Council on the occasion of Science Day, Ukraine
