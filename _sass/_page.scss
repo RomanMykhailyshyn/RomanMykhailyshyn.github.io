@@ -107,6 +107,24 @@
   }
 }
 
+/* Logos that always stay on one line: they shrink together to fit the width */
+.logo-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1.6%;
+
+  a {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  &--left {
+    justify-content: flex-start;
+    column-gap: 2.5%;
+  }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;
