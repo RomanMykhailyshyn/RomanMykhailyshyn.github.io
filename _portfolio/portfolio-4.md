@@ -1,5 +1,6 @@
 ---
 title: "Robotic Grasping and Manipulation of Soft Tissues in Medical Applications"
+seo_title: "Grasping and Manipulation of Soft Tissues in Medical Robotics"
 excerpt: "<br/><img src='/images/p2_2.jpg' alt='Tissue marks left by two mechanical grippers, adhesions between organs, and a vortex gripper lifting an intestine model' width='1600' height='514'>"
 collection: portfolio
 share_image: share/portfolio-4.jpg

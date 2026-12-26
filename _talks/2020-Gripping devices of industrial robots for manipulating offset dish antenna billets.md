@@ -1,5 +1,6 @@
 ---
 title: "Gripping devices of industrial robots for manipulating offset dish antenna billets"
+seo_title: "Gripping devices for offset dish antenna billets (ITELMS 2020)"
 collection: talks
 type: "Conference Proceedings Talk"
 permalink: /talks/2020-Gripping devices of industrial robots for manipulating offset dish antenna billets

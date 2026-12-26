@@ -6,16 +6,27 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
-  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
-{% endif %}
-
+{% comment %}
+  Title in search results and in the browser tab. Bing reports titles over 70 characters, so the site name is added only where
+  it fits, and longer titles end after a whole word. The page itself, link previews and Google Scholar keep the full title.
+  A page can have its own short title for search results: seo_title in its file.
+{% endcomment %}
+{% assign title_limit = 70 %}
 {% if page.seo_title %}
-  {% assign seo_title = page.seo_title %}
-{% endif %}
-
-{% if seo_title %}
-  {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
+  {% assign seo_title = page.seo_title | markdownify | strip_html | normalize_whitespace | escape_once %}
+{% elsif page.title %}
+  {% assign full_title = page.title | markdownify | strip_html | normalize_whitespace | escape_once %}
+  {% assign seo_title = full_title | append: " " | append: site.title_separator | append: " " | append: site.title %}
+  {% if seo_title.size > title_limit %}{% assign seo_title = full_title %}{% endif %}
+  {% if seo_title.size > title_limit %}
+    {% assign seo_words = full_title | truncate: title_limit, "" | split: " " | pop %}
+    {% assign small_words = "a an and as at by for from in into its of on or the their through to under using via when with" | split: " " %}
+    {% for i in (1..3) %}
+      {% assign last_word = seo_words | last | downcase %}
+      {% if small_words contains last_word %}{% assign seo_words = seo_words | pop %}{% endif %}
+    {% endfor %}
+    {% assign seo_title = seo_words | join: " " | append: "…" | replace: ",…", "…" | replace: ":…", "…" | replace: " –…", "…" %}
+  {% endif %}
 {% endif %}
 
 {% if site.url %}
@@ -41,7 +52,7 @@
   {% assign seo_words = seo_description | truncate: 159, "" | split: " " | pop | join: " " %}
   {% assign seo_description = seo_words | append: "…" %}
 {% endif %}
-{% assign seo_description = seo_description | escape_once %}
+{% assign seo_description = seo_description | escape_once | replace: "&#39;", "'" %}
 
 {% if page.header.image %}
   {% assign seo_image = page.header.image %}
