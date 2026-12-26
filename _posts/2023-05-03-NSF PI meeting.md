@@ -6,4 +6,4 @@ tags:
   - talks
 ---
 Dr. Roman Mykhailyshyn presented the direction of his scientific work at the PI meeting organized by the National Science Foundation in Washington DC.
-<br/><img src='/images/RM_in_NSF_PI.jpg' width='500'>
+<br/><img src='/images/RM_in_NSF_PI.jpg' alt='Roman Mykhailyshyn next to a poster on low-contact grasping and manipulation of flexible objects' width='500'>

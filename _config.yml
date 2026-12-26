@@ -73,6 +73,7 @@ social:
     - "https://orcid.org/0000-0002-1203-3446"
     - "https://www.researchgate.net/profile/Roman-Mykhailyshyn"
     - "https://www.linkedin.com/in/roman-mykhailyshyn-2a8a86ba"
+    - "https://eart.airc.aist.go.jp/en/member/roman-mykhailyshyn/"
 
 
 # Analytics
@@ -134,6 +135,7 @@ exclude:
   - .jekyll-assets-cache
   - .sass-cache
   - CHANGELOG
+  - CONTRIBUTING
   - Capfile
   - Gemfile
   - Gruntfile.js
@@ -146,8 +148,10 @@ exclude:
   - config
   - gulpfile.js
   - log
+  - markdown_generator
   - node_modules
   - package.json
+  - talkmap
   - tmp
   - vendor
 keep_files:
@@ -198,6 +202,11 @@ defaults:
   # Google Search Console file: published, but not listed in sitemap.xml
   - scope:
       path: "google135beec7d677e5b2.html"
+    values:
+      sitemap: false
+  # Second copy of the CV: only files/CV_Mykhailyshyn_2026.pdf should be listed in sitemap.xml
+  - scope:
+      path: "files/vortex/CV_Mykhailyshyn_2026.pdf"
     values:
       sitemap: false
   # _posts

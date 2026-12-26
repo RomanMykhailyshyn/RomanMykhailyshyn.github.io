@@ -28,6 +28,9 @@
 {% if page.collection == "publications" or page.collection == "talks" %}
   {% capture seo_description %}{{ page.title }}. {{ page.venue }}, {{ page.date | date: "%Y" }}. Co-authored by {{ site.name }}.{% endcapture %}
 {% endif %}
+{% if page.collection == "teaching" and seo_description == "" %}
+  {% capture seo_description %}{{ page.title }}: {{ page.type }} by {{ site.name }} at {{ page.venue | split: "," | first }}, {{ page.location }}, {{ page.date | date: "%Y" }}.{% endcapture %}
+{% endif %}
 {% if seo_description == "" %}
   {% assign seo_description = site.description %}
 {% endif %}
@@ -65,8 +68,12 @@
 <meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
 
 {% if seo_url %}
-  <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
-  <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
+  <link rel="canonical" href="{{ page.url | replace: "/index.html", "/" | absolute_url | escape_once }}">
+  <meta property="og:url" content="{{ page.url | replace: "/index.html", "/" | absolute_url | escape_once }}">
+{% endif %}
+
+{% if page.robots %}
+  <meta name="robots" content="{{ page.robots }}">
 {% endif %}
 
 <meta name="description" content="{{ seo_description }}">
@@ -119,7 +126,12 @@
       "affiliation" : {
         "@type" : "Organization",
         "name" : "National Institute of Advanced Industrial Science and Technology (AIST)",
-        "url" : "https://www.aist.go.jp/index_en.html"
+        "url" : "https://www.aist.go.jp/index_en.html",
+        "department" : {
+          "@type" : "Organization",
+          "name" : "Embodied AI Research Team (EART)",
+          "url" : "https://eart.airc.aist.go.jp/en/"
+        }
       },
       "image" : {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }},
       "url" : {{ seo_url | jsonify }},

@@ -1,6 +1,6 @@
 ---
 title: "Robotic Grasping and Manipulation Soft Tissues in Medical Applications"
-excerpt: "<br/><img src='/images/p2_2.jpg'>"
+excerpt: "<br/><img src='/images/p2_2.jpg' alt='Tissue marks left by two mechanical grippers, adhesions between organs, and a vortex gripper lifting an intestine model'>"
 collection: portfolio
 description: "Pneumatic vortex grippers for low-contact handling of delicate soft tissue in medical robotics, with open datasets."
 ---
@@ -28,8 +28,8 @@ The first step is the development of a low-contact gripper that would be able gr
 
  | Grasping | Grasping | Grasping |
  | :---: | :---: | :---: |
- | <br/><img src='/images/vortex/1_1.jpg' width='140'> | <br/><img src='/images/vortex/2.jpg' width='140'>    | <br/><img src='/images/vortex/3_1.jpg' width='140'>  |
- | <br/><img src='/images/vortex/4_2.jpg' width='140'> | <br/><img src='/images/vortex/5_2.jpg' width='140'>  | <br/><img src='/images/vortex/6_1.jpg' width='140'>  |
+ | <br/><img src='/images/vortex/1_1.jpg' alt='Vortex gripper holding a yellow ball with small spikes' width='140'> | <br/><img src='/images/vortex/2.jpg' alt='Vortex gripper holding an orange ball with dents' width='140'>    | <br/><img src='/images/vortex/3_1.jpg' alt='Vortex gripper holding a green ball with ridges' width='140'>  |
+ | <br/><img src='/images/vortex/4_2.jpg' alt='Vortex gripper holding a purple ball with round bumps' width='140'> | <br/><img src='/images/vortex/5_2.jpg' alt='Vortex gripper holding a blue ball with deep grooves' width='140'>  | <br/><img src='/images/vortex/6_1.jpg' alt='Vortex gripper holding a pink ball with long knobs' width='140'>  |
  | - | - | - |
 
 <iframe src="/files/Investigating_a_Fluidic_Vortex_Grasping_Mechanism_for_Complex_Objects_and_Bio-Inspired_Tissue.pdf" width="100%" height="600px">
@@ -63,6 +63,6 @@ To download the dataset obtained for the gripper with different nozzle diameters
 
 ## Publications
 
-* R. Mykhailyshyn, T. Motoda, I. Virgala, A. Majewicz Fey, Y. Domae, &quot;Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters.&quot; <i>IEEE/SICE International Symposium on System Integration (SII) 2027</i> [IEEE](https://doi.org/10.______), Accepted.
+* R. Mykhailyshyn, T. Motoda, I. Virgala, A. Majewicz Fey, Y. Domae, &quot;Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters.&quot; <i>IEEE/SICE International Symposium on System Integration (SII) 2027</i>, Accepted.
 * R. Mykhailyshyn, A. Majewicz Fey, &quot;Investigating a Fluidic Vortex Grasping Mechanism for Complex Objects and Bio-Inspired Tissue.&quot; <i>IEEE Access</i> [IEEE](https://doi.org/10.1109/ACCESS.2026.3706808).
 * R. Mykhailyshyn, A. Majewicz Fey &quot; Low-Contact Grasping of Soft Tissue Using a Novel Vortex Gripper.&quot; <i>IEEE 2024 International Symposium on Medical Robotics (ISMR 2024)</i> [IEEE](https://doi.org/10.1109/ISMR63436.2024.10585970).
