@@ -1,45 +1,11 @@
 {% comment %}
-  Paper details for Google Scholar, Zotero and other reference tools, read from the paper's own fields.
-  Authors come from the citation, where names are written as "A. Author, B. Author".
-  If the names there are written in another way, list them in the paper's file:
-    authors: ["Anna Author", "Boris Author"]
+  Paper details for Google Scholar, Zotero and other reference tools, read from the paper's own fields, see paper-details.html
 {% endcomment %}
-{% include publication-parts.html paper=page %}
-
-{% if page.authors %}
-  {% assign names = page.authors %}
-{% else %}
-  {% assign names = authors | replace: " and ", "," | replace: "&", "," | split: "," %}
-{% endif %}
-
-{% comment %} "41(11), 3485-3500." is volume 41, issue 11, pages 3485 to 3500 {% endcomment %}
-{% assign volume = "" %}
-{% assign issue = "" %}
-{% assign page_range = "" %}
-{% assign numbers = details | replace: "–", "-" | replace: ":", "," | replace: ". ", "," | remove: "." | remove: " " | split: "," %}
-{% for number in numbers %}
-  {% if number contains "(" %}
-    {% assign volume = number | split: "(" | first %}
-    {% assign issue = number | split: "(" | last | remove: ")" %}
-  {% elsif number contains "-" %}
-    {% assign page_range = number | split: "-" %}
-  {% elsif number != "" and volume == "" %}
-    {% assign volume = number %}
-  {% elsif number != "" %}
-    {% assign page_range = number | split: "-" %}
-  {% endif %}
-{% endfor %}
+{% include paper-details.html paper=page %}
 
 <meta name="citation_title" content="{{ page.title | markdownify | strip_html | strip_newlines | strip | escape_once }}">
 {% for name in names %}
-  {% assign author = name | strip %}
-  {% comment %} "V. Savkiv." without the last dot {% endcomment %}
-  {% assign last_char = author | slice: -1 %}
-  {% if last_char == "." %}
-    {% assign length = author | size | minus: 1 %}
-    {% assign author = author | slice: 0, length %}
-  {% endif %}
-  {% if author != "" %}<meta name="citation_author" content="{{ author | escape_once }}">{% endif %}
+  <meta name="citation_author" content="{{ name | escape_once }}">
 {% endfor %}
 <meta name="citation_publication_date" content="{{ page.date | date: "%Y" }}">
 <meta name="citation_journal_title" content="{{ page.venue | strip | escape_once }}">

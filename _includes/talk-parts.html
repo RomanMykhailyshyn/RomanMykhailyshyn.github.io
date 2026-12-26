@@ -1,0 +1,56 @@
+{% comment %}
+  Splits the text of one talk into: authors, source (conference, pages and DOI).
+  Use: include talk-parts.html talk=post
+  The text of the talk is written like this:
+    Recommended citation: A. Author, B. Author, (2026). "Title." Conference, City, 2026, pp. 1-6, doi: [10.1000/xyz](https://doi.org/10.1000/xyz).
+  If it is written in another way, both stay empty.
+{% endcomment %}
+{% assign authors = "" %}
+{% assign source = "" %}
+{% assign citation_parts = include.talk.content | split: "Recommended citation:" %}
+{% if citation_parts.size > 1 %}
+  {% assign line = citation_parts[1] | split: "</p>" | first | split: "<img" | first | split: "<br" | first | split: "Abstract:" | first %}
+  {% assign line_low = line | downcase %}
+  {% assign title_low = include.talk.title | markdownify | strip_html | strip | downcase %}
+  {% if line_low contains title_low and line contains "(" %}
+    {% assign authors = line | split: "(" | first | strip %}
+    {% assign last_char = authors | slice: -1 %}
+    {% if last_char == "," %}
+      {% assign length = authors | size | minus: 1 %}
+      {% assign authors = authors | slice: 0, length %}
+    {% endif %}
+
+    {% comment %} What comes after the title, without the dot and quotation mark that close the title {% endcomment %}
+    {% assign start = line_low | split: title_low | first | size %}
+    {% assign length = title_low | size %}
+    {% assign start = start | plus: length %}
+    {% assign source = line | slice: start, 10000 %}
+    {% for i in (1..5) %}
+      {% assign first_char = source | slice: 0 %}
+      {% if first_char == "." or first_char == "," or first_char == " " or first_char == "”" or first_char == '"' %}
+        {% assign source = source | slice: 1, 10000 %}
+      {% endif %}
+    {% endfor %}
+    {% assign source = source | strip %}
+
+    {% comment %} The DOI in the same form as on the Publications page {% endcomment %}
+    {% if source contains "doi: 10." %}
+      {% assign doi_parts = source | split: "doi: " %}
+      {% assign doi = doi_parts[1] | strip %}
+      {% assign last_char = doi | slice: -1 %}
+      {% if last_char == "." %}
+        {% assign length = doi | size | minus: 1 %}
+        {% assign doi = doi | slice: 0, length %}
+      {% endif %}
+      {% capture source %}{{ doi_parts[0] }}DOI:&nbsp;<a href="https://doi.org/{{ doi }}">{{ doi }}</a>{% endcapture %}
+    {% elsif source contains "doi: <a" %}
+      {% assign link_text = source | split: "doi: <a" | last | split: ">" %}
+      {% assign link_start = link_text[1] | slice: 0, 3 %}
+      {% if link_start == "10." %}
+        {% assign source = source | replace: "doi: <a", "DOI:&nbsp;<a" %}
+      {% else %}
+        {% assign source = source | replace: "doi: <a", "<a" %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+{% endif %}

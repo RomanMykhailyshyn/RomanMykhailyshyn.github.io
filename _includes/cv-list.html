@@ -1,0 +1,13 @@
+{% comment %}
+  Papers, talks or courses in the CV, newest first, with the years in the left column.
+  Use: include cv-list.html entries=site.publications
+{% endcomment %}
+{% assign shown_year = "" %}
+{% for post in include.entries reversed %}
+{% assign year = post.date | date: "%Y" %}
+<div class="cv__entry">
+{% if year != shown_year %}<span class="cv__years">{{ year }}</span>{% endif %}
+{% if post.collection == "publications" %}{% include archive-single-publication.html %}{% elsif post.collection == "talks" %}{% include archive-single-talk.html pictures=false %}{% else %}{% include archive-single-course.html pictures=false %}{% endif %}
+</div>
+{% assign shown_year = year %}
+{% endfor %}

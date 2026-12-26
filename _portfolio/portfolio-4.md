@@ -58,12 +58,12 @@ To download the dataset obtained for the gripper with different nozzle diameters
 ## Results Presentation
 
 * R. Mykhailyshyn, T. Motoda, I. Virgala, A. Majewicz Fey, Y. Domae, &quot;Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters.&quot; <i>IEEE/SICE International Symposium on System Integration (SII) 2027</i>, Accepted.
-* R. Mykhailyshyn, A. Majewicz Fey &quot; Low-Contact Grasping of Soft Tissue Using a Novel Vortex Gripper.&quot; <i>IEEE 2024 International Symposium on Medical Robotics (ISMR 2024)</i> [IEEE](https://doi.org/10.1109/ISMR63436.2024.10585970).
+* R. Mykhailyshyn, A. Majewicz Fey &quot; [Low-Contact Grasping of Soft Tissue Using a Novel Vortex Gripper](/talks/2024-ISMR).&quot; <i>IEEE 2024 International Symposium on Medical Robotics (ISMR 2024)</i> [IEEE](https://doi.org/10.1109/ISMR63436.2024.10585970).
 * R. Mykhailyshyn, A. Majewicz Fey &quot; Low-Contact Grasping of Soft Tissue with Complex Geometry using a Novel Vortex Gripper.&quot; <i>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2023) Workshop on Robotics for the Gut</i>.
 
 
 ## Publications
 
 * R. Mykhailyshyn, T. Motoda, I. Virgala, A. Majewicz Fey, Y. Domae, &quot;Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters.&quot; <i>IEEE/SICE International Symposium on System Integration (SII) 2027</i>, Accepted.
-* R. Mykhailyshyn, A. Majewicz Fey, &quot;Investigating a Fluidic Vortex Grasping Mechanism for Complex Objects and Bio-Inspired Tissue.&quot; <i>IEEE Access</i> [IEEE](https://doi.org/10.1109/ACCESS.2026.3706808).
-* R. Mykhailyshyn, A. Majewicz Fey &quot; Low-Contact Grasping of Soft Tissue Using a Novel Vortex Gripper.&quot; <i>IEEE 2024 International Symposium on Medical Robotics (ISMR 2024)</i> [IEEE](https://doi.org/10.1109/ISMR63436.2024.10585970).
+* R. Mykhailyshyn, A. Majewicz Fey, &quot;[Investigating a Fluidic Vortex Grasping Mechanism for Complex Objects and Bio-Inspired Tissue](/publication/2026-Investigating%20a%20Fluidic%20Vortex%20Grasping%20Mechanism%20for%20Complex%20Objects%20and%20Bio-Inspired%20Tissue).&quot; <i>IEEE Access</i> [IEEE](https://doi.org/10.1109/ACCESS.2026.3706808).
+* R. Mykhailyshyn, A. Majewicz Fey &quot; [Low-Contact Grasping of Soft Tissue Using a Novel Vortex Gripper](/talks/2024-ISMR).&quot; <i>IEEE 2024 International Symposium on Medical Robotics (ISMR 2024)</i> [IEEE](https://doi.org/10.1109/ISMR63436.2024.10585970).

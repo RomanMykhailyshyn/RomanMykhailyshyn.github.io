@@ -1,19 +1,25 @@
 # main links links
+# "collection" is the folder whose pages belong to the menu item: the item stays marked while they are open
 main:
   - title: "Publications"
     url: /publications/
+    collection: publications
 
   - title: "Talks"
-    url: /talks/    
+    url: /talks/
+    collection: talks
 
   - title: "Teaching"
-    url: /teaching/    
-    
+    url: /teaching/
+    collection: teaching
+
   - title: "Projects"
     url: /portfolio/
-        
+    collection: portfolio
+
   - title: "Posts"
     url: /year-archive/
-    
+    collection: posts
+
   - title: "CV"
     url: /cv/

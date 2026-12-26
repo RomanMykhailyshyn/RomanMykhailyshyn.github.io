@@ -1,0 +1,13 @@
+{% comment %} One entry of the Posts page: title, date, beginning of the text and a small picture {% endcomment %}
+{% include base_path %}
+{% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+{% include entry-parts.html entry=post %}
+
+<article class="publication{% if picture != "" %} publication--picture{% endif %}">
+  {% include entry-picture.html %}
+  <div class="publication__body">
+    <h3 class="publication__title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h3>
+    <p class="publication__source"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+    {% unless include.short %}<div class="publication__text">{{ intro }}</div>{% endunless %}
+  </div>
+</article>

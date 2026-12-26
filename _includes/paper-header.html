@@ -1,0 +1,28 @@
+{% comment %}
+  Top of a paper page: authors, journal and DOI, the project it belongs to, and link buttons.
+  The buttons are the links from the first line of the text, "[Project page](...) [Download paper here](...)".
+  Result: paper_text, the text of the page without that line.
+{% endcomment %}
+{% include publication-parts.html paper=page %}
+{% include own-name.html %}
+{% include related-project.html paper=page %}
+
+{% assign paper_text = content %}
+{% assign first_line = content | split: "</p>" | first %}
+{% assign buttons = "" %}
+{% if first_line contains "Download paper here</a>" %}
+  {% assign buttons = first_line | remove_first: "<p>" | replace: "<a href", '<a class="link-button" href' | replace: "Download paper here", "Read the paper" %}
+  {% assign paper_text = content | remove_first: first_line | remove_first: "</p>" %}
+{% endif %}
+
+{% if authors != "" %}
+  <p class="publication__authors">{{ authors }}</p>
+  <p class="publication__source">{{ journal }}, {{ page.date | date: "%Y" }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}{% if page.paperurl and page.paperurl != "" and page.paperurl != doi_url %}{% unless buttons contains page.paperurl %} &middot; <a href="{{ page.paperurl }}">Publisher page</a>{% endunless %}{% endif %}</p>
+{% else %}
+  <p class="publication__source">Published in <i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
+{% endif %}
+{% if related_project %}{% unless buttons contains related_project.url %}
+  <p class="publication__source">Project: <a href="{{ base_path }}{{ related_project.url }}">{{ related_project.title }}</a></p>
+{% endunless %}{% endif %}
+{% assign button_list = buttons | split: "</a>" | reverse %}
+<p class="link-buttons">{% for button in button_list %}{{ button | strip | append: "</a>" }} {% endfor %}<a class="link-button" href="#cite">Cite</a></p>

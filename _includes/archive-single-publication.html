@@ -8,15 +8,7 @@
 {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
 {% include publication-parts.html paper=post %}
 
-{% comment %} The site owner's name in bold; only the first spelling found is marked {% endcomment %}
-{% assign spellings = "Roman Mykhailyshyn|R. Mykhailyshyn|Mykhailyshyn Roman|Mykhailyshyn, R.|Mykhailyshyn R.|Mykhailyshyn R" | split: "|" %}
-{% for spelling in spellings %}
-  {% if authors contains spelling %}
-    {% assign bold = spelling | prepend: "<strong>" | append: "</strong>" %}
-    {% assign authors = authors | replace_first: spelling, bold %}
-    {% break %}
-  {% endif %}
-{% endfor %}
+{% include own-name.html %}
 
 <article class="publication" itemscope itemtype="http://schema.org/ScholarlyArticle">
   <h3 class="publication__title" itemprop="headline"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h3>

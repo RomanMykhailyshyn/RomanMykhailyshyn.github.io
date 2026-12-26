@@ -1,0 +1,20 @@
+{% comment %}
+  One project on the Projects page: picture, title and the sentence from "description" in the project's file.
+  The picture is images/small/<name>.jpg, a small copy of the picture in "excerpt"; without a small copy the picture itself is used.
+{% endcomment %}
+{% include base_path %}
+{% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+{% assign picture_tag = post.excerpt | split: "<img" | last | split: ">" | first | replace: "'", '"' %}
+{% assign picture = picture_tag | split: 'src="' | last | split: '"' | first %}
+{% assign small_path = picture | replace_first: "/images/", "/images/small/" %}
+{% assign small_file = site.static_files | where: "path", small_path | first %}
+{% if small_file %}{% assign picture = small_path %}{% endif %}
+{% assign picture_alt = picture_tag | split: 'alt="' | last | split: '"' | first %}
+
+<article class="project">
+  <a class="project__picture" href="{{ base_path }}{{ post.url }}" tabindex="-1"><img src="{{ picture }}" alt="{{ picture_alt }}"></a>
+  <div>
+    <h2 class="project__title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h2>
+    <p class="project__text">{{ post.description }}</p>
+  </div>
+</article>

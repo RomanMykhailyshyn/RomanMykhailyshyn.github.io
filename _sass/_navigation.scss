@@ -241,12 +241,18 @@
                 transform: scaleX(0); /* hide*/
       }
 
-      &:hover:before {
+      &:hover:before,
+      &[aria-current]:before {
         -webkit-transform: scaleX(1);
             -ms-transform: scaleX(1);
                 transform: scaleX(1); /* reveal*/
       }
     }
+  }
+
+  /* the section of the current page */
+  a[aria-current] {
+    color: $text-color;
   }
 
   .hidden-links {

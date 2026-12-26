@@ -13,7 +13,14 @@
               {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            {% comment %} The section of the current page is marked: "page" on the list itself, "true" on the pages below it {% endcomment %}
+            {% assign current = "" %}
+            {% if link.url == page.url %}
+              {% assign current = "page" %}
+            {% elsif page.collection and page.collection == link.collection %}
+              {% assign current = "true" %}
+            {% endif %}
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if current != "" %} aria-current="{{ current }}"{% endif %}>{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>

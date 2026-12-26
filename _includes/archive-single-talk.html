@@ -1,42 +1,27 @@
+{% comment %}
+  One entry of the Talks page: title, authors, conference and DOI, kind of talk, place and month.
+  Authors and conference are read from the "Recommended citation" in the text of the talk, see talk-parts.html.
+  A talk without a citation shows its venue and the beginning of its text.
+  Use: include archive-single-talk.html [pictures=false]
+{% endcomment %}
 {% include base_path %}
+{% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+{% include talk-parts.html talk=post %}
+{% include own-name.html %}
+{% include entry-parts.html entry=post %}
+{% if include.pictures == false %}{% assign picture = "" %}{% endif %}
 
-{% if post.header.teaser %}
-  {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-{% else %}
-  {% assign teaser = site.teaser %}
-{% endif %}
-
-{% if post.id %}
-  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% else %}
-  {% assign title = post.title %}
-{% endif %}
-
-<div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    {% if include.type == "grid" and teaser %}
-      <div class="archive__item-teaser">
-        <img src=
-          {% if teaser contains "://" %}
-            "{{ teaser }}"
-          {% else %}
-            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
-          {% endif %}
-          alt="">
-      </div>
+<article class="publication{% if picture != "" %} publication--picture{% endif %}">
+  {% include entry-picture.html %}
+  <div class="publication__body">
+    <h3 class="publication__title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h3>
+    {% if authors != "" %}<p class="publication__authors">{{ authors }}</p>{% endif %}
+    {% if source != "" %}
+      <p class="publication__source">{{ source }}</p>
+    {% else %}
+      <p class="publication__source"><i>{{ post.venue }}</i></p>
+      {% unless include.pictures == false %}{% if intro != "" %}<div class="publication__text">{{ intro }}</div>{% endif %}{% endunless %}
     {% endif %}
-    <h2 class="archive__item-title" itemprop="headline">
-      {% if post.link %}
-        <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
-      {% else %}
-        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
-      {% endif %}
-    </h2>
-    {% if post.read_time %}
-      <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
-    {% endif %}
-    {% if post.date %}<p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
-    {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{{post.type}}, {{ post.venue }},  {{post.location}} {% endif %}
-    {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>{% endif %}
-  </article>
-</div>
+    <p class="publication__source">{{ post.type }} &middot; {{ post.location }} &middot; <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%B %Y" }}</time>{% if post.content contains "youtube.com/embed" %} &middot; <a href="{{ base_path }}{{ post.url }}">Video</a>{% endif %}</p>
+  </div>
+</article>

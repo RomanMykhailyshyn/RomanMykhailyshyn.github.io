@@ -1,0 +1,36 @@
+{% comment %}
+  Details of one paper, read from its own fields. Results: names (list of authors), volume, issue, page_range (first and last page),
+  and authors, journal, details, doi, doi_url from publication-parts.html.
+  Authors come from the citation, where names are written as "A. Author, B. Author".
+  If the names there are written in another way, list them in the paper's file:
+    authors: ["Anna Author", "Boris Author"]
+  Use: include paper-details.html paper=page
+{% endcomment %}
+{% include publication-parts.html paper=include.paper %}
+
+{% if include.paper.authors %}
+  {% assign names = include.paper.authors %}
+{% else %}
+  {% assign names = authors | replace: " and ", "," | replace: "&", "," | split: "," %}
+{% endif %}
+{% comment %} "V. Savkiv." without the last dot, and no empty names {% endcomment %}
+{% capture clean_names %}{% for name in names %}{% assign author = name | strip %}{% assign last_char = author | slice: -1 %}{% if last_char == "." %}{% assign length = author | size | minus: 1 %}{% assign author = author | slice: 0, length %}{% endif %}{% if author != "" %}{{ author }}|{% endif %}{% endfor %}{% endcapture %}
+{% assign names = clean_names | split: "|" %}
+
+{% comment %} "41(11), 3485-3500." is volume 41, issue 11, pages 3485 to 3500 {% endcomment %}
+{% assign volume = "" %}
+{% assign issue = "" %}
+{% assign page_range = "" %}
+{% assign numbers = details | replace: "–", "-" | replace: ":", "," | replace: ". ", "," | remove: "." | remove: " " | split: "," %}
+{% for number in numbers %}
+  {% if number contains "(" %}
+    {% assign volume = number | split: "(" | first %}
+    {% assign issue = number | split: "(" | last | remove: ")" %}
+  {% elsif number contains "-" %}
+    {% assign page_range = number | split: "-" %}
+  {% elsif number != "" and volume == "" %}
+    {% assign volume = number %}
+  {% elsif number != "" %}
+    {% assign page_range = number | split: "-" %}
+  {% endif %}
+{% endfor %}

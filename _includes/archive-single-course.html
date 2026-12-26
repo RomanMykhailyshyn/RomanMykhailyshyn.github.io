@@ -1,0 +1,13 @@
+{% comment %} One entry of the Teaching page: title, kind of course, university and a small picture. Use: include archive-single-course.html [pictures=false] {% endcomment %}
+{% include base_path %}
+{% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+{% include entry-parts.html entry=post %}
+{% if include.pictures == false %}{% assign picture = "" %}{% endif %}
+
+<article class="publication{% if picture != "" %} publication--picture{% endif %}">
+  {% include entry-picture.html %}
+  <div class="publication__body">
+    <h3 class="publication__title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h3>
+    <p class="publication__source">{{ post.type }}, <i>{{ post.venue }}</i>{% if include.pictures == false %}, {{ post.date | date: "%Y" }}{% endif %}</p>
+  </div>
+</article>

@@ -1,0 +1,2 @@
+{% comment %} The small picture beside an entry of a list; it leads to the same page as the title {% endcomment %}
+{% if picture != "" %}<a class="publication__picture{% if post.collection == "teaching" %} publication__picture--whole{% endif %}" href="{{ base_path }}{{ post.url }}" tabindex="-1"><img src="{{ picture }}" alt="{{ picture_alt }}"></a>{% endif %}

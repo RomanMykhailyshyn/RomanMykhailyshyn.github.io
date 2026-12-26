@@ -1,0 +1,51 @@
+{% comment %}
+  The recommended citation of a paper and its BibTeX entry with a copy button.
+  Everything is read from the paper's own fields, see paper-details.html. A series of books makes a chapter (@incollection).
+{% endcomment %}
+{% include paper-details.html paper=page %}
+{% assign open = "{" %}
+{% assign close = "}" %}
+{% assign bib_type = "article" %}
+{% assign bib_source = "journal" %}
+{% if page.venue contains "Lecture Notes" %}
+  {% assign bib_type = "incollection" %}
+  {% assign bib_source = "booktitle" %}
+{% endif %}
+
+{% assign bib_authors = names | join: " and " %}
+
+{% comment %} The key is made of the last name of the first author, the year and the first longer word of the title: mykhailyshyn2026artis {% endcomment %}
+{% assign bib_name = names[0] | split: " " | last | downcase | replace: "á", "a" | replace: "č", "c" | replace: "ł", "l" | replace: "ň", "n" | replace: "š", "s" | replace: "ž", "z" | replace: "ö", "o" | replace: "ó", "o" | replace: "ý", "y" | replace: "ľ", "l" %}
+{% assign bib_word = "" %}
+{% assign title_words = page.title | strip | downcase | split: " " %}
+{% for word in title_words %}
+  {% assign word_length = word | size %}
+  {% if word_length > 3 and bib_word == "" %}{% assign bib_word = word | slugify | remove: "-" %}{% endif %}
+{% endfor %}
+
+<h2 id="cite">Citation</h2>
+<p>{{ page.citation | replace: "). &quot; ", "). &quot;" }}</p>
+<pre class="bibtex" id="bibtex">@{{ bib_type }}{{ open }}{{ bib_name }}{{ page.date | date: "%Y" }}{{ bib_word }},
+  title     = {{ open }}{{ open }}{{ page.title | strip | escape_once | replace: "&amp;", "\&amp;" }}{{ close }}{{ close }},
+  author    = {{ open }}{{ bib_authors | escape_once }}{{ close }},
+  {{ bib_source | append: "         " | slice: 0, 9 }} = {{ open }}{{ page.venue | strip | escape_once | replace: "&amp;", "\&amp;" }}{{ close }},
+  year      = {{ open }}{{ page.date | date: "%Y" }}{{ close }}{% if volume != "" %},
+  volume    = {{ open }}{{ volume }}{{ close }}{% endif %}{% if issue != "" %},
+  number    = {{ open }}{{ issue }}{{ close }}{% endif %}{% if page_range[0] %},
+  pages     = {{ open }}{{ page_range | join: "--" }}{{ close }}{% endif %}{% if doi != "" %},
+  doi       = {{ open }}{{ doi }}{{ close }}{% endif %}
+}</pre>
+<p><button type="button" class="link-button" id="copy-bibtex" hidden>Copy BibTeX</button></p>
+<script>
+(function () {
+  var button = document.getElementById("copy-bibtex");
+  if (!navigator.clipboard) { return; }
+  button.hidden = false;
+  button.addEventListener("click", function () {
+    navigator.clipboard.writeText(document.getElementById("bibtex").textContent.trim()).then(function () {
+      button.textContent = "Copied";
+      setTimeout(function () { button.textContent = "Copy BibTeX"; }, 2000);
+    });
+  });
+})();
+</script>

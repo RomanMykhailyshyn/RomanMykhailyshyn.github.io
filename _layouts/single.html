@@ -36,6 +36,10 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          {% include paper-header.html %}
+        {% elsif page.collection == 'posts' %}
+          <p class="publication__source"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -43,7 +47,8 @@ layout: default
         {% endif %}
         
              
-        {% if page.citation and page.paperurl %}
+        {% if page.collection == 'publications' %}
+        {% elsif page.citation and page.paperurl %}
           <p>Recommended citation: {{ page.citation }} <a href="{{ page.paperurl }}"><u>{{ page.paperurl }}</u></a></p>
         {% elsif page.citation %}
           <p>Recommended citation: {{ page.citation }} </p>
@@ -52,8 +57,14 @@ layout: default
         </header>
       {% endunless %}
 
-      <section class="page__content" itemprop="text">
-        {% include lazy-media.html html=content %}
+      <section class="page__content{% if page.collection == "posts" or page.collection == "talks" %} page__content--photos{% endif %}" itemprop="text">
+        {% if page.collection == 'publications' %}
+          <h2>Abstract</h2>
+          {{ paper_text }}
+          {% include bibtex.html %}
+        {% else %}
+          {% include lazy-media.html html=content %}
+        {% endif %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 
@@ -80,9 +91,9 @@ layout: default
       {% if site.data.ui-text[site.locale].related_label %}
         <h4 class="page__related-title">{{ site.data.ui-text[site.locale].related_label | default: "You May Also Enjoy" }}</h4>
       {% endif %}
-      <div class="grid__wrapper">
+      <div class="related-posts">
         {% for post in site.related_posts limit:4 %}
-          {% include archive-single.html type="grid" %}
+          {% include archive-single-post.html short=true %}
         {% endfor %}
       </div>
     </div>

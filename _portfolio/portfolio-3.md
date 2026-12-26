@@ -24,7 +24,7 @@ The project partially funded by AIST, JSPS, [New Energy and Industrial Technolog
 
 ## Publications
 
-* J. Carreon, F. Erich, R. Mykhailyshyn, T. Motoda, R. Hanai, Y. Domae, A Flexible Field-Based Policy Learning Framework for Diverse Robotic Systems and Sensors. IEEE/SICE International Symposium on System Integration (SII) 2026, 1192-1197.
+* J. Carreon, F. Erich, R. Mykhailyshyn, T. Motoda, R. Hanai, Y. Domae, [A Flexible Field-Based Policy Learning Framework for Diverse Robotic Systems and Sensors](/talks/2026-SII_2). IEEE/SICE International Symposium on System Integration (SII) 2026, 1192-1197.
 * T. Motoda, M. Murooka, S. Keisuke, H. Oh, R. Nakajo, S. Miwa, R. Mykhailyshyn, H. Duarte, Y. Domae, Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning. IEEE International Conference on Robotics & Automation (ICRA) 2027, Under review.
 * S. Iwakata, T. Motoda, R. Yamada, K. Makihara, R. Nakajo, K. Tanaka, M. Murooka, R. Mykhailyshyn, H. Kataoka, S. Morishima, Y. Domae, Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining, IEEE/SICE International Symposium on System Integration (SII) 2027, Under review.
 * Y. Delgado, J. Carreon, F. Erich, R. Mykhailyshyn, T. Motoda, K. Makihara, Y. Domae, Peg-in-Bench: A Modular Benchmark for High-Precision Robotic Insertion, IEEE/SICE International Symposium on System Integration (SII) 2027, Under review.

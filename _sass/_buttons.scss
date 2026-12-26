@@ -151,3 +151,49 @@
     font-size: $type-size-7;
   }
 }
+
+/*
+   Quiet button for links: paper, project page, CV as PDF
+   ========================================================================== */
+
+.link-buttons {
+  margin: 1em 0 0;
+}
+
+.link-button {
+  display: inline-block;
+  margin: 0 0.4em 0.4em 0;
+  padding: 0.3em 0.9em;
+  color: $link-color;
+  font-family: $sans-serif;
+  font-size: 0.9375em;
+  line-height: 1.5;
+  text-decoration: none !important;
+  background: #fff;
+  border: 1px solid mix(#fff, $link-color, 55%);
+  border-radius: $border-radius;
+  cursor: pointer;
+
+  &:hover {
+    color: $link-color-hover;
+    border-color: $link-color;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+/* BibTeX entry of a paper */
+.bibtex {
+  margin: 0 0 0.8em;
+  padding: 0.9em 1.1em;
+  font-family: $monospace;
+  font-size: 0.8125em;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: $code-background-color;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+}

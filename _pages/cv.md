@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: cv
 title: "CV"
 permalink: /cv/
 description: "Curriculum vitae of Roman Mykhailyshyn, Senior Research Scientist at AIST: education, positions, awards, editorial work and publications."
@@ -8,13 +8,13 @@ redirect_from:
   - /resume
 ---
 
-<a href="/files/CV_Mykhailyshyn_2026.pdf" target="_blank" rel="noopener">CV_pdf</a>
+<a class="link-button" href="/files/CV_Mykhailyshyn_2026.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
 
 Education
 ======
-* B.S. in Automation and Computer-Integrated Technologies, TNTU, 2013
-* M.S. in Mechatronics, Robotics, and Automation Engineering, TNTU, 2014
-* Ph.D in Engineering Science, Ternopil Ivan Puluj National Technical University (TNTU), 2018
+* 2018: Ph.D in Engineering Science, Ternopil Ivan Puluj National Technical University (TNTU)
+* 2014: M.S. in Mechatronics, Robotics, and Automation Engineering, TNTU
+* 2013: B.S. in Automation and Computer-Integrated Technologies, TNTU
 
 Work experience
 ======
@@ -106,22 +106,16 @@ Editing Activities
 
 Publications
 ======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+{% include cv-list.html entries=site.publications %}
+
 Talks and Conference Papers
 ======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
+{% include cv-list.html entries=site.talks %}
+
 Teaching
 ======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+{% include cv-list.html entries=site.teaching %}
+
 Miscellaneous
 ======
 * Photography

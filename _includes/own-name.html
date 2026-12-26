@@ -1,0 +1,12 @@
+{% comment %}
+  Makes the site owner's name bold in a list of authors; only the first spelling found is marked.
+  Use: put the names in the variable "authors", then: include own-name.html
+{% endcomment %}
+{% assign spellings = "Roman Mykhailyshyn|R. Mykhailyshyn|Mykhailyshyn Roman|Mykhailyshyn, R.|Mykhailyshyn R.|Mykhailyshyn R" | split: "|" %}
+{% for spelling in spellings %}
+  {% if authors contains spelling %}
+    {% assign bold = spelling | prepend: "<strong>" | append: "</strong>" %}
+    {% assign authors = authors | replace_first: spelling, bold %}
+    {% break %}
+  {% endif %}
+{% endfor %}

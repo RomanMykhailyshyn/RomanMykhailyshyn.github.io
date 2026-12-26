@@ -1,0 +1,36 @@
+{% comment %}
+  Prepares one talk, post or course for a list. Results:
+    picture, picture_alt   the first picture of the entry and its description, both empty if there is none
+    intro                  the beginning of the text without pictures
+  A small copy of the picture with the same file name in images/small/ is used if there is one.
+  To choose another picture, write in the entry's file:
+    picture: /images/name.jpg
+    picture_alt: "What the picture shows"
+  Use: include entry-parts.html entry=post
+{% endcomment %}
+{% assign picture = "" %}
+{% assign picture_alt = "" %}
+{% assign picture_parts = include.entry.content | split: "<img" %}
+{% if picture_parts.size > 1 %}
+  {% assign picture_tag = picture_parts[1] | split: ">" | first %}
+  {% if picture_tag contains 'src="' %}{% assign quote = '"' %}{% else %}{% assign quote = "'" %}{% endif %}
+  {% assign src_mark = "src=" | append: quote %}
+  {% assign alt_mark = "alt=" | append: quote %}
+  {% assign picture = picture_tag | split: src_mark | last | split: quote | first %}
+  {% if picture_tag contains alt_mark %}
+    {% assign picture_alt = picture_tag | split: alt_mark | last | split: quote | first %}
+  {% endif %}
+{% endif %}
+{% if include.entry.picture %}
+  {% assign picture = include.entry.picture %}
+  {% assign picture_alt = include.entry.picture_alt %}
+{% endif %}
+{% if picture != "" %}
+  {% assign small_path = picture | replace_first: "/images/", "/images/small/" %}
+  {% assign small_file = site.static_files | where: "path", small_path | first %}
+  {% if small_file %}{% assign picture = small_path %}{% endif %}
+{% endif %}
+
+{% assign intro_parts = include.entry.excerpt | markdownify | split: "<img" %}
+{% capture intro %}{% for part in intro_parts %}{% if forloop.first %}{{ part }}{% else %}{% assign tag_end = part | split: ">" | first | size | plus: 1 %}{{ part | slice: tag_end, 10000 }}{% endif %}{% endfor %}{% endcapture %}
+{% assign intro = intro | replace: "<br />", " " | replace: "<br/>", " " | replace: "<br>", " " | replace: "<h1 id=", "<p data-heading=" | replace: "</h1>", "</p>" | replace: "<h2 id=", "<p data-heading=" | replace: "</h2>", "</p>" | replace: "<p> </p>", "" | strip %}

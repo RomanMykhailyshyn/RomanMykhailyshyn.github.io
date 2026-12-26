@@ -129,6 +129,180 @@
   color: $muted-text-color;
 }
 
+.publication__text p + p {
+  margin-top: 0.5em;
+}
+
+/* An entry with a small picture: beside the text, on phones the text runs around it */
+.publication__picture {
+  float: right;
+  width: 110px;
+  margin: 0.25em 0 0.5em 1em;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: $border-radius;
+  }
+
+  @include breakpoint($small) {
+    width: 180px;
+    margin: 0.25em 0 0.25em 2em;
+  }
+}
+
+.publication--picture {
+  @include clearfix;
+
+  .publication__body {
+    @include breakpoint($small) {
+      display: flow-root; /* the text stays in its column */
+    }
+  }
+}
+
+/* Course banners keep their shape */
+.publication__picture--whole img {
+  aspect-ratio: auto;
+}
+
+/* "You may also enjoy" below a post */
+.related-posts {
+  display: grid;
+  gap: 1em 2em;
+
+  .publication {
+    margin: 0;
+  }
+
+  .publication__picture {
+    width: 110px;
+    margin: 0.25em 0 0 1em;
+  }
+
+  @include breakpoint($small) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+/*
+   Projects
+   ========================================================================== */
+
+.projects {
+  margin-top: 1.5em;
+
+  @include breakpoint($small) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2.5em;
+  }
+}
+
+/* The pictures of one row end on the same line, so the titles start on the same line too */
+.project {
+  margin-bottom: 2.4em;
+
+  @include breakpoint($small) {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+  }
+}
+
+.project__picture {
+  display: block;
+  align-self: end;
+
+  img {
+    display: block;
+    width: 100%;
+  }
+}
+
+.project__title {
+  margin: 0.7em 0 0.25em;
+  font-size: 1.0625em;
+  line-height: 1.35;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.project__text {
+  margin: 0;
+  line-height: 1.55;
+  color: $muted-text-color;
+}
+
+
+/*
+   CV: years in a column on the left, above the text on phones. The sitemap page has the same headings
+   ========================================================================== */
+
+.cv,
+.sitemap {
+  h2 {
+    margin: 2em 0 0.75em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid $heading-line-color;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.2em;
+  }
+
+  li {
+    margin-bottom: 0.4em;
+  }
+}
+
+.cv__years {
+  display: block;
+  color: $muted-text-color;
+}
+
+.cv__entry {
+  position: relative;
+  margin-bottom: 0.8em;
+
+  .publication {
+    margin: 0;
+  }
+
+  /* what belongs to the entry: place of work, department */
+  ul {
+    padding-left: 0;
+    list-style: none;
+    color: $muted-text-color;
+  }
+
+  ul li {
+    margin: 0;
+  }
+
+  @include breakpoint($small) {
+    min-height: 1.65em;
+    padding-left: 8.5em;
+
+    .cv__years {
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+  }
+}
+
+li.cv__entry {
+  list-style: none;
+  margin-left: -1.2em;
+}
+
 
 /*
    List view

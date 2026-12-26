@@ -5,7 +5,9 @@
 #main {
   @include container;
   @include clearfix;
+  width: 100%;
   margin-top: 2em;
+  margin-bottom: 3em;
   padding-left: 1em;
   padding-right: 1em;
 
@@ -44,6 +46,28 @@
 .page__lead {
   font-family: $global-font-family;
   font-size: $type-size-4;
+}
+
+/* Authors, journal, place and date under the title */
+.page__inner-wrap > header {
+  .publication__authors,
+  .publication__source {
+    margin: 0 0 0.25em;
+  }
+
+  .publication__source:last-child {
+    margin-bottom: 1.4em;
+  }
+
+  .page__title {
+    margin-bottom: 0.45em;
+    line-height: 1.15;
+  }
+}
+
+/* Photos in posts and talks do not touch the text */
+.page__content--photos p > img {
+  margin: 0.5em 0;
 }
 
 /* Text of a page, with the citation or date shown above it */
@@ -424,13 +448,15 @@
 
 .page__related {
   margin-top: 2em;
-  padding-top: 1em;
-  border-top: 1px solid $border-color;
   @include clearfix();
   float: left;
+  width: 100%;
 
+  /* the same column as the text of the page */
   @include breakpoint($large) {
-    @include pre(2.5 of 12);
+    @include span(10 of 12 last);
+    @include prefix(0.5 of 12);
+    @include suffix(2 of 12);
   }
 
   a {
@@ -440,7 +466,9 @@
 }
 
 .page__related-title {
-  margin-bottom: 10px;
+  margin: 0 0 1em;
+  padding-top: 2em;
+  border-top: 1px solid $border-color;
   font-size: $type-size-6;
   text-transform: uppercase;
 }

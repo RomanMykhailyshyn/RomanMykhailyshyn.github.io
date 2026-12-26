@@ -4,17 +4,8 @@
 
 .page__footer {
   @include clearfix;
-  float: left;
-  margin-left: 0;
-  margin-right: 0;
   width: 100%;
-  clear: both;
-  /* sticky footer fix start */
-  position: absolute;
-  bottom: 0em;
-  height: auto;
-  /* sticky footer fix end */
-  margin-top: 3em;
+  margin-top: auto; /* at the bottom of the window on short pages, see body in _base.scss */
   color: mix(#fff, $gray, 25%);
   background-color: $lighter-gray;
   border-top: 1px solid $light-gray;

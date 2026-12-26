@@ -1,0 +1,13 @@
+---
+layout: archive
+---
+{% comment %}
+  The CV text is a plain list, written like this:  * 2024 - 2025: Research Associate Professor
+  This layout moves the years at the start of an item into a column of their own.
+  Section titles become h2, because the page title "CV" is the only h1.
+{% endcomment %}
+{% assign cv_text = content | replace: "<h1", "<h2" | replace: "</h1>", "</h2>" %}
+{% assign cv_items = cv_text | split: "<li>" %}
+<div class="cv">
+{% for item in cv_items %}{% if forloop.first %}{{ item }}{% else %}{% assign years = item | split: ":" | first %}{% assign years_length = years | size %}{% assign century = years | slice: 0, 2 %}{% if century == "20" and years_length < 16 %}{% assign text_start = years_length | plus: 1 %}<li class="cv__entry"><span class="cv__years">{{ years | replace: " - ", "-" | replace: " – ", "-" | replace: "-", "&nbsp;– " }}</span> {{ item | slice: text_start, 100000 | lstrip }}{% else %}<li>{{ item }}{% endif %}{% endif %}{% endfor %}
+</div>
