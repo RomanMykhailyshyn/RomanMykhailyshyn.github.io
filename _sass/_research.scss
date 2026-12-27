@@ -107,7 +107,7 @@ $research-shapes: (
   position: relative;
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 0 0 1px rgba($research-ink, 0.05), 0 1px 3px rgba($research-ink, 0.08), 0 8px 22px rgba($research-ink, 0.08);
+  box-shadow: 0 0 0 1px rgba($research-ink, 0.09), 0 2px 6px rgba($research-ink, 0.07);
 }
 
 .research__field--mechanics,
@@ -412,9 +412,6 @@ $research-shapes: (
 
   .research__map {
     max-width: none;
-    padding: 1.5em 1.5em 1.6em;
-    border-radius: 20px;
-    background: linear-gradient(#eef3f9, #f7f9fc);
     font-size: clamp(11px, 1.62cqi, 14px);
   }
 
