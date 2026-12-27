@@ -23,11 +23,11 @@ The project partially funded by grant "Disassembly plans that take into account 
 ## Projects
 
 * [Soft Vortex Gripper for Dexterous Manipulation using Hand-Like Robots](https://doi.org/10.1109/ICRA57385.2026.11696920)
-    <br/><img src='/images/hand_f.jpg' alt='Vortex airflow in robot fingertips adds adhesion, so the hand can pick up a single card and pull out a Jenga block' width='600' height='200'><br />
+    <img class='project-figure' src='/images/hand_f.jpg' alt='Vortex airflow in robot fingertips adds adhesion, so the hand can pick up a single card and pull out a Jenga block' width='1200' height='401'>
 * [ARTiS: Adaptive Robotic Gripper for Enhanced Tool Manipulation in Assembly and Disassembly Applications](https://romanmykhailyshyn.github.io/artis/)
-    <br/><img src='/images/ARTiS_w.jpg' alt='Human hand grasping a hammer and a screwdriver, next to the ARTiS gripper holding a screwdriver with its jamming palm and adaptive fingertips' width='600' height='326'><br />
+    <img class='project-figure project-figure--right' src='/images/ARTiS_w.jpg' alt='Human hand grasping a hammer and a screwdriver, next to the ARTiS gripper holding a screwdriver with its jamming palm and adaptive fingertips' width='1200' height='653'>
 * [STIFF: Sectional Three-Dimensional Interactive Fin-Ray Fingers: Design, Grasping, and Learning in Robotics](https://romanmykhailyshyn.github.io/stiff/)
-    <br/><a href='https://romanmykhailyshyn.github.io/stiff/#figure-1'><picture><source media='(max-width: 600px)' srcset='/images/STIFF_figure1_phone.webp' width='1000' height='1483'><img src='/images/STIFF_figure1.webp' alt='STIFF fingers grasping a pear, a digital twin showing deformation, a sensorized YCB orange and the robot learning process' width='1600' height='1078'></picture></a><br />
+    <a href='https://romanmykhailyshyn.github.io/stiff/#figure-1'><img class='project-figure project-figure--top' src='/images/STIFF_figure1.webp' alt='STIFF fingers grasping a pear, a digital twin showing deformation and a sensorized YCB orange, each with its results' width='1600' height='1078'></a>
 * Bio-inspiration of clingfish suction cups using PolyJet 3D printing technology.
 
 ## Results Presentation

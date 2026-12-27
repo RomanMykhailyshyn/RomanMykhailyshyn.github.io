@@ -472,3 +472,30 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/*
+   Pictures of the projects on a project page, all in the same size. The whole picture is shown;
+   --right keeps the free space on its left, --top shows only the upper part of a tall picture.
+   ========================================================================== */
+
+.page__content .project-figure {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  margin: 0.6em 0 1.8em;
+  border: 1px solid $heading-line-color;
+  border-radius: 8px;
+  background: #fff;
+  aspect-ratio: 1600 / 784;
+  object-fit: contain;
+
+  &--right {
+    object-position: right;
+  }
+
+  &--top {
+    object-fit: cover;
+    object-position: top;
+  }
+}
