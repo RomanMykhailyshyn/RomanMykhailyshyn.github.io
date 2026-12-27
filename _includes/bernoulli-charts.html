@@ -1,0 +1,74 @@
+{% comment %}
+  Two charts for the page about Bernoulli grippers. The values are read from Figure 9 of the paper in Machines (2023)
+  and from Figure 13 of the paper in Applied Sciences (2022). Colors and sizes are in _sass/_guide.scss.
+{% endcomment %}
+<div class="guide-charts">
+<figure>
+  <h3>Lifting force and gap</h3>
+  <p>Gripper of 50&nbsp;mm diameter with a rounded 6&nbsp;mm nozzle, at 300&nbsp;kPa</p>
+  <svg class="chart" viewBox="0 0 380 266" role="img" aria-label="Line chart. At a gap of 0.15 mm the gripper pushes the object away with 8 N. The lifting force is highest at 0.3 mm with 20 N and falls to 5 N at 0.8 mm.">
+    <path class="chart__grid" d="M40 224.0H368"/>
+    <path class="chart__grid" d="M40 109.7H368"/>
+    <path class="chart__grid" d="M40 52.6H368"/>
+    <path class="chart__axis" d="M40 166.9H368"/>
+    <text x="33" y="228.5" text-anchor="end">−10</text>
+    <text x="33" y="171.4" text-anchor="end">0</text>
+    <text x="33" y="114.2" text-anchor="end">10</text>
+    <text x="33" y="57.1" text-anchor="end">20 N</text>
+    <text x="83.7" y="241" text-anchor="middle">0.2</text>
+    <text x="171.2" y="241" text-anchor="middle">0.4</text>
+    <text x="258.7" y="241" text-anchor="middle">0.6</text>
+    <text x="346.1" y="241" text-anchor="middle">0.8</text>
+    <text x="204.0" y="261" text-anchor="middle">Gap (mm)</text>
+    <path class="chart__wash chart__wash--push" d="M61.9 166.9V215.0L72.9 166.9z"/>
+    <path class="chart__wash" d="M72.9 166.9L83.7 119.7L105.6 66.3L127.5 52.0L149.3 55.4L171.2 68.6L214.9 100.6L258.7 119.7L302.4 130.7L346.1 135.7V166.9z"/>
+    <path class="chart__line chart__line--push" d="M61.9 215.0L72.9 166.9"/>
+    <path class="chart__line" d="M72.9 166.9L83.7 119.7L105.6 66.3L127.5 52.0L149.3 55.4L171.2 68.6L214.9 100.6L258.7 119.7L302.4 130.7L346.1 135.7"/>
+    <text class="chart__note" x="136.5" y="43.0">20 N at 0.3 mm</text>
+    <text class="chart__note" x="74.9" y="219.0">−8 N: pushes away</text>
+    <g class="chart__point"><path class="chart__cross" d="M61.9 26V224"/><circle class="chart__dot chart__dot--push" cx="61.9" cy="215.0" r="4.5"/><g class="chart__tip"><rect x="7.9" y="1.0" width="108" height="25" rx="4"/><text x="61.9" y="18.0" text-anchor="middle">0.15 mm: −8.4 N</text></g><rect class="chart__hit" x="40.0" y="24" width="32.8" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M83.7 26V224"/><circle class="chart__dot" cx="83.7" cy="119.7" r="4.5"/><g class="chart__tip"><rect x="29.7" y="1.0" width="108" height="25" rx="4"/><text x="83.7" y="18.0" text-anchor="middle">0.2 mm: 8.3 N</text></g><rect class="chart__hit" x="72.8" y="24" width="21.9" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M105.6 26V224"/><circle class="chart__dot" cx="105.6" cy="66.3" r="4.5"/><g class="chart__tip"><rect x="51.6" y="1.0" width="108" height="25" rx="4"/><text x="105.6" y="18.0" text-anchor="middle">0.25 mm: 17.6 N</text></g><rect class="chart__hit" x="94.7" y="24" width="21.9" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M127.5 26V224"/><circle class="chart__dot" cx="127.5" cy="52.0" r="4.5"/><g class="chart__tip"><rect x="73.5" y="1.0" width="108" height="25" rx="4"/><text x="127.5" y="18.0" text-anchor="middle">0.3 mm: 20.1 N</text></g><rect class="chart__hit" x="116.5" y="24" width="21.9" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M149.3 26V224"/><circle class="chart__dot" cx="149.3" cy="55.4" r="4.5"/><g class="chart__tip"><rect x="95.3" y="1.0" width="108" height="25" rx="4"/><text x="149.3" y="18.0" text-anchor="middle">0.35 mm: 19.5 N</text></g><rect class="chart__hit" x="138.4" y="24" width="21.8" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M171.2 26V224"/><circle class="chart__dot" cx="171.2" cy="68.6" r="4.5"/><g class="chart__tip"><rect x="117.2" y="1.0" width="108" height="25" rx="4"/><text x="171.2" y="18.0" text-anchor="middle">0.4 mm: 17.2 N</text></g><rect class="chart__hit" x="160.2" y="24" width="32.8" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M214.9 26V224"/><circle class="chart__dot" cx="214.9" cy="100.6" r="4.5"/><g class="chart__tip"><rect x="160.9" y="1.0" width="108" height="25" rx="4"/><text x="214.9" y="18.0" text-anchor="middle">0.5 mm: 11.6 N</text></g><rect class="chart__hit" x="193.1" y="24" width="43.8" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M258.7 26V224"/><circle class="chart__dot" cx="258.7" cy="119.7" r="4.5"/><g class="chart__tip"><rect x="204.7" y="1.0" width="108" height="25" rx="4"/><text x="258.7" y="18.0" text-anchor="middle">0.6 mm: 8.3 N</text></g><rect class="chart__hit" x="236.8" y="24" width="43.7" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M302.4 26V224"/><circle class="chart__dot" cx="302.4" cy="130.7" r="4.5"/><g class="chart__tip"><rect x="248.4" y="1.0" width="108" height="25" rx="4"/><text x="302.4" y="18.0" text-anchor="middle">0.7 mm: 6.3 N</text></g><rect class="chart__hit" x="280.5" y="24" width="43.7" height="200"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M346.1 26V224"/><circle class="chart__dot" cx="346.1" cy="135.7" r="4.5"/><g class="chart__tip"><rect x="270.0" y="1.0" width="108" height="25" rx="4"/><text x="324.0" y="18.0" text-anchor="middle">0.8 mm: 5.5 N</text></g><rect class="chart__hit" x="324.2" y="24" width="51.8" height="200"/></g>
+  </svg>
+  <p class="guide-source">Calculated. Source: <a href="/publication/2023-Optimization%20of%20Outer%20Diameter%20Bernoulli%20Gripper%20with%20Cylindrical%20Nozzle">Machines, 2023</a></p>
+  <details><summary>All values</summary>
+  <table><thead><tr><th>Gap</th><th>Lifting force</th></tr></thead><tbody>
+    <tr><td>0.15 mm</td><td>−8.4 N</td></tr>
+    <tr><td>0.2 mm</td><td>8.3 N</td></tr>
+    <tr><td>0.25 mm</td><td>17.6 N</td></tr>
+    <tr><td>0.3 mm</td><td>20.1 N</td></tr>
+    <tr><td>0.35 mm</td><td>19.5 N</td></tr>
+    <tr><td>0.4 mm</td><td>17.2 N</td></tr>
+    <tr><td>0.5 mm</td><td>11.6 N</td></tr>
+    <tr><td>0.6 mm</td><td>8.3 N</td></tr>
+    <tr><td>0.7 mm</td><td>6.3 N</td></tr>
+    <tr><td>0.8 mm</td><td>5.5 N</td></tr>
+  </tbody></table></details>
+</figure>
+<figure>
+  <h3>Lifting force and supply pressure</h3>
+  <p>Gripper of 60&nbsp;mm diameter with a ring nozzle, at a gap of 0.25&nbsp;mm</p>
+  <svg class="chart" viewBox="0 0 380 266" role="img" aria-label="Column chart. The lifting force grows with the supply pressure: 16 N at 100 kPa, 29 N at 200 kPa, 39 N at 300 kPa, 47 N at 400 kPa and 57 N at 500 kPa.">
+    <path class="chart__bar" d="M35.6 224V176.5q0 -4 4 -4h16q4 0 4 4V224z"><title>100 kPa: 16.0 N</title></path>
+    <text class="chart__note" x="47.6" y="164.5" text-anchor="middle">16 N</text><text x="47.6" y="241" text-anchor="middle">100</text>
+    <path class="chart__bar" d="M106.8 224V134.1q0 -4 4 -4h16q4 0 4 4V224z"><title>200 kPa: 29.1 N</title></path>
+    <text class="chart__note" x="118.8" y="122.1" text-anchor="middle">29 N</text><text x="118.8" y="241" text-anchor="middle">200</text>
+    <path class="chart__bar" d="M178.0 224V102.8q0 -4 4 -4h16q4 0 4 4V224z"><title>300 kPa: 38.8 N</title></path>
+    <text class="chart__note" x="190.0" y="90.8" text-anchor="middle">39 N</text><text x="190.0" y="241" text-anchor="middle">300</text>
+    <path class="chart__bar" d="M249.2 224V77.0q0 -4 4 -4h16q4 0 4 4V224z"><title>400 kPa: 46.8 N</title></path>
+    <text class="chart__note" x="261.2" y="65.0" text-anchor="middle">47 N</text><text x="261.2" y="241" text-anchor="middle">400</text>
+    <path class="chart__bar" d="M320.4 224V45.4q0 -4 4 -4h16q4 0 4 4V224z"><title>500 kPa: 56.6 N</title></path>
+    <text class="chart__note" x="332.4" y="33.4" text-anchor="middle">57 N</text><text x="332.4" y="241" text-anchor="middle">500</text>
+    <path class="chart__axis" d="M12 224H368"/>
+    <text x="190.0" y="261" text-anchor="middle">Supply pressure (kPa)</text>
+  </svg>
+  <p class="guide-source">Calculated. Source: <a href="/publication/2022-Influence%20of%20Inlet%20Parameters%20on%20Power%20Characteristics%20of%20Bernoulli%20Gripping%20Devices%20for%20Industrial%20Robots">Applied Sciences, 2022</a></p>
+</figure>
+</div>

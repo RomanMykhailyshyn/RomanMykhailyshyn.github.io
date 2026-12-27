@@ -1,0 +1,321 @@
+/* ==========================================================================
+   GUIDE (page about Bernoulli grippers): drawing, charts, tables, videos
+   ========================================================================== */
+
+$guide-ink   : #1b2b4b;
+$guide-lift  : #2f6db3; /* lifts the object */
+$guide-push  : #c5500e; /* pushes the object away */
+
+/* a picture with text beside it; below each other on phones */
+.guide-split,
+.guide-charts,
+.guide-videos {
+  display: grid;
+  gap: 1.8em 2em;
+  margin: 1.6em 0 1.8em;
+
+  figure {
+    display: block;
+    min-width: 0;
+    margin: 0;
+  }
+
+  img {
+    width: 100%;
+    margin: 0;
+  }
+
+  figcaption {
+    margin: 0.6em 0 0;
+  }
+}
+
+.guide-split {
+  align-items: start;
+
+  @include breakpoint($small) {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
+
+  &--photo {
+    @include breakpoint($small) {
+      grid-template-columns: 220px minmax(0, 1fr);
+    }
+
+    figure {
+      max-width: 220px;
+    }
+  }
+
+  > div > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+.guide-charts,
+.guide-videos {
+  align-items: start;
+
+  @include breakpoint($small) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+.page__content .guide-source,
+.guide-split figcaption,
+.guide-videos figcaption {
+  color: $muted-text-color;
+  font-family: $global-font-family;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+/* steps with the same numbers as in the drawing */
+.page__content .guide-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+
+  li {
+    position: relative;
+    margin: 0 0 1em;
+    padding-left: 2.3em;
+    line-height: 1.5;
+    counter-increment: step;
+
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1.6em;
+      height: 1.6em;
+      border-radius: 50%;
+      background: $guide-ink;
+      color: #fff;
+      font-size: 0.95em;
+      font-weight: bold;
+      line-height: 1.6em;
+      text-align: center;
+      content: counter(step);
+    }
+  }
+
+  strong {
+    display: block;
+  }
+}
+
+/* charts */
+.guide-charts {
+  h3 {
+    margin: 0;
+  }
+
+  h3 + p {
+    margin: 0.2em 0 0.6em;
+    color: $muted-text-color;
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
+
+  details {
+    margin-top: 0.4em;
+    font-size: 0.85rem;
+  }
+
+  summary {
+    color: $link-color;
+    cursor: pointer;
+  }
+
+  table {
+    display: table;
+    width: auto;
+    margin: 0.6em 0 0;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.page__content .guide-source {
+  margin: 0.4em 0 0;
+}
+
+/* videos keep their shape, also before the page script has run */
+.guide-videos iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.chart {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  text {
+    fill: $muted-text-color;
+    font-size: 13px;
+  }
+
+  &__grid,
+  &__axis,
+  &__cross {
+    fill: none;
+    stroke: $heading-line-color;
+    stroke-width: 1;
+  }
+
+  &__axis {
+    stroke: $gray;
+  }
+
+  &__wash {
+    fill: $guide-lift;
+    fill-opacity: 0.1;
+
+    &--push {
+      fill: $guide-push;
+    }
+  }
+
+  &__line {
+    fill: none;
+    stroke: $guide-lift;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    &--push {
+      stroke: $guide-push;
+    }
+  }
+
+  &__bar {
+    fill: $guide-lift;
+
+    &:hover {
+      fill: lighten($guide-lift, 8%);
+    }
+  }
+
+  &__dot {
+    fill: $guide-lift;
+    stroke: #fff;
+    stroke-width: 2;
+
+    &--push {
+      fill: $guide-push;
+    }
+  }
+
+  .chart__note {
+    fill: $text-color;
+    font-weight: bold;
+  }
+
+  /* value of a point, shown with the mouse or a tap */
+  &__hit {
+    fill: transparent;
+  }
+
+  &__cross,
+  &__tip {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  &__cross {
+    stroke: $gray;
+  }
+
+  &__tip {
+    rect {
+      fill: #fff;
+      stroke: $heading-line-color;
+    }
+
+    text {
+      fill: $text-color;
+    }
+  }
+
+  &__point:hover {
+    .chart__cross,
+    .chart__tip {
+      opacity: 1;
+    }
+  }
+}
+
+/* tables with horizontal lines only; on phones every row becomes a small block */
+.page__content .guide-table {
+  margin: 1.2em 0 1em;
+  border: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+
+  th,
+  td {
+    padding: 0.7em 1.2em 0.7em 0;
+    border: 0;
+    vertical-align: top;
+  }
+
+  thead {
+    background: none;
+    border-bottom: 2px solid $heading-line-color;
+  }
+
+  th {
+    padding-top: 0;
+  }
+
+  td {
+    border-bottom: 1px solid $heading-line-color;
+  }
+
+  td:first-child {
+    width: 23%;
+  }
+
+  @include breakpoint(max-width $small) {
+    &,
+    tbody,
+    tr,
+    td {
+      display: block;
+      width: auto;
+    }
+
+    thead {
+      display: none;
+    }
+
+    tr {
+      padding: 0.8em 0;
+      border-bottom: 1px solid $heading-line-color;
+    }
+
+    td,
+    td:first-child {
+      width: auto;
+      padding: 0 0 0.3em;
+      border: 0;
+    }
+
+    /* the column titles are hidden here, so the cells carry them */
+    &--compare td:nth-child(n + 2)::before {
+      display: block;
+      color: $muted-text-color;
+      font-size: 0.9em;
+      content: "Works well for";
+    }
+
+    &--compare td:nth-child(3)::before {
+      content: "Keep in mind";
+    }
+  }
+}
