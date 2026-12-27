@@ -158,6 +158,7 @@ $guide-push  : #c5500e; /* pushes the object away */
   text {
     fill: $muted-text-color;
     font-size: 13px;
+    text-rendering: geometricPrecision; /* otherwise the top of the letters is cut at some widths */
   }
 
   &__grid,
