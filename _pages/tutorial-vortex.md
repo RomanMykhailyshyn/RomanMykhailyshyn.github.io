@@ -3,7 +3,9 @@ title: "How Vortex Grippers Work for Soft and Delicate Objects"
 permalink: /vortex-gripper/
 description: "A vortex gripper holds soft, curved and uneven objects with spinning air. See how it works, how strong it is, why it turns the object and how to design one."
 share_image: share/vortex-gripper.jpg
-guide: true
+share_alt: "A vortex gripper cut open: air spins in the chamber above the object, and the object is lifted"
+tutorial: true
+order: 2
 project: /portfolio/portfolio-4/
 research:
   - key: mykhailyshyn2026investigating
@@ -39,7 +41,7 @@ last_modified_at: 2026-12-31
 ---
 A vortex gripper lifts objects with spinning air. Compressed air enters a small round chamber from the side and circles in it like a tiny whirlwind. In the middle the pressure falls, and the object is lifted toward the gripper. The gripper hardly touches it, so robots can use it for soft, curved and uneven objects.
 
-This guide explains how the gripper works, how strong it is and how to design one. Most numbers come from our own measurements with a 3D-printed gripper of 26&nbsp;mm diameter, and each one is linked to its paper.
+This tutorial explains how the gripper works, how strong it is and how to design one. Most numbers come from our own measurements with a 3D-printed gripper of 26&nbsp;mm diameter, and each one is linked to its paper.
 
 <div class="brief" markdown="1">
 ## The short answer
@@ -168,7 +170,7 @@ A vortex gripper can be very small. In another project, a soft one that is a lit
 
 All 4920 measurements behind the charts for soft surfaces are open. You can download them on the page of the project: [datasets for nozzles of 0.6, 0.8 and 1.0&nbsp;mm](/portfolio/portfolio-4/#datasets).
 
-{% include guide-research.html guide=page %}
+{% include tutorial-research.html tutorial=page %}
 
 [access-2026]: /publication/2026-Investigating%20a%20Fluidic%20Vortex%20Grasping%20Mechanism%20for%20Complex%20Objects%20and%20Bio-Inspired%20Tissue
 [torque-2026]: /publication/2026-Vortex-Torque

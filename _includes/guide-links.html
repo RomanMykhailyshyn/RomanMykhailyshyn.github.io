@@ -1,8 +1,0 @@
-{% comment %}
-  Link to the practical guides that use this paper or belong to this project, see guide-research.html. Prints nothing if there is none.
-  Use: include guide-links.html paper=page    or    include guide-links.html project=page
-{% endcomment %}
-{% assign guides = site.portfolio | concat: site.pages | where: "guide", true %}
-{% capture found %}{% for guide in guides %}{% assign fits = false %}{% if include.project and guide.project == include.project.url %}{% assign fits = true %}{% endif %}{% if include.paper.cite_key %}{% for item in guide.research %}{% if item.key == include.paper.cite_key %}{% assign fits = true %}{% endif %}{% endfor %}{% endif %}{% if fits %}<a href="{{ base_path }}{{ guide.url }}">{{ guide.title | escape_once }}</a>|{% endif %}{% endfor %}{% endcapture %}
-{% assign found = found | strip | split: "|" %}
-{% if found.size > 0 %}<p class="guide-link"><strong>Practical guide{% if found.size > 1 %}s{% endif %}:</strong> {{ found | join: " &middot; " }}</p>{% endif %}

@@ -1,6 +1,11 @@
 # main links links
-# "collection" is the folder whose pages belong to the menu item: the item stays marked while they are open
+# "collection" is the folder whose pages belong to the menu item: the item stays marked while they are open.
+# "tutorials" are the pages with the line "tutorial: true"
 main:
+  - title: "News"
+    url: /year-archive/
+    collection: posts
+
   - title: "Publications"
     url: /publications/
     collection: publications
@@ -17,9 +22,9 @@ main:
     url: /portfolio/
     collection: portfolio
 
-  - title: "Posts"
-    url: /year-archive/
-    collection: posts
+  - title: "Tutorials"
+    url: /tutorials/
+    collection: tutorials
 
   - title: "CV"
     url: /cv/

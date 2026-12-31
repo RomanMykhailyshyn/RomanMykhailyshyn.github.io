@@ -1,0 +1,17 @@
+{% comment %}
+  The cards of the Tutorials page: picture for shared links, title and description of every page with "tutorial: true".
+  They stand in the order of the number in "order".
+{% endcomment %}
+{% include base_path %}
+{% assign tutorials = site.portfolio | concat: site.pages | where: "tutorial", true | sort: "order", "last" %}
+<div class="projects">
+{% for tutorial in tutorials %}
+<article class="project">
+  <a class="project__picture" href="{{ base_path }}{{ tutorial.url }}" tabindex="-1"><img src="/images/{{ tutorial.share_image }}" alt="{{ tutorial.share_alt | escape_once }}" width="1200" height="630"></a>
+  <div>
+    <h2 class="project__title"><a href="{{ base_path }}{{ tutorial.url }}">{{ tutorial.title | escape_once }}</a></h2>
+    <p class="project__text">{{ tutorial.description | escape_once }}</p>
+  </div>
+</article>
+{% endfor %}
+</div>

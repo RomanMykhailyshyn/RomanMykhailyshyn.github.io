@@ -3,7 +3,9 @@ title: "How Gripper Orientation Affects Holding Force and Energy Consumption"
 permalink: /gripper-orientation/
 description: "The angle of a gripper decides how much force it needs. See measured forces for fabric, film and rigid parts, the best tilt, and when tilting saves energy."
 share_image: share/gripper-orientation.jpg
-guide: true
+share_alt: "Two drawings: a part below the gripper needs 22 N, a part on top of the tilted gripper needs 0 N"
+tutorial: true
+order: 4
 project: /portfolio/portfolio-7/
 research:
   - key: mykhailyshyn2024toward
@@ -47,7 +49,7 @@ last_modified_at: 2026-12-31
 ---
 The same gripper can hold an object firmly at one angle and lose it at another. Gravity always pulls down and inertia pulls against the movement, no matter how the gripper is turned. A robot can use this without new hardware. It only has to move its wrist in a different way.
 
-This guide is for grippers that hold an object on one side with air: suction cups, Bernoulli grippers and vortex grippers. It covers flexible sheets, rigid parts and energy. Most numbers come from our own papers, and each one is linked to its source.
+This tutorial is for grippers that hold an object on one side with air: suction cups, Bernoulli grippers and vortex grippers. It covers flexible sheets, rigid parts and energy. Most numbers come from our own papers, and each one is linked to its source.
 
 <div class="brief" markdown="1">
 ## The short answer
@@ -74,7 +76,7 @@ The film gained most: ten times the force from 30° to 90°. The thick polyester
 
 **Why 90° and not 120°?** At 90° the force is 15% lower on average than at 120°. But a robot that turns this far can hit the table or reach a position in which it cannot move on evenly. That is why we recommend 90° ([Mykhailyshyn et al., IEEE/ASME T-Mech, 2024][tmech-2024]).
 
-The way from the table to this position matters too. The guide on [grasping fabric](/grasping-textiles/#how-to-move-it) shows how to move and turn at the same time.
+The way from the table to this position matters too. The tutorial on [grasping fabric](/grasping-textiles/#how-to-move-it) shows how to move and turn at the same time.
 
 ## Rigid parts: below, beside or on top
 
@@ -164,7 +166,7 @@ The saving comes from the compressed air. So the robot has to lower the pressure
 * **Looking only at the fast part of the path.** The highest force is needed while the part is turned over.
 * **Constant pressure.** The part is held, but no energy is saved.
 
-{% include guide-research.html guide=page %}
+{% include tutorial-research.html tutorial=page %}
 
 [tmech-2024]: /publication/2024-Toward%20Novel%20Grasping%20of%20Non-Rigid%20Materials%20Through%20Robotic%20End-Effector%20Reorientation
 [rcim-2027]: /publication/2027-Dex

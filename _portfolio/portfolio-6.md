@@ -5,8 +5,10 @@ collection: portfolio
 permalink: /bernoulli-gripper/
 redirect_from: /portfolio/portfolio-6/
 share_image: share/bernoulli-gripper.jpg
+share_alt: "A Bernoulli gripper cut open: air flows down through the nozzle and out through the gap, and the object is lifted"
 description: "A Bernoulli gripper lifts objects with air and hardly touches them. See when to use it instead of a vacuum cup and how to design its nozzle, gap and air supply."
-guide: true
+tutorial: true
+order: 1
 research: # the papers this page is based on, by cite_key; their pages link back to this one
   - key: mykhailyshyn2023optimization
   - key: mykhailyshyn2022influence
@@ -115,7 +117,7 @@ Fabric lets air through, and the jet makes it flutter. Two ideas help:
 * **An insert in the gripper.** A 3D-printed insert stops the vibration. The gripper then picks up fabric in different positions and from a longer distance ([Mykhailyshyn et al., IEEE T-ASE, 2023][tase-2023]).
 * **A guided air jet.** The jet is blocked or turned away from the fabric, as the smoke shows ([Mykhailyshyn et al., IEEE CASE, 2025][case-2025]).
 
-How to build such a gripper and how to move the fabric is explained in the guide on [grasping textiles](/grasping-textiles/). More videos and all tested materials are on the page [Grasping and Manipulation of Deformable Objects](/portfolio/portfolio-1/).
+How to build such a gripper and how to move the fabric is explained in the tutorial on [grasping textiles](/grasping-textiles/). More videos and all tested materials are on the page [Grasping and Manipulation of Deformable Objects](/portfolio/portfolio-1/).
 </div>
 </div>
 
@@ -125,7 +127,7 @@ When a robot speeds up, the gripper needs more force to keep hold of the object.
 
 For an ABB IRB 4600 robot, the calculated energy for one transport task fell by 7 to 54%, depending on how the object was picked up and how fast the robot moved ([Savkiv et al., Journal of Electrical Engineering, 2017][jee-2017]). With this robot, tilting only pays off for objects above 0.6&nbsp;kg and accelerations above 3&nbsp;m/s². In another example, on a curved path, the energy fell by 41% ([Savkiv et al., IJARS, 2018][ijars-2018]).
 
-More about this is in the guide on [gripper orientation](/gripper-orientation/).
+More about this is in the tutorial on [gripper orientation](/gripper-orientation/).
 
 ## About the project
 

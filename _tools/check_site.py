@@ -138,17 +138,17 @@ def check_records(records):
     return keys
 
 
-def read_guides(keys):
-    """The practical guides: pages and projects with the line guide: true"""
-    guides = []
+def read_tutorials(keys):
+    """The tutorials: pages and projects with the line tutorial: true"""
+    tutorials = []
     for path in sorted([*(ROOT / "_pages").glob("*.md"), *(ROOT / "_portfolio").glob("*.md")]):
         head = re.match(r"---\r?\n(.*?)\r?\n---", path.read_text(encoding="utf-8"), re.S)
-        if not head or not re.search(r"^guide:\s*true", head[1], re.M):
+        if not head or not re.search(r"^tutorial:\s*true", head[1], re.M):
             continue
         name = f"{path.parent.name}/{path.name}"
         f = {k: value(v) for k, v in re.findall(r"^(\w+):[ \t]*(.*?)[ \t]*\r?$", head[1], re.M)}
         f["research"] = re.findall(r"^\s+- key:\s*(\S+)", head[1], re.M)
-        for field in ("title", "permalink", "description", "share_image", "last_modified_at", "research"):
+        for field in ("title", "permalink", "description", "share_image", "share_alt", "last_modified_at", "research"):
             if not f.get(field):
                 error(name, f"{field} is missing")
         for key in f["research"]:
@@ -165,8 +165,8 @@ def read_guides(keys):
                 error(name, "project is missing")
             if len(re.findall(r"^\s+- key:.*\r?\n\s+why: \".+\"", head[1], re.M)) != len(f["research"]):
                 error(name, "every paper in research needs the line why, in double quotes")
-        guides.append((name, f))
-    return guides
+        tutorials.append((name, f))
+    return tutorials
 
 
 def check_files(name, f):
@@ -268,7 +268,7 @@ def locate(site, path):
             return site / name
 
 
-def check_site(site, base, records, guides, live=False, old=None):
+def check_site(site, base, records, tutorials, live=False, old=None):
     needed = ("sitemap.xml", "sitemap.txt", "robots.txt", "publications.json", "publications.bib", "llms.txt")
     missing = [name for name in needed if not (site / name).is_file()]
     for name in missing:
@@ -393,7 +393,7 @@ def check_site(site, base, records, guides, live=False, old=None):
         error("robots.txt", "no sitemap")
     # papers: page, tags, structured data, JSON and BibTeX must say the same
     papers = check_papers(site, base, records, pages, addresses, graphs, linked_from)
-    check_guides(site, base, records, guides, pages, graphs, linked_from)
+    check_tutorials(site, base, records, tutorials, pages, graphs, linked_from)
     for link in re.findall(r"\]\((\S+?)\)", (site / "llms.txt").read_text(encoding="utf-8")):
         url = urllib.parse.urlsplit(link)
         if url.netloc == host and not any(url.path.startswith(o) for o in OTHER_REPOSITORIES):
@@ -406,7 +406,7 @@ def check_site(site, base, records, guides, live=False, old=None):
             path = urllib.parse.urlsplit(url).path
             if not any(path.startswith(o) for o in OTHER_REPOSITORIES) and not locate(site, path):
                 error("lost address", url)
-    print(f"site: {len(pages)} pages ({len(indexable)} for search engines), {len(checked)} internal addresses, {len(listed)} in the sitemap, {papers} papers compared, {len(guides)} guides")
+    print(f"site: {len(pages)} pages ({len(indexable)} for search engines), {len(checked)} internal addresses, {len(listed)} in the sitemap, {papers} papers compared, {len(tutorials)} tutorials")
     if outside:
         print(f"      {len(outside)} linked addresses belong to other repositories" + ("" if live else ", not checked here"))
 
@@ -499,11 +499,11 @@ def check_papers(site, base, records, pages, addresses, graphs, linked_from):
     return len(papers)
 
 
-def check_guides(site, base, records, guides, pages, graphs, linked_from):
-    """Each guide is marked as an article, and it and its papers link to each other"""
+def check_tutorials(site, base, records, tutorials, pages, graphs, linked_from):
+    """Each tutorial is marked as an article, and it and its papers link to each other"""
     papers = {f["cite_key"]: locate(site, f["permalink"]) for _, _, f in records if f.get("cite_key")}
     text = (site / "llms.txt").read_text(encoding="utf-8")
-    for name, f in guides:
+    for name, f in tutorials:
         path = locate(site, f["permalink"])
         if path not in pages:
             error(name, f"no page at {f['permalink']}")
@@ -511,17 +511,17 @@ def check_guides(site, base, records, guides, pages, graphs, linked_from):
         article = [n for n in graphs[path] if n.get("@type") == "TechArticle"]
         cited = [locate(site, urllib.parse.urlsplit(c["url"]).path) for c in article[0].get("citation", [])] if len(article) == 1 else None
         if cited != [papers.get(key) for key in f["research"]]:
-            error(name, "the structured data does not name the guide and its papers")
+            error(name, "the structured data does not name the tutorial and its papers")
         for key in f["research"]:
             if papers.get(key) and path not in linked_from[papers[key]]:
                 error(name, f"no link to the paper {key}")
             if papers.get(key) and papers[key] not in linked_from[path]:
-                error(name, f"no link to the guide on the page of {key}")
+                error(name, f"no link to the tutorial on the page of {key}")
         project = locate(site, f["project"]) if f.get("project") else None
         if f.get("project") and (project not in pages or path not in linked_from[project] or project not in linked_from[path]):
-            error(name, f"the guide and its project {f['project']} do not link to each other")
-        if locate(site, "/year-archive/") not in linked_from[path] or base + f["permalink"] not in text:
-            error(name, "is not on the Posts page or not in llms.txt")
+            error(name, f"the tutorial and its project {f['project']} do not link to each other")
+        if locate(site, "/tutorials/") not in linked_from[path] or base + f["permalink"] not in text:
+            error(name, "is not on the Tutorials page or not in llms.txt")
 
 
 # ---------------------------------------------------------------- the live site
@@ -577,17 +577,17 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     base = re.search(r"^url\s*:\s*[\"']?(https?://[^\"'\s#]+)", (ROOT / "_config.yml").read_text(encoding="utf-8"), re.M)[1].rstrip("/")
     records = read_records()
-    guides = read_guides(check_records(records))
+    tutorials = read_tutorials(check_records(records))
     kinds = collections.Counter(f.get("kind") or "talk without a paper" for _, _, f in records)
     print(f"files: {len(records)} ({', '.join(f'{n} {k}' for k, n in kinds.most_common())})")
     if options.live:
         with tempfile.TemporaryDirectory() as folder:
             download(base, pathlib.Path(folder))
-            check_site(pathlib.Path(folder), base, records, guides, live=True, old=options.old)
+            check_site(pathlib.Path(folder), base, records, tutorials, live=True, old=options.old)
     elif options.site:
         if not (options.site / "index.html").is_file():
             sys.exit(f"no finished build in {options.site}")
-        check_site(options.site.resolve(), base, records, guides, old=options.old)
+        check_site(options.site.resolve(), base, records, tutorials, old=options.old)
     for title, lines in (("Warnings", warnings), ("Errors", errors)):
         if lines:
             print(f"\n{title} ({len(lines)}):")

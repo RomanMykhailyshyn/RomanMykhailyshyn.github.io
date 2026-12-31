@@ -1,0 +1,8 @@
+{% comment %}
+  Link to the tutorials that use this paper or belong to this project, see tutorial-research.html. Prints nothing if there is none.
+  Use: include tutorial-links.html paper=page    or    include tutorial-links.html project=page
+{% endcomment %}
+{% assign tutorials = site.portfolio | concat: site.pages | where: "tutorial", true | sort: "order", "last" %}
+{% capture found %}{% for tutorial in tutorials %}{% assign fits = false %}{% if include.project and tutorial.project == include.project.url %}{% assign fits = true %}{% endif %}{% if include.paper.cite_key %}{% for item in tutorial.research %}{% if item.key == include.paper.cite_key %}{% assign fits = true %}{% endif %}{% endfor %}{% endif %}{% if fits %}<a href="{{ base_path }}{{ tutorial.url }}">{{ tutorial.title | escape_once }}</a>|{% endif %}{% endfor %}{% endcapture %}
+{% assign found = found | strip | split: "|" %}
+{% if found.size > 0 %}<p class="guide-link"><strong>Tutorial{% if found.size > 1 %}s{% endif %}:</strong> {{ found | join: " &middot; " }}</p>{% endif %}

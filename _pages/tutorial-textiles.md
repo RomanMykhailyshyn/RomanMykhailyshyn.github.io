@@ -3,7 +3,9 @@ title: "How to Grasp and Manipulate Deformable Textile Materials with Robots"
 permalink: /grasping-textiles/
 description: "Fabric bends, flutters and lets air through. See which gripper holds it, how to build a jet gripper with a grid, and how to lift it by one edge with less air."
 share_image: share/grasping-textiles.jpg
-guide: true
+share_alt: "Two drawings: a gripper that moves straight up loses the fabric, a gripper that moves and turns holds it"
+tutorial: true
+order: 3
 project: /portfolio/portfolio-1/
 research:
   - key: mykhailyshyn2027dexterous
@@ -29,7 +31,7 @@ last_modified_at: 2026-12-31
 ---
 Robots move boxes and metal parts all day, but a single piece of fabric is still a problem. It bends, it flutters in moving air, and most fabrics let air through, so a suction cup loses its hold.
 
-This guide is about flat pieces of fabric that a robot lifts by one edge, for example cut parts in a clothing or composite factory. It explains which gripper to use, how to build it and how to move it. Most numbers come from our own experiments, and each one is linked to its paper.
+This tutorial is about flat pieces of fabric that a robot lifts by one edge, for example cut parts in a clothing or composite factory. It explains which gripper to use, how to build it and how to move it. Most numbers come from our own experiments, and each one is linked to its paper.
 
 <div class="brief" markdown="1">
 ## The short answer
@@ -213,7 +215,7 @@ Steps 4 to 6 are the procedure from our experiments ([Mykhailyshyn et al., RCIM,
 * **We tested rectangular pieces.** More complex shapes are the next step.
 * **Every new fabric needs a test.** A robot can already do some of this work alone: it measures how well a fabric holds at different pressures. So far this was shown with two fabrics ([Alkis et al., IEEE/SICE SII, 2026][sii-2026]).
 
-{% include guide-research.html guide=page %}
+{% include tutorial-research.html tutorial=page %}
 
 [rcim-2027]: /publication/2027-Dex
 [case-2025]: /talks/2025-CASE

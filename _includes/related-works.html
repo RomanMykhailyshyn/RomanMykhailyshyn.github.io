@@ -18,5 +18,5 @@
 </ul>
 {% endif %}
 <p>All papers on {% for id in include.paper.topics %}{% assign topic = site.data.topics | where: "id", id | first %}<a href="{{ base_path }}/publications/#topic-{{ topic.id }}">{{ topic.title | escape_once }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}</p>
-{% include guide-links.html paper=include.paper %}
+{% include tutorial-links.html paper=include.paper %}
 {% endif %}

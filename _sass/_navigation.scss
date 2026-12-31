@@ -250,6 +250,17 @@
     }
   }
 
+  /* tablets and small laptops: smaller gaps, so that the whole menu fits next to the name */
+  @include breakpoint($medium ($x-large - 1px)) {
+    .visible-links a {
+      margin: 0 0.65rem;
+    }
+
+    .masthead__menu-item--lg {
+      padding-right: 1em;
+    }
+  }
+
   /* the section of the current page */
   a[aria-current] {
     color: $text-color;

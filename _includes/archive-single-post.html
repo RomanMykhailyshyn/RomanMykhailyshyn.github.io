@@ -1,4 +1,4 @@
-{% comment %} One entry of the Posts page: title, date, beginning of the text and a small picture {% endcomment %}
+{% comment %} One entry of the News page: title, date, beginning of the text and a small picture {% endcomment %}
 {% include base_path %}
 {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
 {% include entry-parts.html entry=post %}

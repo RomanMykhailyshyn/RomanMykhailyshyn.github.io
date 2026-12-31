@@ -24,9 +24,13 @@
     {% assign section_title = "Projects" %}
     {% assign section_url = "/portfolio/" %}
   {% when "posts" %}
-    {% assign section_title = "Posts" %}
+    {% assign section_title = "News" %}
     {% assign section_url = "/year-archive/" %}
 {% endcase %}
+{% if page.tutorial %}
+  {% assign section_title = "Tutorials" %}
+  {% assign section_url = "/tutorials/" %}
+{% endif %}
 
 <script type="application/ld+json">
 {
@@ -146,11 +150,11 @@
         {% endfor %}
       ]
     },
-    {% elsif page.guide %}
+    {% elsif page.tutorial %}
     {% assign all_works = site.publications | concat: site.talks %}
     {
       "@type": "TechArticle",
-      "@id": {{ page_url | append: "#guide" | jsonify }},
+      "@id": {{ page_url | append: "#tutorial" | jsonify }},
       "url": {{ page_url | jsonify }},
       "mainEntityOfPage": {{ page_url | jsonify }},
       "headline": {{ plain_title | jsonify }},
