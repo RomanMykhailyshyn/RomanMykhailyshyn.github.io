@@ -1,0 +1,14 @@
+{% comment %}
+  The text of a talk that has a paper: the photo or video of the talk, then the abstract. Both get a heading.
+  The abstract starts with "Abstract: " in the file of the talk.
+  Use: include talk-text.html html=content
+{% endcomment %}
+{% assign talk_halves = include.html | split: "Abstract: " %}
+{% assign talk_media = talk_halves[0] %}
+{% if talk_halves.size > 1 %}{% assign talk_media = talk_media | append: "</p>" %}{% endif %}
+{% assign talk_media = talk_media | replace: "<br />", "" | replace: "<p></p>", "" | replace: "<img ", '<img loading="lazy" ' | replace: "<iframe ", '<iframe loading="lazy" ' %}
+{% if talk_media contains "<iframe" %}<h2>Video</h2>
+{% elsif talk_media contains "<img" %}<h2>At the conference</h2>
+{% endif %}{{ talk_media }}
+{% if talk_halves.size > 1 %}<h2>Abstract</h2>
+<p>{{ talk_halves[1] }}{% endif %}

@@ -1,0 +1,46 @@
+- heading: "On and off, 20,000 times per second"
+  text:
+    - "An LED can be powered with a constant voltage or with very short pulses. Above 100 pulses per second, people do not see the flicker. This paper examines which way is better when the lamp becomes warm."
+    - "The duty cycle says how long the LED is on: at 0.5 it is on for half of the time."
+  figures:
+    - src: /images/papers/beliakova2024temperature-1.webp
+      alt: "Block diagram with a thermostat, a thermometer, a temperature controller, a pulse generator and a light meter"
+      caption: "The test: LEDs in a heated chamber, a pulse generator and a light meter."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 1000x714
+- heading: "Half on, half off works best"
+  text:
+    - "LEDs were tested between 20 and 60 °C with a stabilized current. At 60 °C they gave less light than at 25 °C, but the loss was very different:"
+  points:
+    - "constant voltage supply: more than 10%;"
+    - "pulses with a duty cycle of 0.33: 12%;"
+    - "pulses with a duty cycle of 0.67: 8%;"
+    - "pulses with a duty cycle of 0.5: only 6%. The efficiency also changed the least, by about 3%."
+  figures:
+    - src: /images/papers/beliakova2024temperature-2.webp
+      alt: "Line chart over temperature: the dashed line of the light falls to about 0.9"
+      caption: "Constant voltage supply: the light (dashed) falls clearly with the temperature."
+      source: "Fig. 15 of the paper, CC BY 4.0"
+      size: 1000x534
+    - src: /images/papers/beliakova2024temperature-3.webp
+      alt: "Line chart over temperature: the dashed line of the light falls to about 0.94"
+      caption: "Pulses with a duty cycle of 0.5: the light falls only about half as much."
+      source: "Fig. 4 of the paper, CC BY 4.0"
+      size: 1000x514
+- heading: "A simpler lamp"
+  text:
+    - "With pulses, the circuit of the lamp needs fewer parts: a coil and a capacitor can be left out. The authors recommend a frequency of 20 to 30 kHz. People cannot hear it, and the LEDs still give their full light."
+  figures:
+    - src: /images/papers/beliakova2024temperature-4.webp
+      alt: "Circuit diagram with a chip, a coil, capacitors and a row of LEDs"
+      caption: "Circuit of a usual 10 W LED lamp."
+      source: "Fig. 19 of the paper, CC BY 4.0"
+      size: 1000x729
+    - src: /images/papers/beliakova2024temperature-5.webp
+      alt: "Circuit diagram with the same chip and a row of LEDs, without the second coil"
+      caption: "The proposed circuit without the coil at the output."
+      source: "Fig. 23 of the paper, CC BY 4.0"
+      size: 1000x829
+- heading: "If the light must be as stable as possible"
+  text:
+    - "The loss of light falls to 4% if the voltage of the pulses is stabilized instead of the current. But then a warm lamp needs more power, and its efficiency drops by about 8%. For most lamps the authors recommend the stabilized current."

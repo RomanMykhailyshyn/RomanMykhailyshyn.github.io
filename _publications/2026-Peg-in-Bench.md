@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2026-Peg-in-Bench
 excerpt: ''
 date: 2026-09-01
+last_modified_at: 2026-12-31
 venue: 'arXiv preprint'
 paperurl: 'https://doi.org/10.48550/arXiv.2609.00906'
 citation: 'Yosel Delgado, José G. Buenaventura-Carreón, Floris Erich, Roman Mykhailyshyn, Tomohiro Motoda, Koshi Makihara, and Yukiyasu Domae, (2026). &quot;Peg-in-Bench: A Modular Benchmark for High-Precision Robotic Insertion.&quot; <i>arXiv preprint</i>. https://doi.org/10.48550/arXiv.2609.00906.'

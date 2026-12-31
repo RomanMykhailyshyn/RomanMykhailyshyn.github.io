@@ -1,0 +1,40 @@
+- heading: "Pulling metal in two directions"
+  text:
+    - "A usual tensile test pulls a strip of metal in one direction. In a car body or an aircraft, however, sheet metal is loaded in several directions at the same time, and rolled sheets do not have the same strength in every direction."
+    - "A specimen in the shape of a cross shows this better: a machine pulls its arms along two axes. Such a machine already existed, but its valves had to be set by hand."
+  figures:
+    - src: /images/papers/mikova2022upgrade-1.webp
+      alt: "Photo of a testing machine on a metal floor with four yellow hydraulic cylinders arranged as a cross"
+      caption: "The machine: four hydraulic cylinders (yellow) pull a cross-shaped piece of sheet metal."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 1000x773
+    - src: /images/papers/mikova2022upgrade-2.webp
+      alt: "3D drawing of a metal cross clamped between a yellow base and a red upper frame"
+      caption: "The cross-shaped specimen (3) with the device that measures its deformation."
+      source: "Fig. 4 of the paper, CC BY 4.0"
+      size: 1000x579
+- heading: "From manual valves to a computer"
+  text:
+    - "Valves with electric control replaced the manual ones. Sensors measure how far the metal stretches in both directions, and a computer corrects the oil pressure. In this way the load grows at the prescribed speed and in the prescribed ratio between the two directions."
+    - "The controller was first tested in a simulation of the whole machine."
+- heading: "What the computer model shows"
+  text:
+    - "A finite element simulation calculated the stress in the specimen, while both directions were pulled with the same force."
+  points:
+    - "The stress is highest around the holes and cuts. They are made on purpose, because they keep bending and shear away from the middle."
+    - "The whole middle part deforms permanently, as it should for this measurement."
+    - "In the middle, the strain is the same in both directions (3.42%)."
+  figures:
+    - src: /images/papers/mikova2022upgrade-3.webp
+      alt: "Cross-shaped specimen in blue and green colors with cuts in its arms and a color scale"
+      caption: "Calculated stress in the specimen, from blue (low) to red (high)."
+      source: "Fig. 26 of the paper, CC BY 4.0"
+      size: 1000x793
+    - src: /images/papers/mikova2022upgrade-4.webp
+      alt: "Green star-shaped area in the middle of the outline of a cross"
+      caption: "Only the part of the specimen that deforms permanently."
+      source: "Fig. 27 of the paper, CC BY 4.0"
+      size: 1000x702
+- heading: "The test with real steel"
+  text:
+    - "Sheets of cold-rolled steel, 1 mm thick, were then tested in the machine. The two directions were pulled at five different ratios of speed, from 1:5 to 5:1. According to the authors, the specimen behaved as the model had predicted, so the machine is ready for automated tests. Next they want to improve the recording of the data."

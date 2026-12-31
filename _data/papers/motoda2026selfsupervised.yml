@@ -1,0 +1,30 @@
+- heading: "What the cameras cannot see"
+  text:
+    - "When a gripper closes, its own fingers hide the most important place from the cameras. Sensors in the fingertips can fill this gap. The authors built two kinds into one fingertip: proximity sensors that notice the object shortly before the contact, and touch sensors that respond after it."
+  figures:
+    - src: /images/papers/motoda2026selfsupervised-1.webp
+      alt: "Photo of a two-finger gripper and diagrams of the touch and proximity sensors in the fingertip"
+      caption: "The fingertip with both sensors (a), the moments when each signal is useful (b) and the idea of the training (c)."
+      source: "Fig. 1 of the preprint, arXiv:2609.29822"
+      size: 1030x549
+      wide: true
+- heading: "More sensors do not always help"
+  text:
+    - "The robot learned four tasks from 50 demonstrations each. When the new signals were simply added to the camera pictures, it became better at two tasks and worse at the other two. Picking up a cup improved from 11.7% to 61.7%, but opening a lid fell from 43.3% to 28.3%."
+    - "The reason: each sensor says something useful only for a short time. From so few examples the robot cannot learn what the signals mean and when they matter."
+  figures:
+    - src: /images/papers/motoda2026selfsupervised-2.webp
+      alt: "Photo of a robot arm with a two-finger gripper at a table and four small photos: cup, sponge, pen and lid"
+      caption: "The robot with the sensors in its fingers and two cameras, and the four tasks."
+      source: "Fig. 4 of the preprint, arXiv:2609.29822"
+      size: 1020x554
+      wide: true
+- heading: "First learn the own body"
+  text:
+    - "The proposed method is called PROPRA. Before the real training, the robot learns how each sensor signal fits to its own body: to the position of the arm and the gripper, and to the movements that come next. This information is always there, and no extra recordings are needed."
+  points:
+    - "The mean success rate was 75.0%, compared with 40.4% without this step and 30.4% with cameras only."
+    - "The prepared signals also tell better how soon the fingers will touch the object."
+- heading: "How large is the advantage?"
+  text:
+    - "A known method, which links the sensors to the camera pictures, came close with about 72%. When the fingers touch the object for a long time, as with the lid, it was even slightly better (76.7% compared with 73.3%). PROPRA helps most when the sensors respond only for short moments."

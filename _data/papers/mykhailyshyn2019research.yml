@@ -1,0 +1,53 @@
+- heading: "Large objects need several grippers"
+  text:
+    - "A large object, for example a plate, is usually held by several grippers on one frame. This spreads the load and keeps the object steady. But all grippers need compressed air during the whole transport, and compressed air is expensive."
+    - "In earlier work the authors studied a single Bernoulli gripper. When it was tilted in the right way, the total energy fell by 35% for gripping from above, by 54% from the side and by 14% from below. This paper asks whether the same is true for three grippers on a frame, and for other kinds of grippers."
+  figures:
+    - src: /images/papers/mykhailyshyn2019research-1.webp
+      alt: "Six computer drawings of three-armed frames with yellow, blue and gray grippers"
+      caption: "Three grippers on a frame: Bernoulli (a, d), vacuum (b, e) and vortex (c, f). The frames on the right have a bent extender, so that they can be tilted."
+      source: "Fig. 3 of the paper, © 2019 IEEE"
+      size: 830x1000
+    - src: /images/papers/mykhailyshyn2019research-6.webp
+      alt: "Line chart of the energy over time for three ways of gripping, each with and without the best orientation"
+      caption: "The earlier result for one gripper: energy for gripping from above (orange), from the side (green) and from below (blue). The lines with a dot are without tilting."
+      source: "Fig. 2 of the paper, © 2019 IEEE"
+      size: 936x758
+- heading: "Three grippers, two ways to move"
+  text:
+    - "The example is an object of 4 kg that measures 0.5 × 0.5 m. An ABB IRB 1600 robot carries it along a straight path, once with the gripper kept level and once with the best orientation at every moment. This was simulated for Bernoulli grippers, vortex grippers and vacuum pads. The energy of the robot and the energy of the compressed air were added up."
+    - "The best orientation here is a tilt of 27° to one side while the robot speeds up and of 27° to the other side while it brakes. The frames for this case have a bent extender, which gives the robot a larger range of angles."
+  points:
+    - "Without tilting, the three grippers together need up to 186 N, so each of them must hold at least 62 N."
+    - "The authors chose one gripper of each kind from the catalogs of manufacturers. To reach this force, the Bernoulli grippers need a supply pressure of 3.6 bar, the vortex grippers 5.5 bar and the vacuum pads 1.7 bar."
+  figures:
+    - src: /images/papers/mykhailyshyn2019research-2.webp
+      alt: "Computer picture of a white robot that holds a blue plate with three green grippers above a conveyor"
+      caption: "The simulation of the transport with the gripper frame."
+      source: "Fig. 6 of the paper, © 2019 IEEE"
+      size: 1000x557
+    - src: /images/papers/mykhailyshyn2019research-3.webp
+      alt: "Line chart: the vacuum pad needs the least power per kilogram, the vortex gripper the most"
+      caption: "Power that each kind of gripper needs per kilogram of load (C-factor) at different supply pressures."
+      source: "Fig. 4 of the paper, © 2019 IEEE"
+      size: 978x1000
+- heading: "What was found"
+  points:
+    - "With the best orientation, the total energy fell by 69% with Bernoulli grippers, by 62% with vortex grippers and by 25% with vacuum pads."
+    - "Tilting the gripper costs the robot itself 43% more energy, because more motors have to work. But the compressed air needs several times more energy than the robot, so the saving is much larger."
+    - "On the horizontal part of the path, the lifting force needed fell from 186 N to below zero, because the movement presses the object against the grippers."
+    - "Vacuum pads used the least energy. But they are not suitable for every object, for example for porous, thin or fragile ones, for plates with holes or for thin coatings that rub off easily."
+  figures:
+    - src: /images/papers/mykhailyshyn2019research-4.webp
+      alt: "Line chart: with all three kinds of grippers the energy is lower with the best orientation"
+      caption: "Energy of the robot and the grippers with and without the best orientation: Bernoulli (BGD) and vortex (VG) on the left scale, vacuum (VP) on the right scale."
+      source: "Fig. 8 of the paper, © 2019 IEEE"
+      size: 806x1000
+    - src: /images/papers/mykhailyshyn2019research-5.webp
+      alt: "Line chart with two curves; the one with orientation ends higher"
+      caption: "Energy of the robot alone. With the best orientation (solid) it needs more, but the grippers save much more than that."
+      source: "Fig. 7 of the paper, © 2019 IEEE"
+      size: 1000x1000
+- heading: "What it means in practice"
+  text:
+    - "If vacuum pads work for an object, they are the cheapest choice. If they do not, Bernoulli or vortex grippers can take over, and then the way the robot moves matters a lot: the same path with a tilted gripper needs less than half of the energy. A light frame helps as well. All results come from simulation."

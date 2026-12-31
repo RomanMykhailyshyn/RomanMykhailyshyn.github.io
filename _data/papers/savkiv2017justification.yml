@@ -1,0 +1,37 @@
+- heading: "Two principles in one gripper"
+  text:
+    - "Bernoulli grippers are reliable, last long and hardly touch the object, but they are not very strong. Suction cups are strong, but they touch the surface. This gripper combines both."
+    - "In the middle there is a hard suction cup, connected to an ejector: a small nozzle that creates a vacuum from compressed air. Around it sit three small Bernoulli grippers. They form a thin cushion of air, so the object is pulled strongly and still does not touch the cup. With the same air consumption, the combined gripper carries 2.5 to 4 times more than Bernoulli grippers alone."
+  figures:
+    - src: /images/papers/savkiv2017justification-1.webp
+      alt: "3D model of a flat gripper with a round tube on top, partly cut open"
+      caption: "The Bernoulli-vacuum gripper, cut open. The ejector is on top."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 999x527
+    - src: /images/papers/savkiv2017justification-2.webp
+      alt: "Section drawing of the gripper with numbered parts and dimensions"
+      caption: "The principle: ejector (5 to 8), suction cup (1) and Bernoulli grippers (9) above the object (10)."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x549
+- heading: "Five shapes of the suction cup"
+  text:
+    - "The authors calculated the pressure and the force for five shapes of the lower surface: flat, with a small step, with a ring-shaped groove, and with a groove plus a step or a narrow channel."
+  points:
+    - "The groove spreads the vacuum over a larger area and gives the highest force."
+    - "A step or a narrow channel lowers this force by about 30%, but then the object can float even without the Bernoulli grippers."
+    - "The force is highest at a gap of only 0.04 to 0.06 mm. At 0.1 mm, just 10 to 20% of the vacuum is left."
+    - "The flat cup is the best choice to catch an object from farther away."
+  figures:
+    - src: /images/papers/savkiv2017justification-3.webp
+      alt: "Five section drawings of the suction cup, one below the other"
+      caption: "The five shapes of the suction cup."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 579x1000
+    - src: /images/papers/savkiv2017justification-4.webp
+      alt: "Line chart with five curves that rise steeply from negative values, have a peak at about 0.04 mm and fall slowly"
+      caption: "Total force for different gaps. The cup with a simple groove, 3(c), is the strongest."
+      source: "Fig. 8 of the paper, CC BY 4.0"
+      size: 1000x662
+- heading: "Where it is useful"
+  text:
+    - "The gripper is meant for fragile parts and for parts with sensitive or coated surfaces. The noise stays below 90 dB up to a pressure of 300 kPa, and the authors recommend a silencer for the ejector. The results come from calculations."

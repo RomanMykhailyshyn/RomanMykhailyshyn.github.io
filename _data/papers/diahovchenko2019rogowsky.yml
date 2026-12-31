@@ -1,0 +1,25 @@
+- heading: "When the current is no clean wave"
+  text:
+    - "The current in a power grid should be a smooth wave with 50 or 60 Hz. Converters, arc furnaces and other equipment distort it: they add faster waves, the higher harmonics. This causes losses, and electricity meters make additional errors."
+- heading: "A coil without a magnetic core"
+  text:
+    - "Large currents are usually measured with a transformer that has a magnetic core. This core can become saturated, and then the result is no longer proportional to the current."
+    - "A Rogowski coil is a ring-shaped coil around the wire, without such a core. It does not saturate, takes no power from the circuit, and is light and inexpensive. Its signal shows how fast the current changes, and an amplifier turns this back into the current."
+    - "The paper shows by calculation that the result then does not depend on the frequency, so the harmonics do not falsify it. One difficulty remains: the coil has to be wound very evenly."
+  figures:
+    - src: /images/papers/diahovchenko2019rogowsky-1.webp
+      alt: "Drawing of an open ring-shaped coil around a conductor, connected to a circuit with an operational amplifier"
+      caption: "A Rogowski coil around a wire (left) and the amplifier that turns its signal into the current (right)."
+      source: "Fig. 1 of the paper, © Lietuvos mokslų akademija, 2019"
+      size: 1000x605
+- heading: "Who disturbs the grid?"
+  text:
+    - "The proposed meter measures twice: once only the basic wave, and once the whole signal. The comparison shows how much energy belongs to the harmonics and in which direction it flows, from the grid to the consumer or back."
+    - "With this information, the supplier and the consumer could share the responsibility for poor power quality. The meter is a proposal: the paper describes its principle, not yet a built device."
+  figures:
+    - src: /images/papers/diahovchenko2019rogowsky-2.webp
+      alt: "Block diagram from the sensor through a filter to two measuring units and a comparison"
+      caption: "Principle of the meter: the basic frequency and the whole power are measured separately and compared."
+      source: "Fig. 3 of the paper, © Lietuvos mokslų akademija, 2019"
+      size: 1600x572
+      wide: true

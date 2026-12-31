@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2022-Excitons in resonant tunnelling structures based on AlN/GaN/AlN/AlGaN/AlN nitride spectral dependences and intensities of interband optical transitions
 excerpt: ''
 date: 2022-07-01
+last_modified_at: 2026-12-31
 venue: 'Ukrainian Journal of Physical Optics'
 paperurl: 'http://www.ifo.lviv.ua/journal/2022/2022_3_23_08.html'
 citation: 'I. Boyko, M. Petryk, and R. Mykhailyshyn, (2022). &quot;Excitons in resonant tunnelling structures based on AlN/GaN/AlN/AlGaN/AlN nitride: spectral dependences and intensities of interband optical transitions.&quot; <i>Ukrainian Journal of Physical Optics</i>. 23(3), 180-191. https://doi.org/10.3116/16091833/23/3/180/2022.'

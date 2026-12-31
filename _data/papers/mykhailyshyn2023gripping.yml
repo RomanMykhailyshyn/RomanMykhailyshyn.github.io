@@ -1,0 +1,61 @@
+- heading: "Why robots have trouble with fabric"
+  text:
+    - "Every common gripper has a weak point with fabric. Suction cups lose their vacuum, because air flows through the pores and under the bent edge. They need a lot of air, and so a lot of energy. Grippers with needles hold well, but the needles can damage the material."
+    - "A Bernoulli gripper has no needles. It blows air out at the side, and this fast air pulls the material up. With fabric, however, the same air makes the material flutter. That is noisy, and it can pull the fabric off the gripper, above all when several grippers hold one piece."
+- heading: "A printed grid between gripper and fabric"
+  text:
+    - "The idea of the paper is a thin grid in front of a Bernoulli gripper. The air now flows between the gripper and the grid and no longer along the fabric. The fabric is pulled against the grid and rests on it."
+    - "The grid comes from an ordinary 3D printer. It is printed without a top and a bottom layer, so that only the pattern inside remains and air can pass. The distance between grid and gripper is set with a thread, from 0.3 to 4 mm. Because the fabric is held by the grid, the robot can also turn the gripper on its side, and it can catch the fabric from a larger distance."
+  figures:
+    - src: /images/papers/mykhailyshyn2023gripping-1.webp
+      alt: "Exploded view of the gripper: hose, fitting, housing, conical insert, ring-shaped holder, round grid and screws"
+      caption: "Parts of the gripper: housing (1), conical insert (4), holder (5) and the printed anti-vibration insert (6)."
+      source: "Fig. 10 of the paper, © 2022 IEEE"
+      size: 520x954
+    - src: /images/papers/mykhailyshyn2023gripping-2.webp
+      alt: "Drawing of the gripper at the edge of a table and three positions of the hanging fabric"
+      caption: "A hanging edge of the fabric rises to the gripper in three steps and is then held by the grid."
+      source: "Fig. 20 of the paper, © 2022 IEEE"
+      size: 1000x649
+  videos:
+    - youtube: "nIoEO3vjNYQ"
+      caption: "Video: a vacuum suction cup. It could hold only one of the fabrics."
+    - youtube: "2Dp1j-EONhM"
+      caption: "Video: the new gripper. It holds all the fabrics, also from a distance and at an angle."
+- heading: "Theory and experiment"
+  text:
+    - "First, the paper derives an equation for the lifting force. It takes into account how much air the fabric lets through, so the force can be estimated for a new material before the gripper is built. Then the equation was compared with measurements. A robot brought the gripper close to a stretched piece of linen, the air pulled the fabric to the grid, and the robot moved up until it came off. A scale under the linen recorded the force."
+  figures:
+    - src: /images/papers/mykhailyshyn2023gripping-3.webp
+      alt: "White robot arm that holds the gripper above a scale on a wooden table"
+      caption: "The experiment: the robot (8) pulls the gripper (10) up from fabric that is fixed on a scale (14)."
+      source: "Fig. 11 of the paper, © 2022 IEEE"
+      size: 852x627
+    - src: /images/papers/mykhailyshyn2023gripping-4.webp
+      alt: "Line chart: the lifting force first grows with the gap, is highest between 0.6 and 1.2 mm and then falls slowly"
+      caption: "Calculated lifting force F for different gaps h₁, supply pressures and air permeabilities of the fabric."
+      source: "Fig. 9 of the paper, © 2022 IEEE"
+      size: 1000x933
+- heading: "What was found"
+  points:
+    - "In the calculation, the grip was strongest with a gap of 0.6 to 1.2 mm between the grid and the gripper."
+    - "The more air the fabric lets through, the weaker the grip. With a permeability of 200 dm³/(m²·s), the force was about 4 times lower than with an airtight material."
+    - "Three thicknesses of the grid were compared: 0.8, 1.0 and 1.2 mm. The thinnest one gave the highest force."
+    - "An open grid is better. With a porosity of 80% the force was 30% higher on average than with 60%. The highest measured force was 5.2 N at 300 kPa."
+    - "For the grid with 70% porosity, the calculation differed from the measurements by 6% on average at a gap of 0.5 mm and by 19% at 0.6 mm."
+  figures:
+    - src: /images/papers/mykhailyshyn2023gripping-5.webp
+      alt: "Three-dimensional colored surface of the lifting force over the gap and the supply pressure"
+      caption: "Measured lifting force with the most open grid (80%): it grows with the supply pressure and with the gap."
+      source: "Fig. 19 of the paper, © 2022 IEEE"
+      size: 890x699
+- heading: "Advice for practice"
+  text:
+    - "The grid reduces the vibration but does not remove it in every case. The fabric stays calm if the gap is small and the pressure is not too high. The paper recommends a gap of 0.5 to 1 mm, a grid with 70 to 80% porosity and a supply pressure of no more than 150 to 200 kPa. When several grippers hold one piece, some vibration remains."
+    - "The next steps named in the paper are a computer simulation of the gripper and better ways to move fabric with it. Both have been published since then and are listed below."
+  figures:
+    - src: /images/papers/mykhailyshyn2023gripping-6.webp
+      alt: "Line chart: with a gap of 0.5 mm and an open grid the vibration starts only at a high pressure"
+      caption: "The pressure at which the fabric starts to vibrate, for different gaps and grids. High values are good."
+      source: "Fig. 21 of the paper, © 2022 IEEE"
+      size: 985x683

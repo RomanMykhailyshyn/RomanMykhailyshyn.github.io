@@ -1,0 +1,53 @@
+- heading: "The side effect of a vortex"
+  text:
+    - "A vortex gripper holds things with rotating air. This works well for fragile or uneven objects, because the gripper does not need tight contact. But the air that rotates also turns whatever it holds. Most developers simply add small rubber pads that stop the turning, and the effect is rarely discussed."
+    - "With soft objects this is harder. Their surface bends toward the gripper, so the gap for the air changes, and nobody could say how strong the twist would be. This paper measures it."
+  figures:
+    - src: /images/papers/mykhailyshyn2026vortexinduced-1.webp
+      alt: "Robot arm with a small gripper above a soft surface; next to it drawings of domes and cylinders that curve outward and inward"
+      caption: "The setup: a robot with the vortex gripper and a sensor for force and torque, and the four kinds of curved surfaces."
+      source: "Fig. 2 of the preprint"
+      size: 1000x897
+- heading: "4920 measurements"
+  text:
+    - "Three grippers with nozzles of 0.6, 0.8 and 1.0 mm were tested on 41 soft silicone surfaces: a flat one, and domes and cylinders that curve outward or inward, with radii from 15 to 100 mm. The robot pressed the gripper on the surface, switched on the air and moved up slowly, while a sensor recorded the force and the torque 2000 times per second. Every test was repeated ten times."
+- heading: "Force and twist behave differently"
+  text:
+    - "On a hard, flat surface the lifting force has a clear best distance: it is highest with a gap of 0.2 to 0.25 mm and becomes weaker when the gap grows. The twist does not. From a gap of about 0.3 mm on it stays almost the same up to 1 mm. So if a gripper is a little too far away, it holds less but turns the object just as much."
+  figures:
+    - src: /images/papers/mykhailyshyn2026vortexinduced-2.webp
+      alt: "Line chart: the force rises to a maximum at 0.2 mm and falls, the torque stays constant"
+      caption: "Lifting force (solid lines) and torque (dotted lines) for different gaps under the gripper, at four pressures."
+      source: "Fig. 3 of the preprint"
+      size: 911x699
+- heading: "What was found"
+  points:
+    - "Wider nozzles make the twist more sensitive to pressure. From 100 to 400 kPa it grew by 24% with nozzles of 0.6 mm, by 54% with 0.8 mm and by 112% with 1.0 mm (medians)."
+    - "The shape matters just as much. Domes that curve inward caused about twice the torque of domes that curve outward. For cylinders the difference was small."
+    - "The strongest twist came from a hollow with a radius of 20 mm: 21.8 N·mm with the widest nozzles at 400 kPa. It was about 5 to 20 times stronger than the typical value for the other hollows. The authors think that this hollow leaves just the right gap at the edge of the gripper, but the flow of the air there has not been measured yet."
+  figures:
+    - src: /images/papers/mykhailyshyn2026vortexinduced-3.webp
+      alt: "Box plots for cylinders and domes, and a line chart in which the torque grows with the pressure"
+      caption: "Hollow and outward surfaces compared (a), and the torque in the hollow with a radius of 20 mm (b)."
+      source: "Fig. 7 of the preprint"
+      size: 1000x397
+    - src: /images/papers/mykhailyshyn2026vortexinduced-4.webp
+      alt: "Line chart for three nozzle diameters and a chart with points for the surface shapes"
+      caption: "Torque on a flat soft surface: with wider nozzles it grows faster with the pressure (a). The effect of the pressure for the other shapes (b)."
+      source: "Fig. 4 of the preprint"
+      size: 1000x441
+- heading: "From a problem to a tool"
+  text:
+    - "Five machine learning methods were trained to predict the torque from the pressure, the nozzles and the shape of the surface. The best one, Gaussian process regression, was wrong by only about 0.24 N·mm on average."
+    - "If the twist can be predicted, it can be used. A robot could turn a soft object in its gripper with air alone, without moving any fingers. This is what the authors want to try next, for manufacturing and for medical tasks."
+  figures:
+    - src: /images/papers/mykhailyshyn2026vortexinduced-5.webp
+      alt: "Colored map of the predicted torque over the radius of the surface and the supply pressure"
+      caption: "The torque that the model predicts for hollows of different radii. The bright band at about 20 mm is the strong twist."
+      source: "Fig. 9 of the preprint"
+      size: 832x606
+    - src: /images/papers/mykhailyshyn2026vortexinduced-6.webp
+      alt: "Scatter chart: most points lie close to the diagonal line"
+      caption: "Measured and predicted torque. The closer the points are to the dashed line, the better the prediction."
+      source: "Fig. 8 of the preprint"
+      size: 730x615

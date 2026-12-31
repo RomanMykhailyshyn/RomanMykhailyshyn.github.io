@@ -1,0 +1,84 @@
+- heading: "Why lifting straight up fails"
+  text:
+    - "After cutting, pieces of fabric have to be sorted, stacked or folded. There is often space for only one robot arm, and it can reach only one edge of the piece. Suction cups lose their vacuum through the pores, and fingers have trouble taking a single layer from a stack. A gripper that works with an air jet can hold the fabric, but then the whole piece has to be lifted by that edge."
+    - "If the gripper simply moves up, the fabric bends sharply behind it. Air gets in under the gripper, less of the fabric touches it, and the rest of the piece drags over the table. The air that leaves the gripper also blows against the fabric and makes it flutter. In the end the robot loses the piece, or it needs much more compressed air to hold it."
+  figures:
+    - src: /images/papers/mykhailyshyn2027dexterous-1.webp
+      alt: "Six photos of a robot that turns the gripper and lifts a blue sheet, which flutters and falls"
+      caption: "Lifting straight up with heavy cotton: the air from the gripper hits the fabric (4 to 6) until it comes off."
+      source: "Fig. 18 of the paper, CC BY 4.0"
+      size: 1016x635
+      wide: true
+- heading: "Moving and turning at the same time"
+  text:
+    - "In the new method the gripper follows a curved path and turns while it moves, so that it always points along the hanging fabric. The fabric comes off the table like a page that is turned, without being dragged. The path is calculated in advance from the length and the weight of the material and its friction with the table."
+  figures:
+    - src: /images/papers/mykhailyshyn2027dexterous-2.webp
+      alt: "Several positions of a robot arm on a curved path, lifting a green sheet by one edge"
+      caption: "The new way of lifting: the gripper holds the fabric at one edge and follows a curve."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x553
+    - src: /images/papers/mykhailyshyn2027dexterous-3.webp
+      alt: "Diagram with two columns: grasping is the same, then the gripper either turns and moves straight up or follows a curve"
+      caption: "The two ways that were compared: first turning and then moving up (left), and moving and turning together (right)."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 907x1000
+  videos:
+    - youtube: "EPyknf2_78Q"
+      caption: "Video: the paper in three minutes."
+- heading: "A gripper that blows the air away"
+  text:
+    - "The gripper was improved too. The air used to leave it along the fabric. Now the edge of its grid is rounded and turns the air upward, away from the fabric, which reduces the fluttering. The gripper can also pick up the edge without touching it first: at 300 kPa it catches thin cotton from a distance of 20 mm and heavy cotton from 8 mm."
+  figures:
+    - src: /images/papers/mykhailyshyn2027dexterous-4.webp
+      alt: "Section of the gripper and two photos of the air jet: to the side with the old grid, upward with the new grid"
+      caption: "The improved gripper (a), and its air jet with the old and with the new grid (b)."
+      source: "Fig. 14 of the paper, CC BY 4.0"
+      size: 1000x787
+    - src: /images/papers/mykhailyshyn2027dexterous-5.webp
+      alt: "Four photos of the gripper above a blue fabric before and after grasping"
+      caption: "The air jet lifts the edge of thin cotton (a) and heavy cotton (b) to the gripper."
+      source: "Fig. 11 of the paper, CC BY 4.0"
+      size: 1000x528
+- heading: "How it was tested"
+  text:
+    - "Pieces of four fabrics, 200 × 500 mm in size, were lifted from a rubber cover like those used on conveyors. The pressure was raised in steps of 5 kPa until ten of ten lifts succeeded. A sensor between the robot and the gripper measured the force during the whole lift."
+  points:
+    - "The new path with the improved gripper needed the least pressure for every fabric: 16 to 43% less than the old way."
+    - "The energy for lifting fell by 16 to 78%. The largest saving was with heavy cotton, because above 400 kPa the gripper uses much more air."
+    - "The path matters more than the change of the gripper, but the two work best together: the force peak at the start of the lift is lower, and the lifted fabric swings less."
+  figures:
+    - src: /images/papers/mykhailyshyn2027dexterous-6.webp
+      alt: "Bar chart: for every fabric the bars become lower from A to D; heavy cotton needs by far the most pressure"
+      caption: "Pressure needed for four fabrics. A is the old way of lifting with the old gripper, D the new way with the improved gripper."
+      source: "Fig. 16 of the paper, CC BY 4.0"
+      size: 1000x700
+    - src: /images/papers/mykhailyshyn2027dexterous-7.webp
+      alt: "Line chart of the force in the stages grasping, lifting and holding"
+      caption: "Force on the gripper during one lift. The old way (red and blue) has a peak that the new way avoids."
+      source: "Fig. 19 of the paper, CC BY 4.0"
+      size: 1000x674
+- heading: "Other materials and another robot"
+  text:
+    - "The first robot arm has seven joints. To see whether a simpler arm is enough, the method was repeated on an arm with six joints, and it worked there too. Seven more materials were tried, for example fiberglass, carbon fiber and polypropylene fabric."
+  points:
+    - "The four very light materials needed 95 kPa on average, the heavier ones 205 kPa."
+    - "It helps to know the friction between the material and the table. With a wrong value, the gripper needed about 10% more pressure on average."
+  figures:
+    - src: /images/papers/mykhailyshyn2027dexterous-8.webp
+      alt: "Rows of photos of a white robot arm that lifts a sheet step by step"
+      caption: "The second robot lifts other materials by one edge, one material in each row."
+      source: "Fig. 24 of the paper, CC BY 4.0"
+      size: 912x1000
+      wide: true
+- heading: "From the experiment to a working system"
+  text:
+    - "The method was also built into an automatic system. A camera on the robot finds the material on the table, the robot lifts it by one edge, carries it to a box and lets it go. Then it looks for the next piece."
+    - "The path is still calculated before the lift and is not corrected while the robot moves. A camera that watches the material during the lift could make the system more reliable. More complex shapes are the next step."
+  figures:
+    - src: /images/papers/mykhailyshyn2027dexterous-9.webp
+      alt: "Eighteen photos of a robot that finds, lifts, carries and drops pieces of material"
+      caption: "The automatic system takes pieces of material from a table and puts them into a box."
+      source: "Fig. 26 of the paper, CC BY 4.0"
+      size: 1600x709
+      wide: true

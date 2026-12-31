@@ -1,0 +1,37 @@
+- heading: "A robot without single joints"
+  text:
+    - "Continuum robots bend along their whole body, a bit like a snake or the trunk of an elephant. There are no single joints whose angle could be measured. How does such a robot know its own shape, and how does it notice that it touches something?"
+    - "This review compares 52 papers from the years 2010 to 2023 that give an answer."
+  figures:
+    - src: /images/papers/sincak2024sensing-1.webp
+      alt: "Diagram with three small pictures: tubular, soft and cable-driven continuum robot"
+      caption: "Three families of continuum robots: thin tubes, soft bodies and bodies moved by cables."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 1000x456
+    - src: /images/papers/sincak2024sensing-2.webp
+      alt: "Diagram with two branches: shape perception with electric, magnetic and optical sensors, and environment perception with electric and optical sensors"
+      caption: "The groups of sensors in the review."
+      source: "Fig. 4 of the paper, CC BY 4.0"
+      size: 1000x622
+- heading: "Three ways to measure the shape"
+  points:
+    - "Electric: a soft material with conductive particles changes its resistance when it bends. This is inexpensive, but other electrical devices can disturb the signal."
+    - "Magnetic: small magnets or coils in the robot are followed by sensors, often from outside. They can be made very small, but magnetic materials nearby disturb the measurement."
+    - "Optical: the light in thin fibers changes when they bend. This resists disturbances best, but the equipment is more expensive."
+  figures:
+    - src: /images/papers/sincak2024sensing-3.webp
+      alt: "Pie chart: optical 45.2%, electric 38.1%, magnetic 16.7%"
+      caption: "Share of the three groups among the sensors for the shape."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 808x757
+    - src: /images/papers/sincak2024sensing-4.webp
+      alt: "Two charts of the number of papers from 2010 to 2023, both rise with some peaks"
+      caption: "Number of reviewed papers per year, in total and for each group. The last year is only partly included."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x960
+- heading: "Feeling the surroundings"
+  text:
+    - "Fewer papers deal with contact and obstacles. Some sensors work like a skin that reacts to pressure. Others measure the distance with light, before anything touches the robot. And some robots need no special sensor for this: if their shape is different from the expected one, something must be pushing against them."
+- heading: "What is still missing"
+  text:
+    - "Most sensors are made for one particular robot and cannot simply be used in another one. The authors name three tasks for the future: sensors that fit more than one design, smaller sensors, and combinations of several principles, which could make the measurement more accurate."

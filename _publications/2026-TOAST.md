@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2026-TOAST
 excerpt: ''
 date: 2026-10-01
+last_modified_at: 2026-12-31
 venue: 'arXiv preprint'
 paperurl: 'https://doi.org/10.48550/arXiv.2610.00899'
 citation: 'Keisuke Shirai, Tomohiro Motoda, Hanbit Oh, Ryoichi Nakajo, Roman Mykhailyshyn, Ryo Hanai, Shotaro Miwa, and Yukiyasu Domae, (2026). &quot;TOAST: Stochastic Robot Action Tokenization for Autoregressive Vision-Language-Action Models.&quot; <i>arXiv preprint</i>. https://doi.org/10.48550/arXiv.2610.00899.'

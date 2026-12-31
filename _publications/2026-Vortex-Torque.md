@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2026-Vortex-Torque
 excerpt: ''
 date: 2026-11-04
+last_modified_at: 2026-12-31
 venue: 'arXiv preprint'
 paperurl: 'https://doi.org/10.48550/arXiv.2611.06359'
 citation: 'Roman Mykhailyshyn, Tomohiro Motoda, Ivan Virgala, Ann Majewicz Fey, and Yukiyasu Domae, (2026). &quot;Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters.&quot; <i>arXiv preprint</i>. https://doi.org/10.48550/arXiv.2611.06359.'

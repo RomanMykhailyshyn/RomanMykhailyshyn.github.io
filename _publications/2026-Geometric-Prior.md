@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2026-Geometric-Prior
 excerpt: ''
 date: 2026-09-11
+last_modified_at: 2026-12-31
 venue: 'arXiv preprint'
 paperurl: 'https://doi.org/10.48550/arXiv.2609.12721'
 citation: 'Shogo Iwakata, Tomohiro Motoda, Ryosuke Yamada, Koshi Makihara, Ryoichi Nakajo, Keitaro Tanaka, Masaki Murooka, Roman Mykhailyshyn, Hirokatsu Kataoka, Shigeo Morishima, and Yukiyasu Domae, (2026). &quot;Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining.&quot; <i>arXiv preprint</i>. https://doi.org/10.48550/arXiv.2609.12721.'

@@ -1,0 +1,83 @@
+- heading: "Why tools are hard for robots"
+  text:
+    - "To take apart a device, for example the air conditioning unit of a car, a robot needs the same tools as a person. Picking up a screwdriver is only the first step. The robot also has to press with it, turn it and keep its tip in place while the screw pushes back."
+    - "Most robot hands are not made for this. Soft grippers adapt to the shape of a tool but cannot hold it firmly. Hands with many joints are agile, but their many small motors are weak and the fingers break easily. And most of them have no palm that helps to hold the tool, so the tool turns or slips."
+  figures:
+    - src: /images/papers/mykhailyshyn2026artis-1.webp
+      alt: "Two photos of a human hand with a screwdriver next to a robot arm with the ARTiS gripper that holds a screwdriver"
+      caption: "The idea: a person holds a screwdriver with the palm and the fingers (left), and ARTiS does the same (right)."
+      source: "Fig. 1 of the paper, © 2026 IEEE"
+      size: 1000x763
+- heading: "A palm that becomes stiff"
+  text:
+    - "When a person uses a screwdriver, the palm wraps around the handle and the muscles hold it. ARTiS copies this. Its palm is a rubber ball with a diameter of 100 mm, filled with small glass beads. It is soft while it is pressed on the tool. When the air is sucked out, the beads lock together and the palm becomes stiff in exactly the shape of the handle."
+    - "Three fingers around the palm do the rest. They can close, move around the tool and turn, so they always meet the tool at the right angle. In total the gripper has seven degrees of freedom. The fingertips bend around the object by themselves, like the fin of a fish. There are two versions of them: one for holding a tool at its handle and one for holding it across the hand, as with a hammer."
+  figures:
+    - src: /images/papers/mykhailyshyn2026artis-2.webp
+      alt: "Section of the ARTiS gripper with labels, drawings of the finger movements and a diagram of the joints"
+      caption: "Design of ARTiS: the jamming palm, the three fingers, the two kinds of fingertips and the kinematic diagram."
+      source: "Fig. 4 of the paper, © 2026 IEEE"
+      size: 1600x693
+      wide: true
+    - src: /images/papers/mykhailyshyn2026artis-3.webp
+      alt: "Photos of the two kinds of fingertips and of the gripper with a screwdriver and with a hammer"
+      caption: "Two ways to hold a tool: at the handle, for screwdrivers (a), and across the hand, for hammers (b)."
+      source: "Fig. 6 of the paper, © 2026 IEEE"
+      size: 918x876
+      wide: true
+- heading: "Picking up a screwdriver"
+  text:
+    - "The gripper moves down until its soft palm covers the end of the handle. The palm becomes stiff and lifts the tool out of its holder. Then the fingers close around it, find a good position and turn the tool to the direction in which it is needed. After the work, the fingers open first, and the palm lets the tool go."
+  figures:
+    - src: /images/papers/mykhailyshyn2026artis-4.webp
+      alt: "Eight photos of the gripper picking up and turning a screwdriver"
+      caption: "ARTiS takes a screwdriver from a holder: the palm presses on the handle and becomes stiff, the tool is lifted, two fingers grip it and turn it."
+      source: "Fig. 12 of the paper, © 2026 IEEE"
+      size: 1176x584
+      wide: true
+  videos:
+    - youtube: "LEzac9BpKUM"
+      caption: "Video: ARTiS in five minutes."
+- heading: "What was found"
+  text:
+    - "Thirteen tools were tested, nine screwdrivers, two hammers and two drills, with 30 attempts for each tool and stage. For the holding force, ARTiS was compared with the LEAP Hand, a robot hand with human-like fingers."
+  points:
+    - "Picking up the tools worked in 97% of the attempts, and turning and using them in 68%."
+    - "At the tip of two screwdrivers, ARTiS could apply 5.4 and 7.8 times the force of the LEAP Hand with two fingers, and 20% and 33% more than the LEAP Hand with three fingers."
+    - "The highest torque when tightening a screw was 4.79 N·m."
+    - "ARTiS is not limited to tools. It also grasped 43 everyday objects, such as boxes, cans, fruit and cups, with a success rate of 95%. 33 of them never fell in 30 attempts."
+  figures:
+    - src: /images/papers/mykhailyshyn2026artis-5.webp
+      alt: "Line chart with one curve for each screwdriver over ten seconds"
+      caption: "Torque when tightening a screw with different screwdrivers. The shape and the diameter of the handle matter most."
+      source: "Fig. 15(a) of the paper, © 2026 IEEE"
+      size: 729x654
+    - src: /images/papers/mykhailyshyn2026artis-6.webp
+      alt: "Many small photos of the gripper with a can, a cup, fruit, boxes and other objects"
+      caption: "Some of the everyday objects that ARTiS grasped."
+      source: "Fig. 20 of the paper, © 2026 IEEE"
+      size: 766x1000
+- heading: "Helping a person"
+  text:
+    - "ARTiS can also work as a third hand. It holds a part on the table so that it does not move, and a person unscrews it. Twelve people tried this with three screws. With the gripper they needed 33.2 s on average, although 8 s of this went into setting it up. Without it they needed 39.1 s. For a single screw the help is not worth the time, but with every further screw it saves more."
+  figures:
+    - src: /images/papers/mykhailyshyn2026artis-7.webp
+      alt: "Six photos of hands that place the gripper on a black car part and unscrew it"
+      caption: "The person places the gripper on the part, the palm and the fingers hold it, and the screws can be removed with one hand."
+      source: "Fig. 17 of the paper, © 2026 IEEE"
+      size: 1019x512
+      wide: true
+- heading: "Limits and next steps"
+  text:
+    - "Vibration is the weak point. One of the two drills shook so much that the palm lost it every time, while the other one worked in every attempt. Two screwdrivers with very smooth handles also slipped out of the palm easily. And because it is 3D-printed, the gripper is still rather large."
+    - "A version made of metal is planned, and the robot should learn the use of tools by watching people."
+  figures:
+    - src: /images/papers/mykhailyshyn2026artis-8.webp
+      alt: "Nine photos of the gripper with a hammer and a screwdriver at work"
+      caption: "Rough work: driving a nail (a), hammering a screwdriver into a gap (b) and breaking plastic fasteners (c)."
+      source: "Fig. 18 of the paper, © 2026 IEEE"
+      size: 1000x969
+- heading: "Build it yourself"
+  text:
+    - "The project page has the CAD files, the purchase list, a guide for the assembly and the code. According to the purchase list, the parts cost about $2,350 without tools."
+    - "ARTiS is also listed among the open-source hardware designs on robot-manipulation.org. This is the website of the COMPARE ecosystem, which brings together open-source products and benchmarks for robot manipulation."

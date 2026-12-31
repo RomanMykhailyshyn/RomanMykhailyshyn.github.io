@@ -1,0 +1,48 @@
+- heading: "Sensors made of light"
+  text:
+    - "A robot can feel vibration and force with ordinary electronic sensors. They are inexpensive, but electric noise in a factory can disturb their signal."
+    - "Fiber Bragg gratings (FBG) work with light. A short part of an optical fiber reflects only one wavelength of light. When the fiber is stretched, this wavelength shifts a little, and an instrument reads the shift. The measuring point itself needs no electricity."
+    - "The authors mounted both kinds of sensors on the same industrial robot and compared them during the same movements."
+  figures:
+    - src: /images/papers/kovac2026investigation-1.webp
+      alt: "Photo of an orange industrial robot arm with small metal sensors on its flange and arrows for the three axes"
+      caption: "Three optical accelerometers on the flange of the robot, one for each direction."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 1000x729
+- heading: "What the vibration tells"
+  text:
+    - "The robot moved its hand along a rectangle, ten times for each test."
+  points:
+    - "The optical sensor had about 12 times less noise than the small electronic one (MEMS)."
+    - "Faster movement caused stronger vibration, and a 20 kg load changed its frequencies."
+    - "When the screws of the load were loosened, new vibrations between 20 and 300 Hz appeared. A program could use this as a warning."
+    - "A collision with an obstacle could be seen in the vibration as well."
+  figures:
+    - src: /images/papers/kovac2026investigation-2.webp
+      alt: "Chart of acceleration over frequency, the blue curve of the loose load stays higher above 20 Hz"
+      caption: "Vibration with a load that is mounted firmly (orange) and loosely (blue)."
+      source: "Fig. 7 of the paper, CC BY 4.0"
+      size: 1000x592
+- heading: "Noticing that an object slips"
+  text:
+    - "Force sensors of both kinds were placed in the fingers of a gripper. The robot held cubes of wood and rubber and a part of brass, just firmly enough that they could slip."
+  points:
+    - "Wood and brass slipped, rubber did not. Both kinds of sensors showed the slip as a drop of the force."
+    - "With brass, the optical sensors gave the alarm after a loss of 4 to 8% of the grip force, the strain gauges after 20 to 22%."
+    - "With wood it was the other way round: 10 to 14% for the optical sensors and about 7% for the strain gauges."
+  figures:
+    - src: /images/papers/kovac2026investigation-3.webp
+      alt: "Two photos of an orange robot arm with a two-finger gripper and a sketch of its axes"
+      caption: "The gripper with the force sensors on the robot, from the side (a) and from the front (b)."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1493x630
+      wide: true
+    - src: /images/papers/kovac2026investigation-4.webp
+      alt: "Chart of two force curves over time with a sharp peak at the beginning and a small step in the middle"
+      caption: "Grip force of both fingers with the wooden cube. After the peak at the contact, the step at about 19 s is the slip."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 1000x651
+      wide: true
+- heading: "Is it worth the price?"
+  text:
+    - "The optical system costs much more, mainly because of the instrument that reads the fibers. Its signal also drifted slightly after sudden changes of the force. The authors plan to study such sensors on robots in nuclear power plants, where their resistance to heat, radiation and electric noise should be an advantage."

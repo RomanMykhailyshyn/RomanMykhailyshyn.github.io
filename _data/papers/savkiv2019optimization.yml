@@ -1,0 +1,35 @@
+- heading: "A ring of fast air"
+  text:
+    - "In this type of Bernoulli gripper, the air leaves through a narrow ring around a cone. The fast air pulls more air out from under the cone, so a steady vacuum appears there. Grippers of this type are stronger than those with one round nozzle, and they can also hold porous objects."
+    - "The faster the air leaves the ring, the stronger the vacuum. The paper therefore changes two things: the shape of the ring nozzle and the shape of the surface next to it."
+  figures:
+    - src: /images/papers/savkiv2019optimization-1.webp
+      alt: "Section drawing of a round gripper with a conical insert, with numbered parts and dimensions"
+      caption: "The gripper in section. The air (p₀) flows through the ring nozzle (5) around the conical insert (2) and spreads above the object (6)."
+      source: "Fig. 1 of the paper, Transport Means 2019"
+      size: 858x450
+- heading: "Faster than sound"
+  text:
+    - "In a usual ring nozzle the air becomes about as fast as sound at the narrowest place. If the nozzle gets wider again behind this place, the air can speed up further. The authors compared both nozzles in a simulation."
+  points:
+    - "The air leaves the usual (transonic) nozzle at 370 m/s and the supersonic nozzle at 550 m/s."
+    - "The supersonic nozzle adds 15% to the lifting force, with only 5% more air."
+    - "It reaches its highest force at a larger gap. This helps with rough objects and objects that are not quite flat."
+  figures:
+    - src: /images/papers/savkiv2019optimization-2.webp
+      alt: "Two simulation pictures: the air is fast over a longer distance in the supersonic nozzle"
+      caption: "Speed of the air in a transonic (left) and a supersonic (right) ring nozzle."
+      source: "Fig. 5 of the paper, Transport Means 2019"
+      size: 1600x536
+      wide: true
+- heading: "A curved surface helps even more"
+  text:
+    - "The lower surface of the gripper is usually flat. If it is first flat and then curved (toroidal), the zone with supersonic air becomes wider, and there is also a vacuum in the zone where the air is already slower. This raised the lifting force by up to 60%."
+    - "All values come from the simulation of a gripper with a radius of 30 mm. As a next step, the authors want to study how to hold objects quickly, reliably and steadily with such grippers."
+  figures:
+    - src: /images/papers/savkiv2019optimization-3.webp
+      alt: "Line chart: the design with the supersonic nozzle and the toroidal surface has the highest force, about 48 N at 0.2 mm; the usual gripper reaches about 26 N"
+      caption: "Lifting force of the three designs at different gaps h."
+      source: "Fig. 7 of the paper, Transport Means 2019"
+      size: 1363x944
+      wide: true

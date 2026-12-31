@@ -4,12 +4,14 @@ collection: publications
 permalink: /publication/2024-Sensing of Continuum Robots A Review
 excerpt: ''
 date: 2024-02-18
+last_modified_at: 2026-12-31
 venue: 'Sensors'
 paperurl: 'https://doi.org/10.3390/s24041311'
 citation: 'Peter Sincak, Erik Prada, Ľubica Miková, Roman Mykhailyshyn, Martin Varga, Tomas Merva, and Ivan Virgala (2024). &quot;Sensing of Continuum Robots: A Review.&quot; <i>Sensors</i>. 24(4):1311. https://doi.org/10.3390/s24041311.'
 cite_key: sincak2024sensing
 kind: review article
 authors: ["Peter Sincak", "Erik Prada", "Ľubica Miková", "Roman Mykhailyshyn", "Martin Varga", "Tomas Merva", "Ivan Virgala"]
+license: CC BY 4.0
 topics: [sensing]
 takeaway: "A review of 52 papers on how continuum robots sense their shape and their contact with the environment: electric, magnetic and optical sensors."
 question: "How can a continuum robot sense its own shape and its contact with the environment?"

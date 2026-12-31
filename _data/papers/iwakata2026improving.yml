@@ -1,0 +1,35 @@
+- heading: "Showing a task takes time"
+  text:
+    - "A robot can learn a task by imitation: a person shows it several times, and the robot copies the movement. For every new task, new demonstrations are needed. Training on large collections of robot data can reduce this effort, but such collections are expensive."
+    - "This paper asks the opposite question: how simple can the data for this first training be?"
+- heading: "A floor, an object and a cube"
+  text:
+    - "The computer makes scenes that contain only a floor, one simple object, for example a cylinder or a cone, and a cube in place of the robot hand. The cube picks up the object, places it or pushes it. There are no textures, no background and no physics."
+    - "From 600 such scenes, the robot learns how the position of the hand and the position of the object belong together. Because the hand is only a cube, the same data can be used for different robots."
+  figures:
+    - src: /images/papers/iwakata2026improving-1.webp
+      alt: "Diagram with black scenes of simple white shapes and below them pictures of a robot in a green scene"
+      caption: "First the robot learns from simple generated scenes (1), then from a few demonstrations of the real task (2)."
+      source: "Fig. 1 of the preprint, arXiv:2609.12721"
+      size: 974x686
+    - src: /images/papers/iwakata2026improving-2.webp
+      alt: "Ten pictures of simulated robot arms on a green table, two for each task"
+      caption: "The five tasks in simulation: pick, place, push, stack a bottle on a can and open a door."
+      source: "Fig. 3 of the preprint, arXiv:2609.12721"
+      size: 1000x483
+- heading: "Better results with 20 demonstrations"
+  text:
+    - "After this preparation, three simulated robots learned five tasks from only 20 demonstrations each."
+  points:
+    - "The mean of the best success rates was 8.3 to 10.3 points higher than without preparation. For the UR robot it rose from 40.0% to 50.3%."
+    - "The simple scenes helped more than 600 recordings from the same simulated environment."
+    - "On a real robot, lifting a spoon and putting a block on a plate also worked better."
+  figures:
+    - src: /images/papers/iwakata2026improving-3.webp
+      alt: "Six photos of a robot arm at a white table with small objects"
+      caption: "The three tasks on the real robot: lift a spoon, put a block on a plate and push a cup."
+      source: "Fig. 5 of the preprint, arXiv:2609.12721"
+      size: 1000x523
+- heading: "Where it does not help"
+  text:
+    - "Pushing did not improve on two of the three robots. The authors suppose that pushing depends more on friction and slipping, which the simple scenes do not contain. Only one type of learning method (ACT) was tested."

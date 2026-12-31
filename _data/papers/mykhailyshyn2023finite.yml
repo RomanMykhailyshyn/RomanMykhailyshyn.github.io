@@ -1,0 +1,71 @@
+- heading: "Why fabric is hard to simulate"
+  text:
+    - "Fabric lets air through, and every fabric does so differently: threads and pores have other sizes. A gripper that works with air therefore holds one fabric well and another one badly. To improve a gripper on the computer, the simulation has to know how much air passes through the material."
+    - "Drawing every thread does not help much. The pores of the polyester in this paper are 0.01 to 0.055 mm wide, and in the flannel they are almost invisible."
+  figures:
+    - src: /images/papers/mykhailyshyn2023finite-1.webp
+      alt: "Microscope photos of a red and a blue woven fabric, enlarged 20 and 150 times"
+      caption: "Two of the fabrics under the microscope: polyester with open pores (a) and flannel, where pores are hardly visible (b)."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 1600x347
+      wide: true
+- heading: "The gripper"
+  text:
+    - "The gripper was developed for fabric in an earlier paper. Air leaves it through a narrow ring-shaped gap and creates a vacuum in the chamber. A grid in front of the chamber holds the fabric back, so that it does not vibrate. The gap between grid and gripper can be set from 0.3 to 4 mm."
+  figures:
+    - src: /images/papers/mykhailyshyn2023finite-2.webp
+      alt: "Exploded view of the gripper: connectors, housing, conical insert, ring, grid and screws"
+      caption: "The parts of the gripper. The round disc (6) is the grid that keeps the fabric from vibrating."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 922x431
+    - src: /images/papers/mykhailyshyn2023finite-3.webp
+      alt: "Section of the gripper on the robot arm above a sample of fabric, with numbered parts"
+      caption: "The gripper on the robot, shown in section. For the measurement it pulls the fabric upward."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 870x739
+- heading: "A channel instead of the fabric"
+  text:
+    - "The simulation has a chamber below the gripper that ends in a long, narrow channel. The longer the channel, the harder it is for the air to pass, just as with a denser fabric. One number then describes the fabric."
+    - "To find a channel that behaves like this, its height, diameter and length were changed step by step. With a diameter of 25 mm the lifting force grows evenly with the length, so this value was chosen. A channel of 100 mm behaves like the polyester, 140 mm like linen and 160 mm like flannel."
+  figures:
+    - src: /images/papers/mykhailyshyn2023finite-4.webp
+      alt: "Drawing of the gripper above a chamber that ends in a long channel"
+      caption: "The model: the chamber with the height H and the channel with the diameter D and the length L stand for the fabric."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 610x782
+    - src: /images/papers/mykhailyshyn2023finite-5.webp
+      alt: "Model of the air space with arrows for the inlet and the outlet"
+      caption: "The air enters the gripper at the top and leaves at its edge and through the channel."
+      source: "Fig. 6 of the paper, CC BY 4.0"
+      size: 742x1000
+    - src: /images/papers/mykhailyshyn2023finite-6.webp
+      alt: "Line chart: the lifting force grows with the length of the channel"
+      caption: "The longer the channel, the higher the calculated lifting force, here at three pressures."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 1000x679
+      wide: true
+- heading: "What the model showed"
+  points:
+    - "The calculated lifting force differed from the measured one by 13%. For this kind of calculation, up to 30% is accepted."
+    - "In the earlier gripper the vacuum on the fabric is not even, because the air enters the chamber on one side. This explains why soft material shifted during the experiments."
+    - "A new air inlet spreads the air evenly: it first enters a small chamber and then flows through holes in its wall. This costs 10% of the force, but the gripper holds the fabric more steadily."
+  figures:
+    - src: /images/papers/mykhailyshyn2023finite-7.webp
+      alt: "Line chart: the force grows with the pressure, and measurement and calculation are close to each other"
+      caption: "Measured (solid) and calculated (dashed) lifting force for flannel, polyester and linen."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 1000x658
+    - src: /images/papers/mykhailyshyn2023finite-8.webp
+      alt: "Cut through the gripper with red arrows for the path of the air"
+      caption: "The improved air inlet: the air first enters a small chamber (16) and then flows through small holes (17)."
+      source: "Fig. 18 of the paper, CC BY 4.0"
+      size: 707x604
+    - src: /images/papers/mykhailyshyn2023finite-9.webp
+      alt: "Drawing of the gripper model and a colored, symmetrical map of the pressure"
+      caption: "With the new inlet the pressure in the chamber is the same on all sides (b)."
+      source: "Fig. 16 of the paper, CC BY 4.0"
+      size: 1600x696
+      wide: true
+- heading: "What it is good for"
+  text:
+    - "With such a model, a new gripper for fabric can be tested on the computer before it is printed. One limit remains: if the grid or the gap of the nozzle changes, the channel has to be adjusted again. The next step is to use the method to study the vibration of the fabric and to improve the surface of the gripper."

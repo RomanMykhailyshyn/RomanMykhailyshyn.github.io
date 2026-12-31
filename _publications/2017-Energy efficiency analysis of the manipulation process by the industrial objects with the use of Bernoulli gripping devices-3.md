@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2017-Energy efficiency analysis of the manipulation process by the industrial objects with the use of Bernoulli gripping devices-3
 excerpt: ''
 date: 2017-11-01
+last_modified_at: 2026-12-31
 venue: 'Journal of Electrical Engineering'
 paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2017). &quot;Energy Efficiency Analysis of the Manipulation Process by the Industrial Objects With the Use of Bernoulli Gripping Devices.&quot; <i>Journal of Electrical Engineering</i>. 68(6). 496 – 502. https://doi.org/10.1515/jee-2017-0087.'

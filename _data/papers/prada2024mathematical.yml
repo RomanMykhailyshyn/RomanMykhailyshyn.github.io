@@ -1,0 +1,35 @@
+- heading: "Moving forward by changing the shape"
+  text:
+    - "A snake has no legs. It moves because its body changes its shape again and again. The paper studies a simple model of this: three links in a row, two joints between them, and small wheels that cannot slide sideways."
+  figures:
+    - src: /images/papers/prada2024mathematical-1.webp
+      alt: "Drawing of three connected colored links with wheels and the angles of the two joints"
+      caption: "The model of the snake robot: three links, two joints and three pairs of wheels."
+      source: "Fig. 6 of the paper, CC BY 4.0"
+      size: 994x477
+      wide: true
+- heading: "Geometry shortens the equations"
+  text:
+    - "The equations of such robots quickly become long. Geometric mechanics uses a symmetry: it does not matter where on the floor the robot is and in which direction it points. The same change of its shape always causes the same movement, seen from the robot."
+    - "If this symmetry is taken out, a shorter equation remains. It tells directly how a change of the two joint angles moves the robot."
+- heading: "A map for movements"
+  text:
+    - "The result can be drawn as a map. Its axes are the two joint angles, and arrows show what a change of these angles does to the robot. A movement that repeats itself is a closed curve on this map."
+  points:
+    - "In the simulation both joints swing by 40° to each side, one after the other. One cycle takes 6.5 s."
+    - "After a cycle the body has its first shape again, but the robot has moved on."
+    - "The wheels prevent every movement to the side, so the map for this direction has no arrows at all."
+  figures:
+    - src: /images/papers/prada2024mathematical-2.webp
+      alt: "Field of small blue arrows with a green closed curve and four numbered points"
+      caption: "The map for turning: the arrows show the effect of the joints, the green curve is the repeated movement."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 865x838
+    - src: /images/papers/prada2024mathematical-3.webp
+      alt: "Five small drawings of the three-link robot in different shapes above and below a wavy line"
+      caption: "Five moments of one cycle and the path of the middle link."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 1000x411
+- heading: "What it is good for"
+  text:
+    - "With such maps, movements can be compared and improved before a robot is built. The authors expect that the method can also be used for robots with more links. The paper contains the theory and a simulation, but no experiment."

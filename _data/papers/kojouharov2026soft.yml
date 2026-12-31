@@ -1,0 +1,47 @@
+- heading: "Fingers that stick a little"
+  text:
+    - "To take a single sheet from a stack, people sometimes moisten a finger, and the paper sticks to it. Robot fingers cannot do this, so thin and flat objects are difficult for them."
+    - "The authors built a small vortex gripper into the fingertip of a hand-like robot. Compressed air enters a round chamber from the side and spins in it. In the middle of the vortex a vacuum appears, which pulls the object to the finger, even if they did not touch before."
+  figures:
+    - src: /images/papers/kojouharov2026soft-1.webp
+      alt: "Three photos of a translucent finger with a round opening and an air tube on black background"
+      caption: "The finger with the soft vortex gripper from the front (a), the side (b) and below (c)."
+      source: "Fig. 5 of the paper, © 2026 IEEE"
+      size: 931x483
+- heading: "Soft, small and still strong enough"
+  text:
+    - "The gripper is cast from silicone, only the nozzles inside are rigid. It is a little more than 15 mm wide and 4 mm high, so it fits into a finger of human size. Three shapes of the contact surface were compared."
+  points:
+    - "The square fingertip was the strongest: 0.59 N at 300 kPa, compared with 0.45 N for the tapered and 0.41 N for the round one."
+    - "In the simulation, the pressure under the square fingertip was even. Under the other two it was uneven, which lowers the force."
+  figures:
+    - src: /images/papers/kojouharov2026soft-2.webp
+      alt: "Box plot: the lifting force grows with the pressure and is highest for the square fingertip, 0.59 N at 300 kPa"
+      caption: "Lifting force of the three fingertips at different supply pressures."
+      source: "Fig. 8 of the paper, © 2026 IEEE"
+      size: 886x619
+    - src: /images/papers/kojouharov2026soft-3.webp
+      alt: "Three pairs of colored maps with a blue zone in the center"
+      caption: "Simulated pressure under the square, the tapered and the round gripper at 200 kPa."
+      source: "Fig. 9 of the paper, © 2026 IEEE"
+      size: 1000x340
+- heading: "Jenga and playing cards"
+  text:
+    - "A person controlled the robot arm and tried to pull blocks out of a large Jenga tower and to take single cards from a deck. The same was done with a silicone finger without air."
+  points:
+    - "Jenga blocks: 100% success and 4.3 s per block, compared with 67% and 11.4 s for the silicone finger."
+    - "Single playing cards: 93% success, compared with 33% for the silicone finger."
+    - "The tests were small: six trials with the blocks and fifteen with the cards."
+  figures:
+    - src: /images/papers/kojouharov2026soft-4.webp
+      alt: "Six photos of a black robot hand at a tower of wooden blocks and at a deck of cards"
+      caption: "The finger pulls a block out of the tower (a to c) and lifts a single card (d to f)."
+      source: "Fig. 10 of the paper, © 2026 IEEE"
+      size: 1600x281
+      wide: true
+    - src: /images/papers/kojouharov2026soft-5.webp
+      alt: "Two photos of a black robot arm with a robotic hand next to a tower of wooden blocks and above a deck of cards"
+      caption: "The tests with the Jenga tower (a) and the deck of cards (b)."
+      source: "Fig. 7 of the paper, © 2026 IEEE"
+      size: 1000x538
+      wide: true

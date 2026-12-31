@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2022-A systematic review on pneumatic gripping devices for industrial robots
 excerpt: ''
 date: 2022-08-23
+last_modified_at: 2026-12-31
 venue: 'Transport'
 paperurl: 'https://journals.vilniustech.lt/index.php/Transport/article/view/17110'
 citation: 'R. Mykhailyshyn, V. Savkiv, P. Maruschak, J. Xiao, (2022). &quot;A Systematic Review on Pneumatic Gripping Devices for Industrial Robots.&quot; <i>Transport</i>. 37(3), 201–231. https://doi.org/10.3846/transport.2022.17110.'

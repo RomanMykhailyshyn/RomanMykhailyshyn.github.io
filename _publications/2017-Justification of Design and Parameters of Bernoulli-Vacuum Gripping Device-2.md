@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2017-Justification of Design and Parameters of Bernoulli-Vacuum Gripping Device-2
 excerpt: ''
 date: 2017-11-19
+last_modified_at: 2026-12-31
 venue: 'International Journal of Advanced Robotic Systems'
 paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, O. Fendo, (2017). &quot;Justification of Design and Parameters of Bernoulli-Vacuum Gripping Device.&quot; <i>International Journal of Advanced Robotic Systems</i>. 14(6), 1729881417741740. https://doi.org/10.1177/1729881417741740.'

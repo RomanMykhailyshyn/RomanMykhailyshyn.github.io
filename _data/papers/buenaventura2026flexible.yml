@@ -1,0 +1,38 @@
+- heading: "One program for different robots"
+  text:
+    - "Learning methods are often built around one robot with one set of cameras. A laboratory with other hardware then has to rewrite a large part of the code."
+    - "In this framework the hardware can be exchanged. A workcell consists of three parts: the robot, the device with which a person controls it, and the cameras. The operator chooses the workcell at the start. Recording, training and testing stay the same."
+  figures:
+    - src: /images/papers/buenaventura2026flexible-1.webp
+      alt: "Diagram of a workcell with the three parts robot, controller and camera, and a menu with pictures of the devices"
+      caption: "The idea of a workcell: robot, controller and cameras can be combined."
+      source: "Fig. 2 of the preprint, arXiv:2512.19148"
+      size: 1600x694
+      wide: true
+- heading: "How the robot learns"
+  text:
+    - "First a person shows the task to the robot many times. The UR5 arm is moved with a SpaceMouse, a small input device for six directions of movement. The ALOHA robot has its own controller for two hands."
+    - "Several cameras record color and depth. From these pictures the program builds a 3D description of the scene, in which similar parts of different objects also look similar to the computer (D3Fields). A diffusion policy then learns from the examples how to move."
+  figures:
+    - src: /images/papers/buenaventura2026flexible-2.webp
+      alt: "Two photos of robot cells with a table, a robot arm and cameras on stands"
+      caption: "The two setups of the experiments: a UR5 arm with four Azure Kinect cameras (a) and the ALOHA system with three RealSense cameras (b)."
+      source: "Fig. 1 of the preprint, arXiv:2512.19148"
+      size: 1038x465
+      wide: true
+- heading: "The test: grasp a block and lift it"
+  points:
+    - "The UR5 arm learned the task from 100 demonstrations and succeeded in 80% of 20 trials."
+    - "The ALOHA robot reached 90% with the same framework."
+    - "When a trial failed, the robot had usually seen the block in a slightly wrong place or let it go too early."
+    - "Longer training was not better: the best results came after 200 to 400 rounds, although the training ran for 8,000."
+  figures:
+    - src: /images/papers/buenaventura2026flexible-3.webp
+      alt: "Two overlaid pictures of robot grippers that take a small colored block and lift it"
+      caption: "The task on both robots: approach the block, grasp it and lift it."
+      source: "Fig. 4 of the preprint, arXiv:2512.19148"
+      size: 1037x515
+      wide: true
+- heading: "What comes next"
+  text:
+    - "This was one simple task, and the block was moved only a little between the trials. The authors want to try other combinations of robots and cameras, for example with a Franka Emika Panda arm, and later several different robots in one place."

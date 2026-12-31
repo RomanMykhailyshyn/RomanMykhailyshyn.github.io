@@ -53,7 +53,14 @@ def read_records():
                 continue
             fields = {k: value(v) for k, v in re.findall(r"^(\w+):[ \t]*(.*?)[ \t]*\r?$", head[1], re.M)}
             fields["related_works"] = re.findall(r"^\s+- key:\s*(\S+)", head[1], re.M)
-            fields["figures"] = [{k: value(v) for k, v in re.findall(r"^[ -]+(\w+):[ \t]*(.*?)[ \t]*\r?$", part, re.M)} for part in re.findall(r"^  - src:.*(?:\n    .*)*", head[1], re.M)]
+            if "key_points" in fields or "figures" in fields:
+                error(name, "key_points and figures belong into _data/papers/<cite_key>.yml")
+            story = ROOT / f"_data/papers/{fields.get('cite_key')}.yml"
+            fields["story"] = story.read_text(encoding="utf-8").replace("\r\n", "\n") if story.is_file() else ""
+            fields["figures"] = [{k: value(v) for k, v in re.findall(r"^[ -]+(\w+):[ \t]*(.*?)[ \t]*$", part, re.M)} for part in re.findall(r"^    - src:.*(?:\n      .*)*", fields["story"], re.M)]
+            fields["videos"] = re.findall(r"^    - youtube: \"([\w-]+)\"\n      caption: \".+\"$", fields["story"], re.M)
+            if len(fields["videos"]) != fields["story"].count("youtube:"):
+                error(name, "a video needs youtube and caption, both in double quotes")
             records.append((name, folder, fields))
     return records
 
@@ -119,6 +126,9 @@ def check_records(records):
             warn(name, f"takeaway has {len(f['takeaway'])} characters, search engines show up to 160")
         if bool(f.get("question")) != bool(f.get("answer")):
             error(name, "question and answer are only shown together")
+    for path in (ROOT / "_data/papers").glob("*"):
+        if path.suffix != ".yml" or path.stem not in keys:
+            error(f"_data/papers/{path.name}", "the name must be the cite_key of a paper, with .yml")
     for name, folder, f in records:
         if len(f["related_works"]) > 3:
             error(name, "more than three related_works")
@@ -135,10 +145,11 @@ def check_files(name, f):
             error(name, f"pdf does not exist: {f['pdf']}")
         if f["pdf"].rsplit("/", 1)[0] != f.get("permalink", "").rsplit("/", 1)[0]:
             error(name, "pdf must be in the same folder as the page, otherwise Google Scholar does not use it")
-        if f.get("figures"):
-            warn(name, "has a PDF and also figures; figures are meant for papers without a PDF")
     if f.get("license") and not re.fullmatch(r"CC BY(-NC)?(-ND|-SA)? \d\.\d", f["license"]):
         error(name, f"license must look like CC BY 4.0: {f['license']}")
+    for line in f["story"].split("\n"):
+        if line.strip() and not re.match(r"- heading: \".+\"$|  (text|points|figures|videos):$|    - (\".+\"|src: /images/papers/\S+|youtube: \"[\w-]{11}\")$|      (alt|caption|source|size|wide): \S.*$|#", line):
+            error(f"_data/papers/{f['cite_key']}.yml", f"cannot read this line: {line[:80]}")
     for figure in f["figures"]:
         if not (ROOT / figure["src"].lstrip("/")).is_file():
             error(name, f"picture does not exist: {figure['src']}")
@@ -155,7 +166,7 @@ class Page(HTMLParser):
     def __init__(self, text):
         super().__init__(convert_charrefs=True)
         self.meta, self.links, self.ids, self.canonical, self.data, self.images = collections.defaultdict(list), [], [], [], [], []
-        self.title, self.h1, self.inside, self.redirect = "", [], None, False
+        self.title, self.h1, self.h2, self.inside, self.redirect = "", [], [], None, False
         self.feed(text)
 
     def handle_starttag(self, tag, attributes):
@@ -175,9 +186,9 @@ class Page(HTMLParser):
             self.inside = "data"
         elif tag == "title" and not self.title:
             self.inside = "title"
-        elif tag == "h1":
-            self.h1.append("")
-            self.inside = "h1"
+        elif tag in ("h1", "h2"):
+            getattr(self, tag).append("")
+            self.inside = tag
         for name in ("href", "src") if tag != "link" else ():
             if a.get(name):
                 self.links.append(a[name])
@@ -185,14 +196,14 @@ class Page(HTMLParser):
             self.images.append((a.get("src"), a.get("alt")))
 
     def handle_endtag(self, tag):
-        if tag in ("title", "h1", "script"):
+        if tag in ("title", "h1", "h2", "script"):
             self.inside = None
 
     def handle_data(self, text):
         if self.inside == "title":
             self.title += text
-        elif self.inside == "h1":
-            self.h1[-1] += text
+        elif self.inside in ("h1", "h2"):
+            getattr(self, self.inside)[-1] += text
         elif self.inside == "data":
             self.data[-1] += text
 
@@ -434,9 +445,17 @@ def check_papers(site, base, records, pages, addresses, graphs, linked_from):
             error(name, "the PDF is not in the same folder as the page")
         elif pdf[0] and not any(link.endswith(f["pdf"]) for link in page.links):
             error(name, "no link to the PDF on the page")
+        for heading in re.findall(r'^- heading: "(.+)"$', f["story"], re.M):
+            if heading.replace('\\"', '"') not in map(squeeze, page.h2):
+                error(name, f"section is not on the page: {heading}")
         for figure in f["figures"]:
             if not any((source or "").endswith(figure["src"]) for source, _ in page.images):
                 error(name, f"picture is not on the page: {figure['src']}")
+        for video in f["videos"]:
+            if not any(link.endswith("/embed/" + video) for link in page.links):
+                error(name, f"video is not on the page: {video}")
+        if article.get("image", []) != [base + figure["src"] for figure in f["figures"]]:
+            error(name, "different pictures in the structured data")
         if lists[folder] not in linked_from[path] or lists["_publications"] not in linked_from[path]:
             error(name, "is not in the list of papers or not in the list of topics")
         if (page.meta["description"] or [""])[0] != (f.get("takeaway") or (page.meta["description"] or [""])[0]):

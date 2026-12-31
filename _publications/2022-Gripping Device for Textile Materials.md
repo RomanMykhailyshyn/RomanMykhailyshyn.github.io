@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2022-Gripping Device for Textile Materials
 excerpt: ''
 date: 2023-10-01
+last_modified_at: 2026-12-31
 venue: 'IEEE Transactions on Automation Science and Engineering'
 paperurl: 'https://doi.org/10.1109/TASE.2022.3208796'
 citation: 'R. Mykhailyshyn, V. Savkiv, A. Majewicz Fey, J. Xiao, (2023). &quot;Gripping Device for Textile Materials.&quot; <i>IEEE Transactions on Automation Science and Engineering</i>. 20(4), 2397–2408. https://doi.org/10.1109/TASE.2022.3208796.'
@@ -17,22 +18,6 @@ answer: "The paper adds a 3D-printed anti-vibration insert, a thin grid, to a Be
 tested: "A theoretical model and experiments with an ABB IRB 120 robot, with inserts of 20 to 80% porosity and a supply pressure of up to 300 kPa."
 limits: "The insert reduces vibration but does not remove it completely when several grippers work together. The model leaves out the bending of the insert."
 basis: full text
-key_points:
-  - "In the model, the grip was strongest at a gap of 0.6 to 1.2 mm between the grid and the body of the gripper."
-  - "The highest force in the experiments was 5.2 N, with an insert of 80% porosity at 300 kPa."
-  - "For little vibration, the paper recommends an insert of 70 to 80% porosity and a supply pressure of 150 to 200 kPa."
-  - "With the insert of 70% porosity, the model differed from the measurements by 6% on average at a gap of 0.5 mm and by 19% at 0.6 mm."
-figures:
-  - src: /images/papers/mykhailyshyn2023gripping-1.webp
-    alt: "Exploded view of the gripper: hose, fitting, housing, conical insert, ring-shaped holder, round grid and screws"
-    caption: "Parts of the gripper: housing (1), conical insert (4), holder (5) and the printed anti-vibration insert (6)."
-    source: "Fig. 10 of the paper, © 2022 IEEE"
-    size: 520x954
-  - src: /images/papers/mykhailyshyn2023gripping-2.webp
-    alt: "Line chart: the lifting force first grows with the gap, is highest between 0.6 and 1.2 mm and then falls slowly"
-    caption: "Calculated lifting force F for different gaps h₁, supply pressures and air permeabilities of the fabric."
-    source: "Fig. 9 of the paper, © 2022 IEEE"
-    size: 1000x933
 related_works:
   - key: mykhailyshyn2025vibration
     why: "the next design, with a grid that redirects the air"

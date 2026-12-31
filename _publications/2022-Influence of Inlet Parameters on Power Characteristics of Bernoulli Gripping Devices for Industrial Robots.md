@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2022-Influence of Inlet Parameters on Power Characteristics of Bernoulli Gripping Devices for Industrial Robots
 excerpt: ''
 date: 2022-07-13
+last_modified_at: 2026-12-31
 venue: 'Applied Sciences'
 paperurl: 'https://www.mdpi.com/2076-3417/12/14/7074'
 citation: 'R. Mykhailyshyn, J. Xiao, (2022). &quot;Influence of Inlet Parameters on Power Characteristics of Bernoulli Gripping Devices for Industrial Robots.&quot; <i>Applied Sciences</i>. 12(14), 7074. https://doi.org/10.3390/app12147074.'

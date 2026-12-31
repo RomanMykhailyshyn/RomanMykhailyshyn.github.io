@@ -1,0 +1,64 @@
+- heading: "One edge is the hard part"
+  text:
+    - "Grippers that work with air are good at moving fabric, film or leather as long as the piece stays flat. When the robot lifts the piece by one edge, the material bends down behind the gripper. A gap opens there, air gets in, and the force that holds the material drops. This is why such grippers are mostly used to move pieces flat from one place to another."
+  figures:
+    - src: /images/papers/mykhailyshyn2024toward-1.webp
+      alt: "Drawing of a gripper that holds the edge of a bent sheet, and a view from below with colored zones"
+      caption: "What happens when the gripper lifts straight up: in the red zone the material has come off and air gets in."
+      source: "Fig. 6 of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+      size: 1000x975
+- heading: "The idea: turn the gripper before lifting"
+  text:
+    - "The paper proposes to turn the gripper first, so that the material hangs along its surface instead of bending away from it. This helps in two ways. The material stays on the gripper, so less air gets in. And friction now works for the robot: the weight pulls along the surface of the gripper and no longer straight away from it."
+  figures:
+    - src: /images/papers/mykhailyshyn2024toward-2.webp
+      alt: "Two photos of a robot arm that holds a gray jacket and a blue fabric by one edge"
+      caption: "With the gripper turned by 90°, a robot holds a jacket and a long piece of fabric."
+      source: "Fig. 1 of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+      size: 988x745
+    - src: /images/papers/mykhailyshyn2024toward-3.webp
+      alt: "Four drawings: grasping, reorientation, start of the upward movement, loss of the holding force"
+      caption: "The experiment: the gripper takes the material, turns and moves up while a sensor measures the force."
+      source: "Fig. 10(a) of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+      size: 806x1000
+- heading: "490 experiments"
+  text:
+    - "One film and six textiles were lifted at seven angles from 30° to 120°, ten times each. The gripper always worked with the same low pressure of 100 kPa, so that only the angle changed. The robot moved up slowly until the material slipped off, and a sensor recorded the force during the whole movement."
+  figures:
+    - src: /images/papers/mykhailyshyn2024toward-4.webp
+      alt: "Photo of a laptop, a force gauge and a robot arm with a gripper; labels name the parts"
+      caption: "The setup with the robot arm, the gripper and the force sensor."
+      source: "Fig. 9 of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+      size: 1000x821
+    - src: /images/papers/mykhailyshyn2024toward-5.webp
+      alt: "Line chart with one curve for each angle of the gripper; the curves for 90 to 120 degrees are the highest"
+      caption: "Holding force of a woven fabric during the lift. The more the gripper is turned, the higher the curve."
+      source: "Fig. 17 of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+      size: 1000x844
+  videos:
+    - youtube: "F-GiMlQj6F0"
+      caption: "Video: the experiment with the gripper at 45° and at 75°."
+- heading: "What was found"
+  points:
+    - "At 0° and 15° the holding force is close to zero, because air gets in under the lifted edge."
+    - "From 30° to 90° the force grew for every material: by 22% for one of the polyester fabrics and by 900% for the film."
+    - "The force is highest at 120°, but such a strong turn is hard for the robot because of collisions and singular positions of the arm."
+    - "At 90° the force is only about 15% lower than at 120°, so the paper recommends this angle for picking and placing."
+  figures:
+    - src: /images/papers/mykhailyshyn2024toward-6.webp
+      alt: "Line chart: the holding force of all seven materials grows with the angle, most of all for material 1, which reaches 2 N at 90 degrees"
+      caption: "Holding force of the seven materials at different angles of the gripper. Material 1 is the film, the others are textiles."
+      source: "Fig. 18 of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+      size: 1000x767
+- heading: "A second kind of friction"
+  text:
+    - "Ordinary friction explains only a part of the force. The vacuum also pulls the material a little into the holes of the gripper's grid. These small bumps hook into the grid and hold the material like additional friction. The paper measures this effect for each material and adds it to the calculation. The average error is then at most 5%."
+  figures:
+    - src: /images/papers/mykhailyshyn2024toward-7.webp
+      alt: "Photo of a transparent film on the round grid of the gripper, with an enlarged drawing of the bumps"
+      caption: "The film is pulled into the holes of the grid. The small bumps hold it like additional friction."
+      source: "Fig. 19 of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+      size: 1000x716
+- heading: "What comes next"
+  text:
+    - "In these experiments the angle was set before the lift. The aim is a robot that changes the angle while it moves, as a person does when lifting a cloth from a table. The later papers on lifting by one edge continue this work."

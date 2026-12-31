@@ -4,12 +4,14 @@ collection: publications
 permalink: /publication/2024-Surface Illumination as a Factor Influencing the Efficacy of Defect Recognition on a Rolled Metal Surface Using a Deep Neural Network
 excerpt: ''
 date: 2024-03-20
+last_modified_at: 2026-12-31
 venue: 'Applied Sciences'
 paperurl: 'https://doi.org/10.3390/app14062591'
 citation: 'Pavlo Maruschak, Ihor Konovalenko, Yaroslav Osadtsa, Volodymyr Medvid, Oleksandr Shovkun, Denys Baran, Halyna Kozbur, Roman Mykhailyshyn (2024). &quot;Surface Illumination as a Factor Influencing the Efficacy of Defect Recognition on a Rolled Metal Surface Using a Deep Neural Network.&quot; <i>Applied Sciences</i>. 14(6):2591. https://doi.org/10.3390/app14062591.'
 cite_key: maruschak2024surface
 kind: journal article
 authors: ["Pavlo Maruschak", "Ihor Konovalenko", "Yaroslav Osadtsa", "Volodymyr Medvid", "Oleksandr Shovkun", "Denys Baran", "Halyna Kozbur", "Roman Mykhailyshyn"]
+license: CC BY 4.0
 topics: [materials, sensing]
 takeaway: "How bright should the light be when a neural network looks for defects on rolled steel? About 200 lx gave the best result."
 question: "How does lighting change the way a neural network recognizes defects on rolled metal?"

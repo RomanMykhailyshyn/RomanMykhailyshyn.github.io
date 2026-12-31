@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2026-PROPRA
 excerpt: ''
 date: 2026-09-24
+last_modified_at: 2026-12-31
 venue: 'arXiv preprint'
 paperurl: 'https://doi.org/10.48550/arXiv.2609.29822'
 citation: 'Tomohiro Motoda, Masaki Murooka, Keisuke Shirai, Hanbit Oh, Ryoichi Nakajo, Shotaro Miwa, Roman Mykhailyshyn, Hugo Duarte, and Yukiyasu Domae, (2026). &quot;Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning.&quot; <i>arXiv preprint</i>. https://doi.org/10.48550/arXiv.2609.29822.'

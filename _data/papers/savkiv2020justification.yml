@@ -1,0 +1,26 @@
+- heading: "Where the force gets lost"
+  text:
+    - "In a Bernoulli gripper the air hits the object under the nozzle and then spreads in a thin layer. Under the nozzle it pushes the object away. Near the outer edge, where the air is slow again, there is excess pressure too. Only the fast air in between pulls the object to the gripper."
+    - "The paper looks for a nozzle and a surface that make this pulling zone larger."
+  figures:
+    - src: /images/papers/savkiv2020justification-1.webp
+      alt: "Four section drawings of Bernoulli grippers with different nozzles and lower surfaces"
+      caption: "The designs compared: the usual gripper (a), a rounded nozzle (b), a stepped surface (c) and a flat and toroidal surface (d)."
+      source: "Fig. 2 of the paper, © 2020 Springer Nature"
+      size: 1000x868
+- heading: "What a round edge and a curved surface do"
+  text:
+    - "The four designs were simulated at a supply pressure of 400 kPa, with a gripper radius of 30 mm and a gap of 0.2 mm."
+  points:
+    - "A rounded nozzle lowers the pressure that pushes the object away."
+    - "In the outer part of the gap a flat surface creates excess pressure. The curved surface creates a vacuum there."
+    - "The improved designs raised the lifting force by 50 to 70%, while the gripper used only 6 to 9% more air."
+  figures:
+    - src: /images/papers/savkiv2020justification-2.webp
+      alt: "Line chart: high pressure under the nozzle, then a vacuum up to a distance of about 12 mm, which is widest for design 1"
+      caption: "Pressure on the object at the distance r from the center: the flat and toroidal surface (1), and the usual gripper (3)."
+      source: "Fig. 5 of the paper, © 2020 Springer Nature"
+      size: 1000x756
+- heading: "A rule for the size of the nozzle"
+  text:
+    - "The nozzle must not be too narrow, otherwise it slows the air down before it reaches the gap. The paper gives a formula for this: the narrowest section of the nozzle should be 30 to 50% larger than the critical section, the place at the entrance of the gap where the air reaches the speed of sound."

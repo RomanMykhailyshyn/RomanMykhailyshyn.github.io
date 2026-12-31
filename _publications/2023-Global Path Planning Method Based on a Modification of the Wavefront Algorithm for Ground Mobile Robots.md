@@ -4,12 +4,14 @@ collection: publications
 permalink: /publication/2023-Global Path Planning Method Based on a Modification of the Wavefront Algorithm for Ground Mobile Robots
 excerpt: ''
 date: 2023-02-08
+last_modified_at: 2026-12-31
 venue: 'Robotics'
 paperurl: 'https://www.mdpi.com/2218-6581/12/1/25'
 citation: 'Martin Psotka, František Duchoň, Roman Mykhailyshyn, Michal Tölgyessy, Michal Dobiš, (2023). &quot;Global Path Planning Method Based on a Modification of the Wavefront Algorithm for Ground Mobile Robots.&quot; <i>Robotics</i>. 12(1), 25. https://doi.org/10.3390/robotics12010025.'
 authors: ["Martin Psotka", "František Duchoň", "Roman Mykhailyshyn", "Michal Tölgyessy", "Michal Dobiš"]
 cite_key: psotka2023global
 kind: journal article
+license: CC BY 4.0
 topics: [motion]
 takeaway: "Path planning for ground robots: a wavefront algorithm without redundant waypoints and with B-spline smoothing, compared with Dijkstra and A*."
 question: "Can the wavefront algorithm plan smoother paths for mobile robots?"

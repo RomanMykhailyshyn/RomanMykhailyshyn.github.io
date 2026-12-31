@@ -528,7 +528,7 @@
   font-size: $type-size-6;
 }
 
-/* figures of a paper: two beside each other, on phones below each other; the text under them starts at the same height */
+/* figures and videos of a paper: two beside each other, on phones below each other; the text under them starts at the same height */
 .page__content .paper-figures {
   display: grid;
   gap: 1.6em 2em;
@@ -562,6 +562,7 @@
         display: grid;
         grid-row: span 2;
         grid-template-rows: subgrid;
+        grid-template-columns: minmax(0, 1fr);
         row-gap: 0;
       }
     }
@@ -576,6 +577,14 @@
     border-radius: 0;
   }
 
+  iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
+
   figcaption {
     margin: 0.8em 0 0;
     color: $muted-text-color;
@@ -585,7 +594,9 @@
   }
 }
 
-.page__content .paper-figures__wide {
+// wide pictures, and a picture or video that is alone in its section
+.page__content .paper-figures__wide,
+.page__content .paper-figures figure:only-child {
   @include breakpoint($small) {
     grid-column: 1 / -1;
 

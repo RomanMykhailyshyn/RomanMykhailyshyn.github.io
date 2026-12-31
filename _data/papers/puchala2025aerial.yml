@@ -1,0 +1,40 @@
+- heading: "When a helicopter cannot come"
+  text:
+    - "After a severe injury, fast transport saves lives. In recent conflicts, many wounded soldiers were flown out by helicopter. This only works if the airspace is safe. Otherwise a helicopter with a crew becomes a target itself."
+    - "The paper asks if a drone could do this task. It reviews which aircraft and robots already exist and proposes a design of its own."
+- heading: "The proposed drone"
+  text:
+    - "The drone has two large rotors, one behind the other, and smaller rotors at the sides. In this layout the patient lies horizontally, and the drone stays stable even if the load is not exactly in the middle. An electric drive makes it quieter and harder to detect by its heat."
+  points:
+    - "The preliminary design weighs 1690.5 kg and carries about 160 kg."
+    - "It flies at 120 km/h and has a range of 35 km (70 km for the round trip)."
+    - "It should reach the wounded person within 20 minutes."
+  figures:
+    - src: /images/papers/puchala2025aerial-1.webp
+      alt: "Four views of a gray drone with two large rotors on top and smaller rotors at the sides"
+      caption: "The layout with two main rotors and side rotors, seen from four directions."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 1000x696
+    - src: /images/papers/puchala2025aerial-2.webp
+      alt: "Drawing of a front line, a wounded person, a drone and an operator, connected by arrows"
+      caption: "The planned mission: fly to the wounded soldier and back to the ground station."
+      source: "Fig. 14 of the paper, CC BY 4.0"
+      size: 1000x606
+- heading: "Robots that help"
+  text:
+    - "In the final version nobody has to load the patient. The paper proposes two robots for this. One is a small vehicle with soft actuators filled with air: it turns the body, supports the head and pulls the person inside with a cable. The other one moves like a snake. Both would grip the bulletproof vest, but today's standards for vests do not include a handle for this."
+    - "Inside the drone, one or two light robot arms could close the safety belts. For medical help, an operator would control them from a distance."
+  figures:
+    - src: /images/papers/puchala2025aerial-3.webp
+      alt: "Two drawings of a small green vehicle next to a lying person"
+      caption: "The vehicle with soft actuators turns the body (a) and pulls it into the drone (b)."
+      source: "Fig. 23 of the paper, CC BY 4.0"
+      size: 1000x663
+    - src: /images/papers/puchala2025aerial-4.webp
+      alt: "Drawing of a lying person under a robot arm that hangs from a rail, with tools and two cameras"
+      caption: "The inside of the drone with a robot arm, tools (T1 to T3) and cameras."
+      source: "Fig. 27 of the paper, CC BY 4.0"
+      size: 1000x394
+- heading: "How far away is this?"
+  text:
+    - "It is a concept with preliminary calculations. No drone has been built, and legal, ethical and medical questions still have to be solved. The authors also see a use in cities, where traffic slows down ambulances."

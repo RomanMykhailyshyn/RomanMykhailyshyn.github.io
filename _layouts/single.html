@@ -60,7 +60,7 @@ layout: default
       <section class="page__content{% if page.collection == "posts" or page.collection == "talks" %} page__content--photos{% endif %}" itemprop="text">
         {% if page.collection == 'publications' %}
           {% include brief.html paper=page %}
-          {% include key-points.html paper=page %}
+          {% include paper-sections.html paper=page %}
           <h2>Abstract</h2>
           {{ paper_text }}
           {% include bibtex.html %}

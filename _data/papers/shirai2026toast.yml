@@ -1,0 +1,41 @@
+- heading: "Robots that write their movements"
+  text:
+    - "Vision-language-action models work a little like a chatbot. They get a picture and an instruction and write an answer, one token after the other. But their answer is not a text, it is a movement of the robot."
+    - "The same movement can be written with different tokens. Usually the computer always chooses the same version. If there are only a few demonstrations, the robot may learn this one version by heart instead of the movement behind it."
+  figures:
+    - src: /images/papers/shirai2026toast-1.webp
+      alt: "Diagram: a curve is translated into rows of tokens by three methods, the third one gives several different rows"
+      caption: "Usual methods (Binning, FAST) write a movement in one fixed way, TOAST in many ways."
+      source: "Fig. 1 of the preprint, arXiv:2610.00899"
+      size: 990x556
+- heading: "A new version every time"
+  text:
+    - "During training, TOAST picks one of many possible versions at random. The movement stays exactly the same, but the robot sees more variety. This needs no extra demonstrations, and a training step takes practically the same time."
+  figures:
+    - src: /images/papers/shirai2026toast-2.webp
+      alt: "Five photos of robot tasks seen from above"
+      caption: "The simulated tasks (LIBERO) and the four real tasks: clear a table, pack a paper bag, set the table for breakfast and use a drawer."
+      source: "Fig. 3 of the preprint, arXiv:2610.00899"
+      size: 1600x266
+      wide: true
+- heading: "The less data, the larger the gain"
+  points:
+    - "With all the data of the simulation, TOAST changes little: 91.4% compared with 90.9%."
+    - "With 1/16 of the data, the success rate rises from 36.0% to 42.8%."
+    - "On four real tasks it rises by 15.8 points to 50.8%. For these tasks there were only 60 to 200 demonstrations each."
+  figures:
+    - src: /images/papers/shirai2026toast-3.webp
+      alt: "Bar chart with four tasks and the average, three bars each: FAST+, TOAST deterministic and TOAST"
+      caption: "Success rates on the real robot. TOAST (dark blue) has the highest average."
+      source: "Fig. 5 of the preprint, arXiv:2610.00899"
+      size: 1600x386
+      wide: true
+    - src: /images/papers/shirai2026toast-4.webp
+      alt: "Photo of a white robot arm at a table, a stand with two cameras and three camera pictures"
+      caption: "The robot with one camera at the hand and two cameras in front of it."
+      source: "Fig. 4 of the preprint, arXiv:2610.00899"
+      size: 991x1000
+      wide: true
+- heading: "Where the gain comes from"
+  text:
+    - "The robots with the usual training often failed when precision was important, for example at the rim of a plate or the handle of a drawer. With TOAST these actions were more reliable. So far, only one type of robot arm was tested, and the method cannot be used directly with learned (vector-quantized) tokens."

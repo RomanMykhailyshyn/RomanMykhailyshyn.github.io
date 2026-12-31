@@ -1,0 +1,65 @@
+- heading: "Draw 6 mm, print 5.7 mm"
+  text:
+    - "A Bernoulli gripper has no moving parts, so it is a good candidate for an ordinary 3D printer. Its most important part is the nozzle, a small round hole. But small holes never come out as drawn. A nozzle that was drawn with 6 mm measured only 5.58 to 5.71 mm after printing. The gripper then does not have the lifting force it was designed for."
+    - "The paper explains where the error comes from, how to correct it before printing, and what the rough surface of a printed gripper does to the air."
+  figures:
+    - src: /images/papers/mykhailyshyn2022threedimensional-1.webp
+      alt: "Chart with points and error bars: the diameter falls from 5.71 to 5.58 mm when the angular tolerance grows"
+      caption: "The nozzle after printing, drawn with 6 mm. The finer the setting of the file (left), the closer it comes, but it stays too small."
+      source: "Fig. 6 of the paper, CC BY 4.0"
+      size: 1000x627
+- heading: "Three reasons for one error"
+  text:
+    - "First, the file for the printer describes a circle by straight lines. With the usual settings of a CAD program the corners are too coarse, and the hole becomes smaller. Second, the printer lays the plastic in an arc. The inner side of the arc is shorter, so there is too much plastic, and it moves into the hole. Third, plastic shrinks when it cools down."
+    - "The paper turns each reason into a coefficient. Together they tell which diameter has to be drawn so that the printed one is right."
+  figures:
+    - src: /images/papers/mykhailyshyn2022threedimensional-2.webp
+      alt: "Drawing of a yellow print head that lays a blue line of plastic in a curve"
+      caption: "The printer lays plastic along an arc. On the inner side there is too much of it."
+      source: "Fig. 8 of the paper, CC BY 4.0"
+      size: 566x755
+    - src: /images/papers/mykhailyshyn2022threedimensional-3.webp
+      alt: "Two charts with points and error bars for four brands of plastic"
+      caption: "Shrinkage of PLA from four manufacturers, by volume (left) and by length (right). They differ a lot in length."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 1000x374
+    - src: /images/papers/mykhailyshyn2022threedimensional-4.webp
+      alt: "Flow chart with three photos of a round hole that becomes rounder"
+      caption: "The method step by step. On the right: the printed hole after each correction."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 970x1000
+      wide: true
+- heading: "The surprise: rough is not better"
+  text:
+    - "A printed surface has small steps, one for each layer. Grippers were printed with layers of 0.05 to 0.2 mm. The airflow simulation said that thicker layers should even increase the force a little, because they make the edge of the nozzle rounder."
+    - "The experiment showed the opposite. The steps make the air swirl, the zone of vacuum becomes shorter and the force falls. To see this, the authors measured the pressure under real grippers: a plate with a hole of 0.3 mm moved step by step along the gripper."
+  figures:
+    - src: /images/papers/mykhailyshyn2022threedimensional-5.webp
+      alt: "Two microscope photos of a rough edge, in yellow and in orange light"
+      caption: "The wall of a printed nozzle under the microscope. The layers form small steps."
+      source: "Fig. 14 of the paper, CC BY 4.0"
+      size: 1000x855
+    - src: /images/papers/mykhailyshyn2022threedimensional-6.webp
+      alt: "Laboratory bench with a computer, a gripper on a column and pressure sensors; numbers mark the parts"
+      caption: "The device that measures the pressure under the gripper point by point."
+      source: "Fig. 18 of the paper, CC BY 4.0"
+      size: 1000x596
+- heading: "What was found"
+  points:
+    - "The thinnest layers are the best. In the experiments, the grippers with layers of 0.05 mm had the highest force at every distance."
+    - "With layers of 0.2 mm at 300 kPa and a small gap, the force even became negative: the gripper pushed the object away."
+    - "The larger the gap, the less the rough surface matters. All printed grippers were strongest at a gap of 0.4 mm."
+  figures:
+    - src: /images/papers/mykhailyshyn2022threedimensional-7.webp
+      alt: "Line chart: the curve for 300 kPa swings strongly, the other two are almost flat"
+      caption: "Measured lifting force for different layer heights. At 300 kPa (green) it falls below zero with thick layers."
+      source: "Fig. 24 of the paper, CC BY 4.0"
+      size: 1000x494
+    - src: /images/papers/mykhailyshyn2022threedimensional-8.webp
+      alt: "Line chart: all curves have their maximum at a gap of about 0.4 mm"
+      caption: "Lifting force for different gaps. The printed gripper with the thinnest layers (black dashes) comes closest to a classic one."
+      source: "Fig. 25 of the paper, CC BY 4.0"
+      size: 1000x530
+- heading: "For everyone who prints grippers"
+  text:
+    - "Three pieces of advice follow from the paper. Do not use the standard settings of the CAD program when you export the file. Print the working surface with layers as thin as possible. And measure the shrinkage of every new roll of plastic, because even rolls of the same brand can differ. The method was tested for nozzles smaller than 8 mm."

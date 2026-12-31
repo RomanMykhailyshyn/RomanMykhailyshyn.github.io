@@ -4,12 +4,14 @@ collection: publications
 permalink: /publication/2024-The Temperature Dependence of the Parameters of LED Light Source Control Devices Powered by Pulsed Voltage
 excerpt: ''
 date: 2024-06-28
+last_modified_at: 2026-12-31
 venue: 'Applied Sciences'
 paperurl: 'https://doi.org/10.3390/app14135678'
 citation: 'Iryna Beliakova, Liubov Kostyk, Pavlo Maruschak, Volodymyr Medvid, Vadim Piscio, Oleksandr Shovkun, and Roman Mykhailyshyn (2024). &quot;The Temperature Dependence of the Parameters of LED Light Source Control Devices Powered by Pulsed Voltage.&quot; <i>Applied Sciences</i>. 14(13):5678. https://doi.org/10.3390/app14135678.'
 cite_key: beliakova2024temperature
 kind: journal article
 authors: ["Iryna Beliakova", "Liubov Kostyk", "Pavlo Maruschak", "Volodymyr Medvid", "Vadim Piscio", "Oleksandr Shovkun", "Roman Mykhailyshyn"]
+license: CC BY 4.0
 topics: [lighting]
 takeaway: "LEDs powered by a rectangular pulsed voltage depend less on temperature. The paper recommends a duty cycle of 0.5 at 20 to 30 kHz."
 question: "Does a pulsed voltage make LEDs less sensitive to temperature than a constant voltage?"

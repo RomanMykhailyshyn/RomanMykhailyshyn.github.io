@@ -1,0 +1,42 @@
+- heading: "The nozzle works against the gripper"
+  text:
+    - "A Bernoulli gripper lifts an object with a fast, thin layer of air. But right under the nozzle the opposite happens: there the air pushes the object away. This lowers the force of the whole gripper."
+    - "The paper compares a simple cylindrical nozzle with two other shapes. In one the edge is rounded, in the other it has a small step and a cone. Both should let the air turn into the gap with fewer losses."
+  figures:
+    - src: /images/papers/maruschak2019analysis-1.webp
+      alt: "Three section drawings of a round gripper above a plate, with dimensions"
+      caption: "The three nozzles in section: cylindrical (a), rounded (b) and stepped with a cone (c)."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1600x487
+      wide: true
+- heading: "What the simulation shows"
+  text:
+    - "The authors calculated the flow for a gripper with a radius of 30 mm and a nozzle radius of 3 mm, and changed the gap between gripper and object."
+  points:
+    - "With the rounded or the stepped nozzle the gripper lifts 26% more on average."
+    - "The area that pushes the object away becomes smaller, and the area with supersonic flow, which pulls it, becomes wider."
+  figures:
+    - src: /images/papers/maruschak2019analysis-2.webp
+      alt: "Line chart: the force rises steeply, two curves have their maximum near 0.3 mm, the red one keeps rising"
+      caption: "Attraction force for different gaps. The rounded (purple) and the stepped nozzle (green) are stronger at small gaps."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 944x630
+    - src: /images/papers/maruschak2019analysis-3.webp
+      alt: "Line chart: the red curve keeps rising, the other two become flat"
+      caption: "Air consumption. The cylindrical nozzle (red) uses more and more air as the gap grows."
+      source: "Fig. 6 of the paper, CC BY 4.0"
+      size: 948x635
+- heading: "The best nozzle depends on the gap"
+  text:
+    - "To compare the nozzles fairly, the paper divides the force by the power of the compressed air."
+  points:
+    - "Gap below 0.2 mm: the rounded nozzle is the most efficient."
+    - "Gap of 0.2 to 0.3 mm: the stepped nozzle is the best."
+    - "Gap above 0.3 mm: the cylindrical nozzle wins on paper, but it uses so much air that the authors advise against it."
+    - "Objects are held most steadily at gaps of 0.15 to 0.25 mm."
+  figures:
+    - src: /images/papers/maruschak2019analysis-4.webp
+      alt: "Line chart with three curves that rise steeply and then fall slowly"
+      caption: "Force per watt for the three nozzles at different gaps."
+      source: "Fig. 7 of the paper, CC BY 4.0"
+      size: 1000x650

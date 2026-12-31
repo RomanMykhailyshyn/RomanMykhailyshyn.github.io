@@ -5,6 +5,7 @@ type: "Conference Proceedings Talk"
 permalink: /talks/2019-The Analysis of Influence of a Nozzle Form of the Bernoulli Gripping Devices on its Energy Efficiency
 venue: "ICCPT 2019: Current Problems of Transport"
 date: 2019-05-28
+last_modified_at: 2026-12-31
 location: "Ternopil, Ukraine"
 citation: 'P. Maruschak, V. Savkiv, R. Mykhailyshyn, F. Duchon, L. Chovanec, (2019). &quot;The Analysis of Influence of a Nozzle Form of the Bernoulli Gripping Devices on its Energy Efficiency.&quot; <i>ICCPT 2019: Current Problems of Transport: Proceedings of the 1st International Scientific Conference</i>. 66-74. https://doi.org/10.5281/zenodo.3387275.'
 cite_key: maruschak2019analysis

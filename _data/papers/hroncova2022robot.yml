@@ -1,0 +1,39 @@
+- heading: "From the joints to the hand"
+  text:
+    - "A robot arm is a chain of links and joints. If the angles of all joints are known, the position of its end point can be calculated. In practice the opposite question is more important: which angles bring the end point to a given place, and how fast must each joint move?"
+    - "The paper explains both calculations step by step with matrices, for arms with two and with four joints."
+- heading: "An arm with two links"
+  points:
+    - "It can usually reach the same point in more than one way."
+    - "The joint angles follow polynomials of the fifth degree, so that speed and acceleration are zero at the start and at the end."
+    - "If the end point has to follow a path through several points, the calculation is repeated for each section."
+    - "The torques in the joints follow from the calculation. They help to choose the motors for a real arm."
+  figures:
+    - src: /images/papers/hroncova2022robot-1.webp
+      alt: "Drawing of an arm with two links in two positions, with the angles of both joints"
+      caption: "Start (M₀) and end (Mfin) of a movement. The solid and the dashed lines show the two possible positions of the arm."
+      source: "Fig. 2 of the paper, MM Science Journal, 2022"
+      size: 972x713
+    - src: /images/papers/hroncova2022robot-2.webp
+      alt: "Chart with a closed curve through the four points A, B, C and D"
+      caption: "Calculated path of the end point from A through B, C and D back to A. It is a circle; the scales of the two axes differ."
+      source: "Fig. 8 of the paper, MM Science Journal, 2022"
+      size: 988x776
+- heading: "An arm with four joints"
+  text:
+    - "Here the matrices are set up in two ways: with Denavit-Hartenberg parameters and with basic movements. Both give the same distance of the end point from the base."
+    - "The authors also built a model of an arm in a simulation program. It shows the movement in real time, so collisions can be noticed before a real robot moves."
+  figures:
+    - src: /images/papers/hroncova2022robot-3.webp
+      alt: "Drawing of an arm with a fixed base, four links and four angles"
+      caption: "The arm with four joints. Each joint (q₁ to q₄) turns by its own angle."
+      source: "Fig. 11 of the paper, MM Science Journal, 2022"
+      size: 727x515
+    - src: /images/papers/hroncova2022robot-4.webp
+      alt: "3D model of a robot arm in several colors on a gray plate, with curved lines in the air"
+      caption: "The computer model with the path of the end point."
+      source: "Fig. 26 of the paper, MM Science Journal, 2022"
+      size: 633x446
+- heading: "What it is good for"
+  text:
+    - "The method can be used in teaching and for the design of new arms. The simulation leaves out friction and play in the joints and the bending of the arms."

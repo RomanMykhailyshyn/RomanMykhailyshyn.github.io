@@ -5,12 +5,14 @@ type: "Session Talk"
 permalink: /talks/2024-ITTAP
 venue: "The 4th International Workshop on Information Technologies: Theoretical and Applied Problems"
 date: 2024-11-01
+last_modified_at: 2026-12-31
 location: "Ukraine"
 citation: 'M. Mykhailyshyn, R. Mykhailyshyn, H. Semenyshyn, (2024). &quot;Mathematical and numerical modeling of nonlinear deformation processes.&quot; <i>Proceedings of the 4th International Workshop on Information Technologies: Theoretical and Applied Problems, CEUR Workshop Proceedings</i>. 3896, 602-609.'
 paperurl: "https://ceur-ws.org/Vol-3896/short16.pdf"
 cite_key: mykhailyshyn2024mathematical
 kind: conference paper
 authors: ["Mykhailo Mykhailyshyn", "Roman Mykhailyshyn", "Halyna Semenyshyn"]
+license: CC BY 4.0
 topics: [materials]
 takeaway: "A simpler way to calculate plastic deformation of heated structures that also covers unloading and repeated loading."
 question: "Can the deformation theory of plasticity also describe unloading and repeated loading?"

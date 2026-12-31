@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5b6470">
+<title>Lifting force of the two grippers with 3 to 17 friction pads</title>
+<rect width="720" height="366" fill="#fff"/>
+<text x="8" y="20">Lifting force, N</text>
+<path d="M48 310.0H690" stroke="#7a828e"/><text x="38" y="315.0" text-anchor="end">0</text>
+<path d="M48 250.0H690" stroke="#e3e6ea"/><text x="38" y="255.0" text-anchor="end">10</text>
+<path d="M48 190.0H690" stroke="#e3e6ea"/><text x="38" y="195.0" text-anchor="end">20</text>
+<path d="M48 130.0H690" stroke="#e3e6ea"/><text x="38" y="135.0" text-anchor="end">30</text>
+<path d="M48 70.0H690" stroke="#e3e6ea"/><text x="38" y="75.0" text-anchor="end">40</text>
+<text x="48.0" y="332" text-anchor="middle">3</text>
+<text x="139.7" y="332" text-anchor="middle">5</text>
+<text x="231.4" y="332" text-anchor="middle">7</text>
+<text x="323.1" y="332" text-anchor="middle">9</text>
+<text x="414.9" y="332" text-anchor="middle">11</text>
+<text x="506.6" y="332" text-anchor="middle">13</text>
+<text x="598.3" y="332" text-anchor="middle">15</text>
+<text x="690.0" y="332" text-anchor="middle">17</text>
+<text x="369" y="358" text-anchor="middle">Number of pads</text>
+<path d="M48.0 95.0C63.3 95.4 78.6 96.2 93.9 96.2C109.1 96.2 124.4 96.2 139.7 96.2C155.0 96.2 170.3 96.2 185.6 96.2C200.9 96.2 216.1 93.8 231.4 93.8C246.7 93.8 262.0 94.3 277.3 94.3C292.6 94.3 307.9 92.5 323.1 91.5C338.4 90.4 353.7 87.9 369.0 87.9C384.3 87.9 399.6 88.7 414.9 89.1C430.1 89.5 445.4 90.3 460.7 90.3C476.0 90.3 491.3 89.3 506.6 88.4C521.9 87.5 537.1 85.8 552.4 84.2C567.7 82.7 583.0 78.9 598.3 78.9C613.6 78.9 628.9 80.6 644.1 82.3C659.4 84.0 674.7 89.9 690.0 93.7" fill="none" stroke="#2f6db3" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M48.0 206.6C63.3 206.7 78.6 206.7 93.9 206.9C109.1 207.0 124.4 208.1 139.7 208.6C155.0 209.1 170.3 209.2 185.6 209.9C200.9 210.7 216.1 214.8 231.4 216.8C246.7 218.8 262.0 222.1 277.3 222.2C292.6 222.2 307.9 222.3 323.1 222.3C338.4 222.3 353.7 219.1 369.0 218.7C384.3 218.4 399.6 218.2 414.9 218.2C430.1 218.2 445.4 222.3 460.7 225.0C476.0 227.8 491.3 231.6 506.6 235.2C521.9 238.9 537.1 242.8 552.4 247.3C567.7 251.8 583.0 258.5 598.3 262.8C613.6 267.2 628.9 271.7 644.1 274.2C659.4 276.6 674.7 277.8 690.0 279.6" fill="none" stroke="#c5500e" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="598.3" cy="78.9" r="4.5" fill="#2f6db3" stroke="#fff" stroke-width="1.5"/>
+<circle cx="48.0" cy="206.6" r="4.5" fill="#c5500e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="690.0" cy="279.6" r="4.5" fill="#c5500e" stroke="#fff" stroke-width="1.5"/>
+<text x="60.0" y="64.0" fill="#2b323b" font-weight="bold">rounded nozzle, toroidal surface</text>
+<text x="60.0" y="184.0" fill="#2b323b" font-weight="bold">flat surface</text>
+<text x="690.0" y="56.2" fill="#2b323b" text-anchor="end">15 pads: 7% more than without pads</text>
+<text x="60.0" y="238.0" fill="#2b323b">3 pads: about 17 N</text>
+<text x="690.0" y="301.0" fill="#2b323b" text-anchor="end">17 pads: about 5 N</text>
+</svg>

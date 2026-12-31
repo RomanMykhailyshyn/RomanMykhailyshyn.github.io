@@ -1,0 +1,85 @@
+- heading: "Why tissue needs a gentle gripper"
+  text:
+    - "Surgical instruments usually hold tissue by pinching it. Too much force can damage the tissue, and after an operation it can lead to adhesions, where tissues grow together. Many researchers therefore add force sensors to the instruments. This paper looks at another idea: a gripper that cannot pinch at all."
+    - "In a vortex gripper, compressed air enters a small chamber from the side and rotates in it. This creates a vacuum in the middle that pulls the tissue to the gripper, with very little contact. The paper asks how well this works on surfaces that are as soft and as curved as organs."
+  figures:
+    - src: /images/papers/mykhailyshyn2026investigating-1.webp
+      alt: "Robot arm with a small gripper that lifts a loop of a red model intestine; five small photos of the gripper with different objects"
+      caption: "The vortex gripper lifts a model of an intestine (top). Below: soft balls and tissue that it can hold."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x893
+    - src: /images/papers/mykhailyshyn2026investigating-2.webp
+      alt: "Cut through the round gripper with the supply channel and the tangential nozzles, and two technical drawings"
+      caption: "Inside the gripper: the air enters through nozzles at the side of the chamber and rotates."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 1000x757
+- heading: "Printing very small nozzles"
+  text:
+    - "The gripper has a diameter of only 26 mm and is 3D-printed from resin, with nozzles of 0.6, 0.8 or 1.0 mm. Printing such small holes is difficult, because light also hardens some of the resin inside them. A nozzle of 0.6 mm comes out 30% smaller in gray resin and 50% smaller in transparent resin. The paper measures this error and shows how to correct the drawing, so that the printed nozzle has the right size."
+  figures:
+    - src: /images/papers/mykhailyshyn2026investigating-3.webp
+      alt: "Diagram that compares the printing of a hole in opaque and in transparent resin"
+      caption: "Why printed holes become smaller: some of the light reaches resin that should stay liquid. This is worse in transparent resin."
+      source: "Fig. 7 of the paper, CC BY 4.0"
+      size: 982x590
+    - src: /images/papers/mykhailyshyn2026investigating-4.webp
+      alt: "Line chart: the smaller the nozzle, the larger the error; transparent resin is worse than gray resin"
+      caption: "How much smaller the printed nozzles become, depending on the nozzle diameter and the resin."
+      source: "Fig. 8 of the paper, CC BY 4.0"
+      size: 1000x752
+- heading: "4920 experiments"
+  text:
+    - "A robot lifted the gripper from 41 soft silicone surfaces: a flat one, and domes and cylinders that curve outward or inward. Their radii start at 15 mm, like the narrowest part of the human intestine. With three grippers, four pressures and ten repetitions this gave 4920 experiments. They were used to train a machine learning model that predicts the lifting force for a new combination of nozzle, pressure and shape."
+  figures:
+    - src: /images/papers/mykhailyshyn2026investigating-5.webp
+      alt: "Robot arm with force sensor and gripper above a table with a soft sample; labels name the parts"
+      caption: "The setup with the robot and the force sensor."
+      source: "Fig. 9 of the paper, CC BY 4.0"
+      size: 1000x966
+    - src: /images/papers/mykhailyshyn2026investigating-6.webp
+      alt: "Four colored maps of the predicted force over the radius of the surface and the nozzle diameter"
+      caption: "The lifting force that the model predicts at 400 kPa for the four kinds of curved surfaces. Yellow is a high force."
+      source: "Fig. 14 of the paper, CC BY 4.0"
+      size: 1000x969
+- heading: "What decides the force"
+  points:
+    - "The strongest gripper lifted up to 4.8 N at 400 kPa, enough for a part of the intestine."
+    - "Either 100 kPa more pressure or nozzles that are 0.2 mm wider add about 0.5 N of lifting force on average."
+    - "Wider nozzles save pressure: for 2 N on a rounded surface, the gripper needs 300 kPa with nozzles of 0.6 mm but only 100 kPa with nozzles of 1.0 mm."
+    - "Tight hollows are the hardest. In a hollow with a radius of 15 mm the force was 70% lower than with 20 mm. The strongest gripper still held 2 N there, 20 times its own weight."
+    - "The gripper does not have to touch the tissue first. At 400 kPa it catches a piece of 0.1 kg from a distance of 2.5 mm."
+  figures:
+    - src: /images/papers/mykhailyshyn2026investigating-7.webp
+      alt: "Four cut views of the gripper on soft surfaces that curve outward and inward"
+      caption: "The gap between gripper and tissue depends on the shape of the surface. An uneven gap lowers the force."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 539x1000
+- heading: "Three small pins stop the slipping"
+  text:
+    - "The rotating air also turns the tissue and makes it slip, above all when it is wet. The solution is simple: three friction elements at the edge of the gripper, each 2 mm wide and 0.4 mm high. They keep the tissue in place and reduce its vibration. The gripper then lifts the model intestine with 68% more force on average."
+  figures:
+    - src: /images/papers/mykhailyshyn2026investigating-8.webp
+      alt: "Line chart of the force during grasping, holding and lifting, with and without friction elements"
+      caption: "One lift of the model intestine. Without friction elements (red) the tissue vibrates and the force stays lower."
+      source: "Fig. 18 of the paper, CC BY 4.0"
+      size: 990x664
+    - src: /images/papers/mykhailyshyn2026investigating-9.webp
+      alt: "Box plot for four pressures: the gripper with friction elements is always stronger"
+      caption: "Lifting force on the model intestine with (blue) and without (red) friction elements."
+      source: "Fig. 19 of the paper, CC BY 4.0"
+      size: 968x809
+- heading: "Bumpy balls and real tissue"
+  text:
+    - "To show the limits, the gripper also had to lift soft balls with bumps and with grooves up to 6 mm deep. Four of the balls were easy to hold in any position, which is hard for other grippers that work with air. The gripper could hold real tissue ex vivo too: pieces of intestine and a kidney."
+    - "These are laboratory results. Before any use in surgery, the authors want to study under the microscope whether the gripper leaves damage in the tissue, and to test it under clinical conditions. They also plan a soft version of the gripper."
+  figures:
+    - src: /images/papers/mykhailyshyn2026investigating-10.webp
+      alt: "Six photos of the gripper with balls of different colors and surfaces"
+      caption: "Soft balls with bumps, waves and deep grooves, lifted at 200 kPa."
+      source: "Fig. 15 of the paper, CC BY 4.0"
+      size: 1000x824
+    - src: /images/papers/mykhailyshyn2026investigating-11.webp
+      alt: "Six photos of the gripper above pieces of tissue"
+      caption: "Grasping, lifting and releasing real tissue ex vivo: intestine (a to c) and kidney (d to f)."
+      source: "Fig. 16 of the paper, CC BY 4.0"
+      size: 969x1000

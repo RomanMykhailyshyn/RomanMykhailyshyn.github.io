@@ -1,0 +1,55 @@
+- heading: "Turning the gripper has a price"
+  text:
+    - "If a robot tilts the gripper in the right way while it moves, the object is pressed against the gripper, and less compressed air is needed. Earlier work of the authors showed how much this saves: the total energy fell by 35% when the object was gripped from above, by 54% from the side and by 14% from below."
+    - "But a robot cannot tilt its flange as far as it likes. An extender, a kind of bent arm between the robot and the gripper, gives it a larger range. This extra part has its own weight, and it moves the object farther away from the robot. The paper asks what this costs."
+  figures:
+    - src: /images/papers/mykhailyshyn2018investigation-1.webp
+      alt: "Several positions of an orange robot that carries a plate and tilts it in different directions"
+      caption: "The robot tilts the gripper one way while it speeds up and the other way while it brakes."
+      source: "Fig. 2 of the paper, © 2018 IEEE"
+      size: 1000x495
+- heading: "What a good extender looks like"
+  text:
+    - "A robot can carry only a limited load at its flange, and the lighter this load is, the faster the robot can move. The extender should therefore be light, for example made of aluminum or plastic, and as small as possible. Material that is not needed is cut away."
+    - "It also has to be stiff. Otherwise the gripper swings when the robot starts and stops, and the object can be damaged. A tube is better than a flat arm for this reason. Robots for arc welding use the same idea."
+  figures:
+    - src: /images/papers/mykhailyshyn2018investigation-2.webp
+      alt: "Two drawings of bent gray arms and one drawing with dimensions"
+      caption: "Two designs of the extender (a, b) and the dimensions used in the formulas (c)."
+      source: "Fig. 5 of the paper, © 2018 IEEE"
+      size: 1000x742
+- heading: "Simulation of one transport task"
+  text:
+    - "The paper gives formulas for the center of mass and the moment of inertia of the extender, the gripper and the object together. With these values, an ABB IRB 1600 robot was simulated in the software RobotStudio. It moved objects of 1, 4 and 8 kg from a conveyor to a table, and the program calculated the power of its motors."
+    - "The extender and the gripper together weighed 0.39 kg. The movement took about 6 seconds, and the gripper was tilted by 27° at the beginning and at the end of the straight part. The heavier the object was and the farther it was from the flange, the more power and energy the motors needed."
+  figures:
+    - src: /images/papers/mykhailyshyn2018investigation-3.webp
+      alt: "Simulation of a gray industrial robot that holds a blue disc above a conveyor"
+      caption: "The simulated task: the robot moves an object from a conveyor to a table with the best orientation of the gripper."
+      source: "Fig. 4 of the paper, © 2018 IEEE"
+      size: 1000x569
+    - src: /images/papers/mykhailyshyn2018investigation-4.webp
+      alt: "Line chart: the energy after six seconds is lowest for 1 kg and highest for 8 kg"
+      caption: "Total power (left scale) and energy (right scale) of the robot's motors for objects of 1, 4 and 8 kg."
+      source: "Fig. 7 of the paper, © 2018 IEEE"
+      size: 1000x448
+- heading: "What was found"
+  points:
+    - "The energy grows faster and faster with the length of the extender. With an object of 8 kg, an extender that is 0.25 m longer raised it 1.6 times."
+    - "This is true in both directions: away from the flange of the robot (L) and to the side (K)."
+    - "If the extender is too long, a motor of the robot can reach the limit of its power, and the movement is no longer possible. In the simulation this happened with 8 kg when the extender reached more than 14 cm to the side."
+    - "The robot needs a large range of angles, and the extender should be short. Both have to be planned together."
+  figures:
+    - src: /images/papers/mykhailyshyn2018investigation-5.webp
+      alt: "Line chart with three rising curves; the one for 8 kg is the steepest"
+      caption: "The longer the extender (L), the more energy the robot needs, here for objects of 1, 4 and 8 kg. The length grows from 40 to 290 mm."
+      source: "Fig. 8 of the paper, © 2018 IEEE"
+      size: 936x850
+    - src: /images/papers/mykhailyshyn2018investigation-6.webp
+      alt: "Line chart of the energy for objects of 1, 4 and 8 kg. The line for 8 kg rises and then falls to zero"
+      caption: "The same for the reach to the side (K). With 8 kg the robot comes to its limit."
+      source: "Fig. 9 of the paper, © 2018 IEEE"
+      size: 954x850
+- heading: "Why it matters"
+  text:
+    - "The design of a gripper does not end at the gripper. The part that connects it to the robot decides whether the energy saved in compressed air is lost again in the motors. The paper helps to find the balance: enough range to tilt the object, but no more length and weight than needed. All results come from simulation."

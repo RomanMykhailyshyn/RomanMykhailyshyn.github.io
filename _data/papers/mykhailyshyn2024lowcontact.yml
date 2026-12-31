@@ -1,0 +1,53 @@
+- heading: "Holding tissue without pinching it"
+  text:
+    - "During an operation, soft tissue has to be moved again and again, for example to check the whole length of the intestine. The usual instruments are made of metal and pinch the tissue. Too much force can damage cells and lead to adhesions after the operation. Studies suggest that experienced surgeons use less force than beginners."
+    - "This was the first paper of the authors on another way: a gripper that holds tissue with a vortex of air."
+  figures:
+    - src: /images/papers/mykhailyshyn2024lowcontact-1.webp
+      alt: "Photo of a robot arm with a small gripper that holds a red model intestine, and a row of small photos of the lift"
+      caption: "The vortex gripper on a robot lifts a loop of a model intestine that is used to train doctors."
+      source: "Fig. 1 of the paper, © 2024 IEEE"
+      size: 648x1000
+- heading: "A small whirlwind in a chamber"
+  text:
+    - "Air enters a round chamber through two small nozzles at its side and starts to rotate. This lowers the pressure in the middle, and the tissue is pulled to the gripper. Unlike a suction cup, the gripper does not have to seal against the surface, so it can also hold uneven things. In industry, such grippers move fragile parts."
+    - "For tissue the gripper has to be small. The narrowest part of the intestine has a radius of about 15 mm, so the body was made no wider than 26 mm. It is 3D-printed, with a working surface of 20 mm and nozzles of 0.8 mm."
+  figures:
+    - src: /images/papers/mykhailyshyn2024lowcontact-2.webp
+      alt: "Cut model and two drawings of the vortex gripper with the supply channel and the tangential nozzles"
+      caption: "Design of the gripper. The air enters through tangential nozzles and rotates in the chamber."
+      source: "Fig. 2 of the paper, © 2024 IEEE"
+      size: 1000x756
+    - src: /images/papers/mykhailyshyn2024lowcontact-3.webp
+      alt: "Robot arm with force sensor and gripper above a table with a soft sample; labels name the parts"
+      caption: "The setup: the robot lifts the gripper from soft surfaces of different shapes."
+      source: "Fig. 3 of the paper, © 2024 IEEE"
+      size: 939x1000
+- heading: "41 soft surfaces"
+  text:
+    - "The gripper lifted off from a flat soft surface and from domes and cylinders that curve outward or inward, with ten radii each. Every surface was tested ten times at 100, 200, 300 and 400 kPa."
+  points:
+    - "The highest force was up to 3.5 N at 400 kPa on a dome that curves outward. This is 35 times the weight of the gripper."
+    - "Such domes are the easiest shape. They reach a little into the chamber, so the gap around them stays even."
+    - "On cylinders the gap is uneven and the force is lower. The tighter the curve, the weaker the grip."
+    - "In a tight hollow the air cannot get out, and the force drops as well."
+- heading: "When the tissue starts to spin"
+  text:
+    - "In the next test the gripper lifted a model intestine. The rotating air also turned the intestine, until it slipped off. While it was held, it vibrated, which could harm real tissue."
+    - "Three small cylinders on the edge of the gripper solved this problem. They are 2 mm wide and only 0.4 mm high. With these friction elements the intestine stayed in place and hardly vibrated, and the force rose by 77%, from 1.1 to 1.95 N at 300 kPa."
+  figures:
+    - src: /images/papers/mykhailyshyn2024lowcontact-4.webp
+      alt: "Eight photos of the gripper with a red piece of model intestine that rotates"
+      caption: "Without friction elements the model intestine turns with the air while it is lifted."
+      source: "Fig. 5 of the paper, © 2024 IEEE"
+      size: 1600x883
+      wide: true
+    - src: /images/papers/mykhailyshyn2024lowcontact-5.webp
+      alt: "Line chart: without friction elements the force fluctuates and ends at 1.1 N, with them it is steady and reaches 1.95 N"
+      caption: "Force on the artificial intestine while it is grasped, held and lifted, with and without friction elements, at 300 kPa."
+      source: "Fig. 6(b) of the paper, © 2024 IEEE"
+      size: 1000x672
+      wide: true
+- heading: "What comes next"
+  text:
+    - "Only artificial tissue was used here. The later journal article continues this work with three sizes of nozzles, 4920 experiments and real tissue ex vivo. Another idea of the paper is a soft vortex gripper that folds up, passes through a small opening into the body and unfolds there."

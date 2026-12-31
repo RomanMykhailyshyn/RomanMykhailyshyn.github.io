@@ -1,0 +1,45 @@
+- heading: "The robot can help the gripper"
+  text:
+    - "A Bernoulli gripper holds a part with a stream of compressed air. When the robot speeds up, the part wants to stay behind, so the gripper needs more force and more air to keep it."
+    - "The robot can help if it tilts the gripper during the movement. Earlier papers of the group show how to calculate the best angle. With this angle, almost no force is needed up to an acceleration of about 4 m/s². But tilting also costs the robot energy. This paper asks what remains in the end."
+  figures:
+    - src: /images/papers/savkiv2017energy-1.webp
+      alt: "Five overlaid positions of an orange robot arm along a straight path"
+      caption: "The robot tilts the gripper on the way from one place to the other. Several moments are drawn one over the other."
+      source: "Fig. 5 of the paper, CC BY-NC-ND 4.0"
+      size: 1000x540
+    - src: /images/papers/savkiv2017energy-2.webp
+      alt: "Line chart: the green values rise from about 10 to 25 newtons, the blue ones stay at zero up to 4 m/s²"
+      caption: "Smallest force that holds the part. Green: the gripper stays horizontal. Blue: best angle, measured."
+      source: "Fig. 2 of the paper, CC BY-NC-ND 4.0"
+      size: 964x717
+- heading: "Three ways to pick up a part"
+  text:
+    - "A part can be gripped from above, from the side or from below, for example in a rack. The authors calculated the energy for all three cases and the same straight path, with an ABB robot and an acceleration of 5 m/s². The extra movements cost the robot a little more energy (about 5%), but the gripper needs less air. In total the transport takes:"
+  points:
+    - "11% less energy when the part is gripped from above,"
+    - "43% less when it is gripped from the side,"
+    - "7% less when it is gripped from below."
+  figures:
+    - src: /images/papers/savkiv2017energy-3.webp
+      alt: "Three pictures of an orange robot arm at a table, at a vertical plate and at a rack, with green arrows"
+      caption: "The three cases: gripped from above, from the side and from below."
+      source: "Fig. 3 of the paper, CC BY-NC-ND 4.0"
+      size: 1600x513
+      wide: true
+- heading: "When it is worth it"
+  points:
+    - "The heavier the part, the more is saved: 20% at 1 kg and 32% at 2 kg."
+    - "The faster the movement, the more is saved: 5% at 3 m/s² and 46% at 8 m/s². For slower movements the method does not pay off with this robot."
+    - "Without a limit, the robot software uses 7 to 10 m/s². Then the best angle saves 35%, 54% and 14% in the three cases."
+  figures:
+    - src: /images/papers/savkiv2017energy-4.webp
+      alt: "Line chart: the blue curve without tilting rises faster than the green curve with the best angle"
+      caption: "Total energy for parts of different mass, gripped from above."
+      source: "Fig. 9 of the paper, CC BY-NC-ND 4.0"
+      size: 963x683
+    - src: /images/papers/savkiv2017energy-5.webp
+      alt: "Line chart: the blue curve rises steadily, the green one stays almost flat"
+      caption: "Total energy at different accelerations. The two curves cross at slow movements."
+      source: "Fig. 10 of the paper, CC BY-NC-ND 4.0"
+      size: 964x692

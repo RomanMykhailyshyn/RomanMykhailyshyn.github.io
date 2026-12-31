@@ -1,0 +1,58 @@
+- heading: "Why bigger is not always stronger"
+  text:
+    - "One could think that a larger gripper always pulls harder, because its surface is larger. For a Bernoulli gripper this is true only up to a point. Close to the nozzle the air is faster than sound, and the pressure there is far below that of the surrounding air. This is what pulls the object up. Farther out the air slows down, friction in the narrow gap takes its energy, and the vacuum fades."
+    - "So there must be a best size. The paper looks for it, and also for the best nozzle and the best distance to the object."
+  figures:
+    - src: /images/papers/mykhailyshyn2023optimization-1.webp
+      alt: "Section of a Bernoulli gripper with a nozzle in the middle and an object below, held by stops"
+      caption: "The gripper in section: the air flows through the nozzle (2) and then outward between the gripper and the object (3)."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 1000x751
+- heading: "Rounding the nozzle"
+  text:
+    - "In a simple gripper the nozzle is a hole with sharp edges. The jet hits the object in the middle and pushes it away, which works against the lifting force. Two better nozzles were studied, a rounded one and a rounded one with a chamfer. The air turns more easily there, the push in the middle becomes smaller and the zone of vacuum becomes larger."
+  figures:
+    - src: /images/papers/mykhailyshyn2023optimization-2.webp
+      alt: "Three section drawings of grippers with different nozzles"
+      caption: "The three nozzles: with sharp edges (a), rounded (b), and rounded with a chamfer (c)."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x839
+    - src: /images/papers/mykhailyshyn2023optimization-3.webp
+      alt: "Line chart of the pressure for three nozzles: high in the center, then negative up to a radius of about 10 mm"
+      caption: "Pressure on the object from the center (left) to the edge. Below zero is vacuum. With the rounded nozzles it reaches farther out."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 1000x606
+- heading: "What happens in the gap"
+  text:
+    - "The distance between gripper and object changes everything. If it is too small, the air cannot get out, and the gripper pushes the object away. If it is larger, the vacuum becomes deeper but covers a smaller area. Between the two there is a gap with the highest force."
+  figures:
+    - src: /images/papers/mykhailyshyn2023optimization-4.webp
+      alt: "Four colored maps of the air at the rounded edge of a nozzle, two for the pressure and two for the speed"
+      caption: "Pressure (two upper maps) and speed (two lower maps) of the air at the rounded edge of the nozzle, for gaps of 0.2 and 0.4 mm. Red is high, blue is low."
+      source: "Fig. 7 of the paper, CC BY 4.0"
+      size: 809x1000
+    - src: /images/papers/mykhailyshyn2023optimization-5.webp
+      alt: "Line chart: the force starts below zero, reaches 20 N at a gap of 0.3 mm and falls slowly"
+      caption: "Lifting force for different gaps. Below zero the gripper pushes the object away."
+      source: "Fig. 9 of the paper, CC BY 4.0"
+      size: 1000x529
+- heading: "What was found"
+  points:
+    - "The rounded nozzles raise the lifting force by 30 to 50%. The gripper uses only 4 to 8% more air for this."
+    - "For a nozzle of 6 mm, the force is highest with an outer diameter of 40 to 60 mm. The paper recommends 50 mm."
+    - "The best gap is 0.3 mm. There the gripper lifts the most and also needs the least power per kilogram."
+    - "The nozzle with the chamfer is the best of the three. It works well for a wider range of diameters, 40 to 70 mm, and needs 5% less energy than the simply rounded one."
+  figures:
+    - src: /images/papers/mykhailyshyn2023optimization-6.webp
+      alt: "Two colored three-dimensional surfaces and two colored maps with a red area in the middle"
+      caption: "Lifting force for every combination of diameter and gap, for the two rounded nozzles. Dark red is the highest force."
+      source: "Fig. 11 of the paper, CC BY 4.0"
+      size: 1000x884
+    - src: /images/papers/mykhailyshyn2023optimization-7.webp
+      alt: "Line chart with a minimum between 0.25 and 0.35 mm"
+      caption: "Power per kilogram of load. It is lowest at a gap of about 0.3 mm."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 1000x592
+- heading: "How to use it"
+  text:
+    - "The paper gives a designer a starting point: a round nozzle of 6 mm with a chamfer, a gripper of 50 mm and stops that keep a gap of 0.3 mm. The values come from airflow simulations at a supply pressure of 300 kPa. For other nozzles the same method can be used, but the numbers will be different."

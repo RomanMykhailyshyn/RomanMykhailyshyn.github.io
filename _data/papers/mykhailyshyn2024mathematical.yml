@@ -1,0 +1,39 @@
+- heading: "Why welding leaves stress behind"
+  text:
+    - "When metal is welded, it becomes very hot in one place and then cools down again. Some areas are stretched so much that they do not return to their old shape. After cooling, stresses stay in the part although nothing pulls on it any more."
+    - "The same happens when a worn part is repaired by welding new metal onto it. The remaining stresses can change how well the part works later, so engineers want to know them in advance."
+- heading: "A simpler theory that knows unloading"
+  text:
+    - "Such problems are often solved with the theory of plastic flow. These models are complicated and not always accurate enough. Commercial software can be used too, but it is expensive to rent. A simpler theory exists, but in its usual form it does not cover what happens when the load goes down again."
+    - "The paper closes this gap. From the moment when a point of the material is unloaded, the stresses and strains are counted anew. The curve for unloading follows from the known curve for loading by a rule that is called Masing's principle."
+    - "Heating and cooling are divided into small steps. After every step the program checks each point: was it really loaded or unloaded as expected? If not, the step is calculated again."
+  figures:
+    - src: /images/papers/mykhailyshyn2024mathematical-1.webp
+      alt: "Diagram of two stress and strain curves for two temperatures with construction lines"
+      caption: "How the calculation finds the right point on the material curve while the load goes down."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 1000x811
+- heading: "Example: a weld between two pipes"
+  text:
+    - "The method was tried on two thin cylindrical shells that are joined by a weld around their whole circumference. The calculated stresses are highest at the weld and fade away along the shell. The results agree with those of the more complicated flow theory."
+  figures:
+    - src: /images/papers/mykhailyshyn2024mathematical-2.webp
+      alt: "Line chart of four stresses that are high at the weld and go to zero along the shell"
+      caption: "Stresses that remain in the shell after welding. The weld is at the left, at x = 0."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x625
+      wide: true
+    - src: /images/papers/mykhailyshyn2024mathematical-3.webp
+      alt: "Line chart of two elastic strains that change quickly near the weld and go to zero along the shell"
+      caption: "The elastic strains that remain. They too are largest near the weld."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 1000x543
+    - src: /images/papers/mykhailyshyn2024mathematical-4.webp
+      alt: "Line chart of the deflection, which starts at a negative value and goes to zero"
+      caption: "The remaining deflection of the shell. It is largest at the weld."
+      source: "Fig. 4 of the paper, CC BY 4.0"
+      size: 903x532
+- heading: "What it is good for"
+  text:
+    - "The calculation gives the stresses, strains and displacements that remain after welding. It also shows how they develop during welding at different points of the structure. The authors used it for thin-walled welded parts and for welding on new metal, which strengthens or repairs a surface."
+    - "A program of this kind can be put together from ready-made blocks. According to the paper, this is much cheaper than renting commercial software."

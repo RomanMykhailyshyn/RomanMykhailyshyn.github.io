@@ -4,12 +4,14 @@ collection: publications
 permalink: /publication/2023-Research Control Devices for LED Light Sources under Their Operating Conditions at Elevated Temperatures
 excerpt: ''
 date: 2023-06-17
+last_modified_at: 2026-12-31
 venue: 'Applied Sciences'
 paperurl: 'https://doi.org/10.3390/app13127247'
 citation: 'Iryna Beliakova, Vadim Piscio, Pavlo Maruschak, Oleksandr Shovkun, Volodymyr Medvid, and Roman Mykhailyshyn, (2023). &quot;Research Control Devices for LED Light Sources under Their Operating Conditions at Elevated Temperatures.&quot; <i>Applied Sciences</i>. 13(12):7247. https://doi.org/10.3390/app13127247.'
 authors: ["Iryna Beliakova", "Vadim Piscio", "Pavlo Maruschak", "Oleksandr Shovkun", "Volodymyr Medvid", "Roman Mykhailyshyn"]
 cite_key: beliakova2023research
 kind: journal article
+license: CC BY 4.0
 topics: [lighting]
 takeaway: "LED drivers that keep the voltage constant hold the light nearly stable up to 60 °C. With a constant current the light falls by up to 10%."
 question: "Which driver keeps the light of an LED stable when it gets hot?"

@@ -1,0 +1,59 @@
+- heading: "The air pushes back"
+  text:
+    - "When a robot carries a large and light box quickly, it has to push the air out of the way, like a cyclist in the wind. Engineers who choose a gripper usually think of the weight of the object and of the force that comes from acceleration. The air is often left out, and then the gripper may be too weak."
+    - "How strong the air pushes back depends on the speed. At very low speeds the drag grows evenly with the speed. For objects larger than about 5 cm that move faster than 0.1 m/s, the air swirls behind the object and the drag grows with the square of the speed. This is the usual case for a robot."
+  figures:
+    - src: /images/papers/mykhailyshyn2018analysis-1.webp
+      alt: "Diagram of a curve that rises evenly and then ever more steeply"
+      caption: "The drag Q grows slowly at first and then with the square of the speed v."
+      source: "Fig. 2 of the paper, © 2018 IEEE"
+      size: 533x599
+- heading: "A box that turns while it moves"
+  text:
+    - "In earlier papers the authors showed that a robot saves compressed air when it tilts the gripper during the movement. The object then turns too, and other sides of it meet the air. The paper gives formulas that take this into account: which sides face the movement, how large they are and how fast they move. There is one set of formulas for flat plates and one for boxes. For other shapes the drag coefficient has to be looked up."
+  figures:
+    - src: /images/papers/mykhailyshyn2018analysis-2.webp
+      alt: "Drawing of a tilted box with two gray sides and arrows for the drag"
+      caption: "The gray sides of the box meet the air while it moves along the path."
+      source: "Fig. 3 of the paper, © 2018 IEEE"
+      size: 942x782
+- heading: "The path in eight parts"
+  text:
+    - "The example is a light box of 1 kg with sides of 0.5 m. The robot lifts it, moves it to the side and puts it down, all in 4.6 seconds. The paper divides this path into eight parts, because the speed, the tilt and the forces are different in each of them."
+    - "On the way up, the robot already turns the box into the best position for the next part. On the straight part it speeds up to 3 m/s, turns the box while it moves, and brakes. On the way down it turns the box back."
+  figures:
+    - src: /images/papers/mykhailyshyn2018analysis-5.webp
+      alt: "Diagram of a path with three sides: up, to the right and down, divided into eight numbered parts"
+      caption: "The path and its eight parts, from the start (T0) to the place where the box is put down (Tend)."
+      source: "Fig. 4 of the paper, © 2018 IEEE"
+      size: 1000x348
+- heading: "When the gripper has to work hardest"
+  text:
+    - "The lifting force needed changes all the time. It is highest, about 20 N or twice the weight of the box, while the robot lifts the box and turns it at the same time. A second peak comes when the box is lowered and turned back."
+    - "On the straight part the opposite happens. With the best orientation, the movement itself presses the box against the gripper, and no lifting force is needed."
+  figures:
+    - src: /images/papers/mykhailyshyn2018analysis-6.webp
+      alt: "Line chart over 4.6 seconds: speed, drag and lifting force. The lifting force has two peaks of about 20 N and is negative in the middle"
+      caption: "Speed (green), drag (dark blue) and the lifting force needed (red) during the whole movement. Below zero the box is pressed against the gripper."
+      source: "Fig. 5 of the paper, © 2018 IEEE"
+      size: 759x1000
+- heading: "How much it matters"
+  text:
+    - "The authors then changed the speed and the size of the box and looked at the part of the path where the robot lifts and turns it."
+  points:
+    - "For a box with sides of 0.5 m that moves at 3 m/s, the drag was 47% of the lifting force needed."
+    - "For a box with sides of 1.5 m at 2 m/s, it was 78%."
+  figures:
+    - src: /images/papers/mykhailyshyn2018analysis-3.webp
+      alt: "Line chart: both forces are highest at 3 m/s in the first quarter of a second and then fall"
+      caption: "Drag (solid lines) and the lifting force needed (dashed lines) at speeds of 1, 2 and 3 m/s."
+      source: "Fig. 6 of the paper, © 2018 IEEE"
+      size: 569x1000
+    - src: /images/papers/mykhailyshyn2018analysis-4.webp
+      alt: "Line chart: both forces grow with the size of the box, the lifting force up to about 66 N"
+      caption: "The same forces for boxes with sides of 0.5, 1 and 1.5 m at 2 m/s."
+      source: "Fig. 7 of the paper, © 2018 IEEE"
+      size: 489x1000
+- heading: "What to take from it"
+  text:
+    - "The air matters most for large and light objects, such as boxes or panels. For them it should be part of the calculation. Then the lifting force of the gripper can be chosen correctly. The results are calculated and not measured."

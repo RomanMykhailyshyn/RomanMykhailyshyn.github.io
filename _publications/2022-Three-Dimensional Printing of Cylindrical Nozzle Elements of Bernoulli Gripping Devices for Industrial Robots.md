@@ -4,12 +4,14 @@ collection: publications
 permalink: /publication/2022-Three-Dimensional Printing of Cylindrical Nozzle Elements of Bernoulli Gripping Devices for Industrial Robots
 excerpt: ''
 date: 2022-12-03
+last_modified_at: 2026-12-31
 venue: 'Robotics'
 paperurl: 'https://www.mdpi.com/2218-6581/11/6/140'
 citation: 'Roman Mykhailyshyn, František Duchoň, Mykhailo Mykhailyshyn, and Ann Majewicz Fey, (2022). &quot;Three-Dimensional Printing of Cylindrical Nozzle Elements of Bernoulli Gripping Devices for Industrial Robots.&quot; <i>Robotics</i>. 11(6), 140. https://doi.org/10.3390/robotics11060140.'
 authors: ["Roman Mykhailyshyn", "František Duchoň", "Mykhailo Mykhailyshyn", "Ann Majewicz Fey"]
 cite_key: mykhailyshyn2022threedimensional
 kind: journal article
+license: CC BY 4.0
 topics: [pneumatic]
 takeaway: "How FDM print settings change the nozzle diameter and the lifting force of a 3D-printed Bernoulli gripper: thinner layers lift more."
 question: "How do 3D print settings and the gap change the lifting force of a printed Bernoulli gripper?"

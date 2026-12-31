@@ -4,12 +4,14 @@ collection: publications
 permalink: /publication/2024-Mathematical Modeling of Robotic Locomotion Systems
 excerpt: ''
 date: 2024-03-20
+last_modified_at: 2026-12-31
 venue: 'Symmetry'
 paperurl: 'https://doi.org/10.3390/sym16030376'
 citation: 'Erik Prada, Ľubica Miková, Ivan Virgala, Michal Kelemen, Peter Ján Sinčák, and Roman Mykhailyshyn, (2024). &quot;Mathematical Modeling of Robotic Locomotion Systems.&quot; <i>Symmetry</i>. 16(3):376. https://doi.org/10.3390/sym16030376.'
 cite_key: prada2024mathematical
 kind: journal article
 authors: ["Erik Prada", "Ľubica Miková", "Ivan Virgala", "Michal Kelemen", "Peter Ján Sinčák", "Roman Mykhailyshyn"]
+license: CC BY 4.0
 topics: [motion]
 takeaway: "Geometric mechanics and Lie groups simplify the equations of motion of a snake-like robot, shown on a simulated sideways movement."
 question: "How can geometric mechanics simplify the model of a snake-like robot?"

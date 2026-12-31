@@ -1,0 +1,35 @@
+- heading: "When the weight is not in the middle"
+  text:
+    - "A gripper cannot always take a part exactly at its center of mass. If the center of mass lies to the side, the part tends to tilt. A gripper that holds the part only with flowing air then needs more force, and more compressed air."
+    - "The robot can balance a part of this by turning the gripper to the right angle during the movement. The paper derives the formulas for this angle and for the smallest holding force. They include the acceleration, the rotation and the air resistance of the part."
+  figures:
+    - src: /images/papers/savkiv2017orientation-1.webp
+      alt: "Drawing of the air flow in a gripper and a diagram of a tilted box with force arrows"
+      caption: "Left: how the gripper works. Right: all forces that act on a tilted part on a straight path."
+      source: "Fig. 1 of the paper, CC BY-NC-ND 4.0"
+      size: 1600x744
+      wide: true
+  videos:
+    - youtube: "IG_sIPefblQ"
+      caption: "Video: an industrial robot tilts the gripper while it moves a flat part."
+- heading: "What the example shows"
+  text:
+    - "The calculation follows a real movement from the software of an ABB robot. The part weighs 0.1 kg, and its center of mass is up to 95 mm away from the axis of the gripper."
+  points:
+    - "For a centered part the calculated force is below zero, so no attraction is needed. With an offset of 95 mm, at least 1.58 N are needed."
+    - "The best angle depends mainly on the acceleration. Half the speed changes it by only about 0.1 degree."
+    - "At a low speed of 0.44 m/s the air resistance hardly matters (0.4 to 1.1% of the force). At 5 m/s it adds 17 to 44% and must not be ignored."
+  figures:
+    - src: /images/papers/savkiv2017orientation-2.webp
+      alt: "Line chart with a trapezoid speed curve and several steps of acceleration"
+      caption: "The movement of the example: speed, acceleration and turning of the part over time."
+      source: "Fig. 2 of the paper, CC BY-NC-ND 4.0"
+      size: 1000x626
+    - src: /images/papers/savkiv2017orientation-3.webp
+      alt: "Two line charts, a falling yellow line and a rising gray line"
+      caption: "Left: smallest holding force for different accelerations. Right: the farther the center of mass is from the axis, the more the gripper must tilt."
+      source: "Fig. 5 of the paper, CC BY-NC-ND 4.0"
+      size: 1000x483
+- heading: "Why it helps"
+  text:
+    - "With these formulas, engineers can calculate the smallest holding force for each section of a movement and choose the angle of the gripper so that it uses as little compressed air as possible. The results come from calculations."

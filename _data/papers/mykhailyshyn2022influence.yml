@@ -1,0 +1,59 @@
+- heading: "A small part that is easy to overlook"
+  text:
+    - "Compressed air is expensive, so a gripper should turn as much of it as possible into lifting force. When engineers design a Bernoulli gripper, they usually think about the nozzle and the surface. But before the air gets there, it has to pass the fitting, the small connector that joins the hose to the gripper."
+    - "Every fitting has a narrow place inside, often the hexagon for the key with which it is screwed in. This paper asks how much force is lost there, and from which side the air should enter the gripper."
+  figures:
+    - src: /images/papers/mykhailyshyn2022influence-1.webp
+      alt: "Section of a round gripper with a conical insert above a flat object, with numbered parts and dimensions"
+      caption: "The gripper in section. The air enters a ring-shaped chamber, leaves through a narrow gap and flows along the surface."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x562
+- heading: "From above or from the side"
+  text:
+    - "If the air comes from above, it first hits the conical insert in the middle and has to turn. If it comes from the side, it goes straight into the chamber. In the simulation the gripper lifted 36.6 N with the inlet at the top and 37.7 N with the inlet at the side."
+    - "This looks like a small difference, but it grows with the distance to the object, up to 13%. With the side inlet the gripper can therefore also catch an object from a little farther away. This is useful, because Bernoulli grippers only work within a gap of 0.2 to 2 mm."
+  figures:
+    - src: /images/papers/mykhailyshyn2022influence-2.webp
+      alt: "Cut model of a gripper with two blue hoses and red arrows for the air"
+      caption: "The two ways to supply the air: from above (vertical) and from the side (horizontal)."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 1000x674
+    - src: /images/papers/mykhailyshyn2022influence-3.webp
+      alt: "Line chart with two curves that rise steeply, reach a maximum at a gap of 0.2 to 0.25 mm and fall slowly"
+      caption: "Lifting force for different gaps. With the inlet at the side (red) it stays higher when the gap grows."
+      source: "Fig. 8 of the paper, CC BY 4.0"
+      size: 1000x532
+- heading: "The narrow place in the fitting"
+  points:
+    - "The shape of the narrow place hardly matters. A round hole, a step and a hexagon of 6 mm gave almost the same force, about 38 N."
+    - "Its diameter matters a lot. With a hole of only 2.5 mm, the force at 200 kPa was 55% lower."
+    - "From about 6 mm on, a wider fitting brings almost nothing more."
+  figures:
+    - src: /images/papers/mykhailyshyn2022influence-4.webp
+      alt: "Line chart: the four curves rise up to a diameter of 5 to 6 mm and then stay flat"
+      caption: "The narrower the fitting (d), the lower the lifting force, here at four supply pressures."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 1000x529
+    - src: /images/papers/mykhailyshyn2022influence-5.webp
+      alt: "Line chart: five of the six curves lie close together, the one for 2.5 mm stays much lower"
+      caption: "Lifting force at different supply pressures. The fitting of 2.5 mm (gray) falls behind clearly."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 1000x571
+- heading: "Power for each kilogram"
+  text:
+    - "To compare designs, the paper calculates how much power the gripper needs to hold one kilogram, the C-factor. The best design had a conical insert with a radius of 20 mm. It needed 105 W per kilogram at 300 kPa, 25% less than with an insert of 15 mm."
+    - "The most economical fitting depends on the pressure: 5 to 6 mm at 200 to 300 kPa, and 7 to 8 mm at 100 kPa and at 400 to 500 kPa."
+  figures:
+    - src: /images/papers/mykhailyshyn2022influence-6.webp
+      alt: "Line chart: the curve for 10 mm is the highest, the one for 20 mm the lowest"
+      caption: "Power per kilogram for three conical inserts. The insert with a radius of 20 mm (blue) needs the least."
+      source: "Fig. 16 of the paper, CC BY 4.0"
+      size: 1000x487
+    - src: /images/papers/mykhailyshyn2022influence-7.webp
+      alt: "Line chart with rising curves; the one for a fitting of 2.5 mm is the highest"
+      caption: "Power per kilogram at different pressures. A narrow fitting wastes energy at every pressure."
+      source: "Fig. 14 of the paper, CC BY 4.0"
+      size: 1000x576
+- heading: "How sure are the numbers?"
+  text:
+    - "All values come from calculations. The theory and the airflow simulation were done separately and differ by no more than 2%. The results are for hard, flat objects. As a next step, the authors want to study porous and flexible objects in the same way."

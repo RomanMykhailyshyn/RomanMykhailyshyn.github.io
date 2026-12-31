@@ -1,0 +1,39 @@
+- heading: "A drone of about 30 grams"
+  text:
+    - "The Crazyflie is a very small quadrotor. It is inexpensive and can carry a small sensor. A whole swarm of them could measure at many places at the same time."
+    - "The aim of this work was the basis for such a swarm: a computer that sees where every drone is, and a controller on board of each drone."
+  figures:
+    - src: /images/papers/trizuljak2019control-1.webp
+      alt: "Photo of a small black quadrotor with labels for the motor, battery, circuit board and tracking frame"
+      caption: "The small drone with a frame of carbon tubes and infrared lights for the cameras."
+      source: "Fig. 1 of the paper, Journal of Electrical Engineering, 2019"
+      size: 940x671
+    - src: /images/papers/trizuljak2019control-2.webp
+      alt: "Photo of a small quadrotor inside a thin protective frame"
+      caption: "The version with small reflecting balls and a frame that protects the propellers."
+      source: "Fig. 2 of the paper, Journal of Electrical Engineering, 2019"
+      size: 827x554
+- heading: "Cameras instead of satellite navigation"
+  text:
+    - "Fourteen cameras in the room measure the position of the drone 250 times per second. Usual markers for such cameras are too large and heavy for it, so the authors tried two solutions: small infrared lights and small reflecting balls. The balls won: they are lighter and need no power from the battery."
+    - "The computer on the ground plans the flight. The drone itself controls its position and its angle."
+- heading: "Feeling a touch without a touch sensor"
+  text:
+    - "The controller knows which force the propellers should produce. If the drone moves differently, another force must be acting on it. This estimate has two uses:"
+  points:
+    - "a constant force from below means that the drone stands on something, so the motors can be switched off;"
+    - "a short impulse means a collision. The drone then moves away from it and returns after three seconds."
+  figures:
+    - src: /images/papers/trizuljak2019control-3.webp
+      alt: "Three charts of forces over time with a red vertical line at the moment of the contact"
+      caption: "Forces during a landing. The red line marks the contact. When the estimated force (dashed) reaches the black threshold, the drone recognizes the landing."
+      source: "Fig. 24 of the paper, Journal of Electrical Engineering, 2019"
+      size: 961x866
+    - src: /images/papers/trizuljak2019control-4.webp
+      alt: "Chart of a winding flight path seen from above"
+      caption: "Path of a fast flight with a gamepad: desired path (dashed) and real path (blue)."
+      source: "Fig. 22 of the paper, Journal of Electrical Engineering, 2019"
+      size: 942x769
+- heading: "How exactly it flies"
+  text:
+    - "While hovering, the mean position error was about 13 cm. The authors explain a large part of it with the calibration of the cameras. After quick steps the drone still overshot its goal. The authors see this as the next point to improve."

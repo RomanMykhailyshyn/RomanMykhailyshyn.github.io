@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2017-Orientation Modeling of Bernoulli Gripper Device with Off-Centered Masses of the Manipulating Object-1
 excerpt: ''
 date: 2017-01-01
+last_modified_at: 2026-12-31
 venue: 'Procedia Engineering'
 paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, O. Fendo, M. Mykhailyshyn, (2017). &quot;Orientation Modeling of Bernoulli Gripper Device with Off-Centered Masses of the Manipulating Object.&quot; <i>Procedia Engineering</i>. 187, 264 – 271. https://doi.org/10.1016/j.proeng.2017.04.374.'

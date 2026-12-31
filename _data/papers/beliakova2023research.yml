@@ -1,0 +1,48 @@
+- heading: "Warm LEDs give less light"
+  text:
+    - "The warmer an LED is, the less light it gives. This matters in hot factory halls and outdoors. Almost every LED lamp contains a small circuit, the driver. Usually it keeps the current constant, but the light still becomes weaker."
+    - "The authors asked what happens if the driver keeps the voltage constant instead."
+  figures:
+    - src: /images/papers/beliakova2023research-1.webp
+      alt: "Photo of a table with measuring instruments, a black box and a laptop"
+      caption: "The measuring place with the heated chamber, the power supply and the light meter."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x606
+- heading: "Constant current or constant voltage?"
+  text:
+    - "Single LEDs were heated in a dark chamber from 15 to 60 °C, in steps of 5 °C."
+  points:
+    - "With a constant current, the light fell by up to 10% at 60 °C."
+    - "With a constant voltage, the current rises by itself and makes up for the loss. The light fell by no more than 1.5%."
+    - "A second type of LED behaved in the same way."
+  figures:
+    - src: /images/papers/beliakova2023research-2.webp
+      alt: "Line chart over temperature: the current stays constant, the light falls to about 0.9"
+      caption: "Constant current: the light (dashed) falls with the temperature."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 1000x625
+    - src: /images/papers/beliakova2023research-3.webp
+      alt: "Line chart over temperature: the current rises, voltage and light stay almost constant"
+      caption: "Constant voltage: the current (dotted) rises and the light stays almost the same."
+      source: "Fig. 4 of the paper, CC BY 4.0"
+      size: 1000x577
+- heading: "A driver built in this way"
+  text:
+    - "The authors measured a usual LED spotlight. Then they powered LEDs of the same type with their own driver, built around an integrated voltage regulator (TL783)."
+  points:
+    - "Usual driver: 7% less light at 60 °C than at 25 °C. For other drivers of this kind, the paper gives 10 to 15%."
+    - "New driver: up to 7% more light, because the current rose by 17%."
+  figures:
+    - src: /images/papers/beliakova2023research-4.webp
+      alt: "Line chart over temperature: the dashed line of the light falls to about 0.93"
+      caption: "The spotlight with its usual driver: the light (dashed) falls."
+      source: "Fig. 17 of the paper, CC BY 4.0"
+      size: 1000x564
+    - src: /images/papers/beliakova2023research-5.webp
+      alt: "Line chart over temperature: the light rises from 1.0 to about 1.07"
+      caption: "The driver with constant voltage: the light rises slightly."
+      source: "Fig. 22 of the paper, CC BY 4.0"
+      size: 1000x666
+- heading: "The price of stable light"
+  text:
+    - "The disadvantage is the higher current, 15 to 20% above its normal value. For more powerful lamps the authors therefore show a circuit with a second regulator that limits the current."

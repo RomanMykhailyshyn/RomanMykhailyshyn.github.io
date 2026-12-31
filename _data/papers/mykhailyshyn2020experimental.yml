@@ -1,0 +1,63 @@
+- heading: "Carrying something that floats"
+  text:
+    - "A Bernoulli gripper can carry a flat part without touching its surface. The part floats under the gripper on a thin layer of moving air, and stops at the side keep it from sliding away. This is useful for silicon wafers or solar cells. But what does a floating part do when the robot speeds up, brakes or changes direction?"
+    - "In about 60% of transport tasks in manufacturing, the robot moves along straight lines: up, to the side and down again. The paper looks at this simple path."
+    - "The gripper for these experiments was developed and built by the authors. The air comes out of a nozzle that has the shape of a ring."
+  figures:
+    - src: /images/papers/mykhailyshyn2020experimental-1.webp
+      alt: "Two photos of a round metal gripper with orange holders on a robot, with and without a transparent plate"
+      caption: "The Bernoulli gripper with its side stops (left) and with the object (right)."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 1000x407
+- heading: "One sensor on the gripper, one on the object"
+  text:
+    - "The robot carried an object of 0.5 kg, first straight up and then along a path with a corner, up and to the side, at up to 1 m/s. One acceleration sensor was fixed to the gripper and a second one to the object. The difference between the two signals shows what the object does on its own."
+  figures:
+    - src: /images/papers/mykhailyshyn2020experimental-2.webp
+      alt: "Orange industrial robot above a metal plate, next to a control panel and a monitor with signals"
+      caption: "The robot with the Bernoulli gripper, and the acceleration signals on the screen."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 1000x521
+- heading: "On the way up, the start decides"
+  text:
+    - "On the way up, the object follows the gripper with a small delay. The gripper has to hold the weight of the object and also to speed it up. An object of 1 kg needs about 12 N when the robot starts gently (2 m/s²) and about 22 N when it starts fast (12 m/s²)."
+    - "More lifting force means more compressed air. The authors therefore advise to limit the acceleration on this part of the path."
+  figures:
+    - src: /images/papers/mykhailyshyn2020experimental-3.webp
+      alt: "Line chart of the vertical acceleration of the gripper and of the object, which has the same shape with a short delay"
+      caption: "Moving straight up: the object (red) follows the gripper (blue) a moment later."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 1000x542
+    - src: /images/papers/mykhailyshyn2020experimental-7.webp
+      alt: "Line chart of the lifting force, which grows with the acceleration for objects of 0.5, 0.75 and 1 kg"
+      caption: "The lifting force needed on the way up for objects of 0.5, 0.75 and 1 kg."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 958x917
+- heading: "The corner is the problem"
+  text:
+    - "When the robot goes around a sharp corner, the object keeps moving in the old direction, because nothing but air holds it. It then hits the side stops with a force of 3 to 4 times its weight. That can break a fragile part. The solution is simple: the robot does not stop at the corner but takes it in a curve."
+    - "The test was repeated at speeds from 0.3 to 1 m/s and with corners that were rounded more and more, up to a radius of 200 mm."
+  points:
+    - "Rounding the corner by up to 100 mm lowered the acceleration by 68% on average."
+    - "Rounding it more changed little, only about 2%. So 100 mm is enough."
+  figures:
+    - src: /images/papers/mykhailyshyn2020experimental-8.webp
+      alt: "Diagram of the path: straight up, around a corner with the radius z and to the side"
+      caption: "The path of the robot, up and to the side. The corner is rounded with the radius z."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 964x861
+    - src: /images/papers/mykhailyshyn2020experimental-4.webp
+      alt: "Line chart of the acceleration in three directions with peaks of more than 30 m/s² at the corners"
+      caption: "Acceleration of the object with a sharp corner. The high peaks are the hits against the side stops."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 1000x520
+    - src: /images/papers/mykhailyshyn2020experimental-5.webp
+      alt: "Line chart of the acceleration in three directions with lower peaks"
+      caption: "The same path with a rounded corner of 200 mm: the peaks are about half as high."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 1000x462
+    - src: /images/papers/mykhailyshyn2020experimental-6.webp
+      alt: "Line chart: the acceleration falls until the rounding reaches about 100 mm and then stays almost the same"
+      caption: "Acceleration of the object for different rounding of the corner (z) and speeds from 300 to 1000 mm/s."
+      source: "Presentation of the paper at MSNMC 2020"
+      size: 1000x438

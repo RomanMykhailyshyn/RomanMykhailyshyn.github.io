@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2020-Justification of Influence of the Form of Nozzle and Active Surface of Bernoulli Gripping Devices on Its Operational Characteristics
 excerpt: ''
 date: 2020-01-01
+last_modified_at: 2026-12-31
 venue: 'Lecture Notes in Intelligent Transportation and Infrastructure'
 paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, P. Maruschak, (2020). &quot;Justification of Influence of the Form of Nozzle and Active Surface of Bernoulli Gripping Devices on Its Operational Characteristics.&quot; <i>Lecture Notes in Intelligent Transportation and Infrastructure</i>. 263–272. https://doi.org/10.1007/978-3-030-38666-5_28.'
@@ -18,21 +19,6 @@ answer: "With a rounded nozzle and a surface that is first flat and then curved 
 tested: "Airflow simulation in Ansys CFX at 400 kPa."
 limits: "The results come from simulation."
 basis: full text
-key_points:
-  - "Opposite the nozzle, the air pushes the object away. A rounded nozzle lowers this pressure."
-  - "In the outer part of the gap a flat surface creates excess pressure. The curved surface creates a vacuum there."
-  - "The paper recommends a rounded nozzle whose narrowest section is 30 to 50% larger than the critical section."
-figures:
-  - src: /images/papers/savkiv2020justification-1.webp
-    alt: "Four section drawings of Bernoulli grippers with different nozzles and lower surfaces"
-    caption: "The designs compared: the usual gripper (a), a rounded nozzle (b), a stepped surface (c) and a flat and toroidal surface (d)."
-    source: "Fig. 2 of the paper, © 2020 Springer Nature"
-    size: 1000x868
-  - src: /images/papers/savkiv2020justification-2.webp
-    alt: "Line chart: high pressure under the nozzle, then a vacuum up to a distance of about 12 mm, which is widest for design 1"
-    caption: "Pressure on the object at the distance r from the center: the flat and toroidal surface (1), and the usual gripper (3)."
-    source: "Fig. 5 of the paper, © 2020 Springer Nature"
-    size: 1000x756
 related_works:
   - key: mykhailyshyn2023optimization
     why: "the later study of the nozzle and outer diameter"

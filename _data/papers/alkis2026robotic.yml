@@ -1,0 +1,42 @@
+- heading: "Every fabric is different"
+  text:
+    - "Factories like pneumatic grippers because they are easy to control. But fabric is porous. Air flows through it, the vacuum becomes weaker, and the gripper loses force. How much it loses depends on the fabric, on the grid at the front of the gripper and on the supply pressure."
+    - "Somebody has to measure all this before a robot can work with a new fabric, and this takes a lot of time. In this paper the robot does it by itself."
+  figures:
+    - src: /images/papers/alkis2026robotic-1.webp
+      alt: "Photo of a two-armed robot that presses a round gripper on a piece of fabric; labels name the parts"
+      caption: "The robot with the gripper, the cameras and the sensors."
+      source: "Fig. 2 of the paper, © 2026 IEEE"
+      size: 833x546
+      wide: true
+- heading: "How the robot tests a fabric"
+  text:
+    - "The fabric lies on a force sensor. The robot finds it with a depth camera, moves the gripper over its center, presses it 1 mm into the fabric, switches on the air and lifts. The force and the vacuum are recorded. Each test is repeated ten times."
+    - "Two very different fabrics were tested: a coarse one with a waterproof coating (600 denier) and satin, which lets air pass through. The grids of the gripper were 3D-printed with four patterns and an infill of 30, 40 or 50%."
+  figures:
+    - src: /images/papers/alkis2026robotic-2.webp
+      alt: "Four pictures of fabric: blue satin and green coated fabric, each with a close-up"
+      caption: "The two fabrics, each also under magnification: satin (above) and the coated fabric (below)."
+      source: "Fig. 3 of the paper, © 2026 IEEE"
+      size: 369x292
+    - src: /images/papers/alkis2026robotic-3.webp
+      alt: "Six round black grids with square, triangular, round and star-shaped holes"
+      caption: "Some of the 3D-printed grids: different infill (above) and different patterns (below)."
+      source: "Fig. 4 of the paper, © 2026 IEEE"
+      size: 363x292
+- heading: "What the tests show"
+  points:
+    - "Lifted straight up, the coated fabric was held with up to 1.12 N and the satin with up to 0.68 N."
+    - "More than 300 kPa hardly helps: at 400 kPa the force was only 11% higher for the coated fabric and 8% higher for the satin on average."
+    - "When the fabric hung vertically, friction helped to hold the coated fabric, with up to 1.64 N. The satin was held with only 0.2 N, because the ejector cannot make up for the air that flows through it."
+    - "For porous fabrics, the paper recommends grippers with a higher air flow, for example Bernoulli or Coanda grippers."
+  figures:
+    - src: /images/papers/alkis2026robotic-4.webp
+      alt: "Six line charts: the force grows with the supply pressure and changes little above 300 kPa"
+      caption: "Lifting force at different supply pressures for the coated fabric (a) and the satin (b), with grids of 30, 40 and 50% infill."
+      source: "Fig. 8 of the paper, © 2026 IEEE"
+      size: 1069x788
+      wide: true
+- heading: "Why it is useful"
+  text:
+    - "With the same method, the data for all materials of a factory could be collected automatically. A robot cell could then be set up for a new fabric faster. So far, two fabrics and one gripper have been tested."

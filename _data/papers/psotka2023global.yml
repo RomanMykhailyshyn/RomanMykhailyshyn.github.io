@@ -1,0 +1,38 @@
+- heading: "The shortest path is not always the best"
+  text:
+    - "A mobile robot plans its way on a map. The shortest path often runs close to the obstacles and has sharp corners, where the robot must slow down and turn."
+    - "The authors start with the wavefront algorithm. It fills the map with numbers that spread between the start and the goal like heat, and the path follows them. The result runs close to the obstacles and has more corners than needed."
+- heading: "Three steps to a smooth path"
+  text:
+    - "The new method improves the path in three steps:"
+  points:
+    - "obstacles are enlarged on the map, so the robot keeps a distance;"
+    - "waypoints are removed if the robot can go straight between their neighbors;"
+    - "the remaining corners are rounded with B-spline curves. Extra control points keep the curve near the checked path."
+  figures:
+    - src: /images/papers/psotka2023global-1.webp
+      alt: "Four maps with the same obstacles and a red path that becomes smoother from picture to picture"
+      caption: "The same path after each step: first path (top left), without extra waypoints (top right), with control points (bottom left) and the smooth result (bottom right)."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 1000x717
+- heading: "Tested on five maps"
+  text:
+    - "The method was compared in simulation with Dijkstra and A*, two standard algorithms of robot software."
+  points:
+    - "On every map the new path needed the least turning. On the map of a large laboratory it was 7.8 rad, compared with 10.2 rad for Dijkstra and 27.0 rad for A*."
+    - "Dijkstra always found the shortest path, but the new one was only 1 to 3% longer."
+    - "On the two larger maps A* was the fastest. On the largest one it needed 42 ms and the new method 100 ms. About 95% of this time is spent to fill the map with numbers."
+  figures:
+    - src: /images/papers/psotka2023global-2.webp
+      alt: "Map of a room with many round and square obstacles and a smooth path between them"
+      caption: "A path between many obstacles."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 1000x508
+    - src: /images/papers/psotka2023global-3.webp
+      alt: "Floor plan with many rooms and a long red path from the upper left to the lower right"
+      caption: "A path through the map of the Willow Garage laboratory."
+      source: "Fig. 14 of the paper, CC BY 4.0"
+      size: 1000x805
+- heading: "Where it can be useful"
+  text:
+    - "The method helps where smooth movement matters more than the shortest way. The authors also mention navigation for people with visual impairment, because the path changes its direction so little. Tests with a real robot are planned."

@@ -24,7 +24,7 @@ The project partially funded by grant "Disassembly plans that take into account 
 
 * [Soft Vortex Gripper for Dexterous Manipulation using Hand-Like Robots](https://doi.org/10.1109/ICRA57385.2026.11696920)
     <img class='project-figure' src='/images/hand_f.jpg' alt='Vortex airflow in robot fingertips adds adhesion, so the hand can pick up a single card and pull out a Jenga block' width='1200' height='401'>
-* [ARTiS: Adaptive Robotic Gripper for Enhanced Tool Manipulation in Assembly and Disassembly Applications](https://romanmykhailyshyn.github.io/artis/)
+* [ARTiS: Adaptive Robotic Gripper for Enhanced Tool Manipulation in Assembly and Disassembly Applications](https://romanmykhailyshyn.github.io/artis/), listed among the [open-source hardware designs](https://www.robot-manipulation.org/hardware) on robot-manipulation.org
     <img class='project-figure project-figure--right' src='/images/ARTiS_w.jpg' alt='Human hand grasping a hammer and a screwdriver, next to the ARTiS gripper holding a screwdriver with its jamming palm and adaptive fingertips' width='1200' height='653'>
 * [STIFF: Sectional Three-Dimensional Interactive Fin-Ray Fingers: Design, Grasping, and Learning in Robotics](https://romanmykhailyshyn.github.io/stiff/)
     <a href='https://romanmykhailyshyn.github.io/stiff/#figure-1'><img class='project-figure project-figure--top' src='/images/STIFF_figure1.webp' alt='STIFF fingers grasping a pear, a digital twin showing deformation and a sensorized YCB orange, each with its results' width='1600' height='1078'></a>

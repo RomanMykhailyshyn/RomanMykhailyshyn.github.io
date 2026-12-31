@@ -1,0 +1,43 @@
+- heading: "A part that changes its shape"
+  text:
+    - "Dish antennas are pressed from flat blanks. After the press the blank is curved, so the shape of the part changes in the middle of the process. Often the robot then has to change its gripper, and this costs time."
+    - "This gripper adapts to the part. Three Bernoulli grippers hang on joints and springs at a T-shaped frame, and each of them turns until it lies parallel to the curved surface. A small air sensor on the frame checks at the same time if the antenna has the right shape."
+  figures:
+    - src: /images/papers/savkiv2021gripping-1.webp
+      alt: "Five technical drawings with numbered parts"
+      caption: "The gripper with its details: view from above (a), from the side (b), one of the Bernoulli grippers (c) and the sensor (e)."
+      source: "Fig. 1 of the paper, CC BY 4.0"
+      size: 1361x1000
+      wide: true
+- heading: "How much does the curvature cost?"
+  text:
+    - "The authors simulated the air flow between a flat gripper with a radius of 30 mm and surfaces with different curvature."
+  points:
+    - "The flatter the surface, the higher the force. From a radius of 0.6 m to 1.8 m it grows by 13 to 37%, after that only by 2 to 4%."
+    - "For antennas of 0.85 to 1.05 m, the most curved ones, one gripper lifts 39% less than on a flat sheet."
+    - "The frame costs little: its lifting force is only 3 to 7% lower than the sum of the forces of the grippers."
+  figures:
+    - src: /images/papers/savkiv2021gripping-2.webp
+      alt: "Line chart with two curves that rise and become flat at a radius of about 2 m"
+      caption: "Force of one gripper on surfaces with different radii, for two gaps."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 1000x459
+    - src: /images/papers/savkiv2021gripping-3.webp
+      alt: "Line chart with three curves that almost coincide: high in the center, then below zero"
+      caption: "Air pressure on surfaces with a radius of 0.8, 1.2 and 2 m. Below zero the part is pulled up."
+      source: "Fig. 4 of the paper, CC BY 4.0"
+      size: 983x577
+- heading: "Measuring with air"
+  text:
+    - "The sensor blows air at the surface through a small nozzle and measures the pressure in it. If the antenna is a little too high or too low, the pressure changes. For gaps between 0.05 and 0.2 mm this change is almost linear, so the deviation can be calculated easily. The shape is checked while the robot holds the part, and the process can be adjusted quickly. This also means less scrap."
+  figures:
+    - src: /images/papers/savkiv2021gripping-4.webp
+      alt: "Section drawing of a sensor with a cone-shaped nozzle and two connections on top"
+      caption: "The air sensor in section."
+      source: "Fig. 9 of the paper, CC BY 4.0"
+      size: 595x588
+    - src: /images/papers/savkiv2021gripping-5.webp
+      alt: "Line chart with two falling curves that become flat at 0.2 to 0.25 mm"
+      caption: "Pressure in the sensor for different distances to the antenna, at two supply pressures."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 988x592

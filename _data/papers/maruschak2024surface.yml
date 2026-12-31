@@ -1,0 +1,41 @@
+- heading: "The camera sees what the lamp shows"
+  text:
+    - "Steel sheets are often scratched when they are rolled. Neural networks can find such defects on pictures. But the picture depends on the light: a scratch that is easy to see under one lamp can disappear under another."
+    - "This paper changes only the light and looks at how the answer of the network changes."
+  figures:
+    - src: /images/papers/maruschak2024surface-1.webp
+      alt: "Photo of a black box, a camera and lamps on a table with labels"
+      caption: "The setup: a dark box, a camera, a lamp, an LED module and a light meter."
+      source: "Fig. 2 of the paper, CC BY 4.0"
+      size: 1000x742
+- heading: "One plate, many levels of light"
+  text:
+    - "A metal plate with scratches made for the test lay in a dark box. The authors took pictures with an LED module and with an incandescent lamp, from very dark to bright (20 to 324 lx)."
+    - "The network had learned from 11,000 pictures of rolled steel. It marks every pixel that belongs to a scratch."
+  figures:
+    - src: /images/papers/maruschak2024surface-2.webp
+      alt: "Four photos of a metal plate from bright to dark and below them the white lines of the recognized scratches"
+      caption: "LED light at 324, 159, 64 and 37 lx (top) and the scratches found by the network (bottom)."
+      source: "Fig. 11 of the paper, CC BY 4.0"
+      size: 1000x706
+    - src: /images/papers/maruschak2024surface-3.webp
+      alt: "Four brownish photos of a metal plate from bright to dark and below them the recognized scratches"
+      caption: "The same plate with an incandescent lamp at 270, 149, 70 and 36 lx. Most vertical scratches are missing."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 1000x713
+- heading: "Bright enough, but not too bright"
+  points:
+    - "Below about 150 lx most scratches were missed."
+    - "The best agreement with an expert was reached at 196 lx (a value of 0.93, where 1 is perfect)."
+    - "Above about 250 lx the network marked small spots that are not defects."
+    - "The lamp itself matters too. With the incandescent lamp, the network found almost no vertical scratches. The authors suppose that its training pictures looked more like the ones with LED light."
+  figures:
+    - src: /images/papers/maruschak2024surface-4.webp
+      alt: "Two bar charts, the bars rise with the brightness and then stay almost the same"
+      caption: "Area recognized as scratches at different brightness: LED (a) and incandescent lamp (b)."
+      source: "Fig. 13 of the paper, CC BY 4.0"
+      size: 1600x504
+      wide: true
+- heading: "Why it matters"
+  text:
+    - "Better light helps without any change to the network. The method shows which brightness is best before the system starts to work. The exact numbers are valid for this plate and this network."

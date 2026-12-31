@@ -1,0 +1,30 @@
+- heading: "A night sky in a café"
+  text:
+    - "About 1300 small LED lamps on the ceiling of a café imitate a night sky. Their light should become weaker in steps, to a half, a quarter and a sixth. But simple LED lamps of this kind have no built-in control for the brightness."
+  figures:
+    - src: /images/papers/belyakova2019usage-1.webp
+      alt: "Ceiling covered with rows of small round lamps"
+      caption: "The café ceiling with LED lamps."
+      source: "Fig. 1 of the authors' manuscript, © 2019 IEEE"
+      size: 936x695
+- heading: "One transformer for all lamps"
+  text:
+    - "The authors do not change the lamps. They lower the supply voltage for the whole ceiling in steps, with one transformer that has several outputs and a switch. The circuit is simple and cheap."
+    - "The voltage must not become too low, otherwise the lamps go out. Therefore the paper calculates how the light of a lamp depends on the voltage, using the data of its LEDs."
+  figures:
+    - src: /images/papers/belyakova2019usage-2.webp
+      alt: "Line chart: the light rises almost evenly from zero at about 80 volts to 100% at 220 volts"
+      caption: "Light of a lamp at different supply voltages, compared with 220 V."
+      source: "Fig. 6 of the authors' manuscript, © 2019 IEEE"
+      size: 833x665
+- heading: "What works and what does not"
+  points:
+    - "The light can be reduced up to six times. The lamps stay on even if the supply voltage drops by another 10%."
+    - "At the nominal voltage, the harmonic factor of the current is 0.4 to 0.5. It shows how far the current is from a smooth wave."
+    - "Below 100 V it reaches 0.9. At low voltage the current may therefore exceed the limits for the quality of electric energy."
+  figures:
+    - src: /images/papers/belyakova2019usage-3.webp
+      alt: "Two oscilloscope screens: at the lower voltage the current flows only in short peaks"
+      caption: "Voltage (1) and current (2) of a lamp at 220 V (a) and at 69.9 V (b)."
+      source: "Oscillogram from the authors' manuscript, © 2019 IEEE"
+      size: 657x1000

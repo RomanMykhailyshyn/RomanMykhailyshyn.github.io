@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2018-Modeling of Bernoulli gripping device orientation when manipulating objects along the arc-4
 excerpt: ''
 date: 2018-03-01
+last_modified_at: 2026-12-31
 venue: 'International Journal of Advanced Robotic Systems'
 paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2018). &quot;Modeling of Bernoulli Gripping Device Orientation when Manipulating Objects Along the Arc.&quot; <i>International Journal of Advanced Robotic Systems</i>. 15(2), 1729881418762670. https://doi.org/10.1177/1729881418762670.'

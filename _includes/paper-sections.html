@@ -1,0 +1,39 @@
+{% comment %}
+  The longer description of a paper: sections with text, results and figures. Written in _data/papers/<cite_key>.yml:
+    - heading: "Why fabric is hard to grip"
+      text:
+        - "A paragraph."
+      points:                        a list of results (optional)
+        - "One sentence with one result."
+      figures:                       pictures of this section (optional)
+        - src: /images/papers/mykhailyshyn2023gripping-1.webp
+          alt: "what the picture shows, for people who cannot see it"
+          caption: "what it means"
+          source: "Fig. 10 of the paper, © 2022 IEEE"
+          size: 520x954              width x height of the file
+          wide: true                 over the full width (optional; a single picture is always wide)
+      videos:                        YouTube videos of this section (optional)
+        - youtube: "EPyknf2_78Q"     the last part of the address of the video
+          caption: "what the video shows"
+  Use: include paper-sections.html paper=page
+{% endcomment %}
+{% assign paper_sections = site.data.papers[include.paper.cite_key] %}
+{% for section in paper_sections %}
+<h2 id="{{ section.heading | slugify }}">{{ section.heading | escape_once }}</h2>
+{% for paragraph in section.text %}<p>{{ paragraph | escape_once }}</p>
+{% endfor %}{% if section.points %}<ul class="related-works">
+{% for point in section.points %}<li>{{ point | escape_once }}</li>
+{% endfor %}</ul>
+{% endif %}{% if section.figures %}<div class="paper-figures">
+{% for figure in section.figures %}{% assign size = figure.size | split: "x" %}<figure{% if figure.wide %} class="paper-figures__wide"{% endif %}>
+<a href="{{ base_path }}{{ figure.src }}"><img src="{{ base_path }}{{ figure.src }}" alt="{{ figure.alt | escape_once }}" width="{{ size[0] }}" height="{{ size[1] }}" loading="lazy"></a>
+<figcaption>{{ figure.caption | escape_once }} <span class="paper-figures__source">{{ figure.source | escape_once }}.</span></figcaption>
+</figure>
+{% endfor %}</div>
+{% endif %}{% if section.videos %}<div class="paper-figures">
+{% for video in section.videos %}<figure>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/{{ video.youtube }}" title="{{ video.caption | escape_once }}" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption>{{ video.caption | escape_once }}</figcaption>
+</figure>
+{% endfor %}</div>
+{% endif %}{% endfor %}

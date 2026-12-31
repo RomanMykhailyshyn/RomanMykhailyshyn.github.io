@@ -1,0 +1,32 @@
+- heading: "When the object hangs at an angle"
+  text:
+    - "A Bernoulli gripper holds a flat object with a thin layer of air. If the center of mass lies exactly under the gripper, the object stays parallel to it. Often it does not: the object is uneven, the robot takes it beside the center, or the gripper turns during the movement."
+    - "Then the object tilts, and the gap gets the shape of a wedge, narrow on one side and wide on the other. The pressure becomes uneven, and the gripper holds the object less reliably."
+  figures:
+    - src: /images/papers/savkiv2019gasdynamic-1.webp
+      alt: "Three drawings of a Bernoulli gripper above a tilted flat object"
+      caption: "Three cases of a displaced center of mass: an uneven object (a), an object that is not centered (b) and a gripper that turns (c)."
+      source: "Fig. 1 of the paper, © 2018 Elsevier"
+      size: 474x1000
+- heading: "Formulas for a tilted object"
+  text:
+    - "The authors simulated the air in the wedge-shaped gap and saw that it still flows outward almost in straight lines. From this they derived formulas for the pressure at every point, the lifting force and the torque. With them one can calculate how large the gap is and how far an object with a certain weight tilts."
+    - "The formulas are valid for nozzles with a radius of 0.5 to 4 mm, supply pressures of 50 to 600 kPa and gaps of 0.15 to 0.4 mm."
+- heading: "The experiment"
+  text:
+    - "A plate with extra weights was held by a gripper at 300 kPa. Its center of mass was moved up to 30 mm away from the middle, and two gauges measured the gap on both sides."
+  points:
+    - "The measured gap and tilt differed from the calculated ones by no more than 15%."
+    - "An object of 8 N can be held well if its center of mass is displaced by no more than 8 mm. With 12 N, any displacement is a problem."
+    - "If the center of mass cannot be under the gripper, the paper suggests several grippers on one frame, a stronger gripper or lower acceleration of the robot."
+  figures:
+    - src: /images/papers/savkiv2019gasdynamic-2.webp
+      alt: "Photo of a metal stand with a gripper, two dial gauges and tubes, with labels"
+      caption: "The test stand. The two round gauges measure the gap on the left and on the right."
+      source: "Fig. 8 of the paper, © 2018 Elsevier"
+      size: 843x824
+    - src: /images/papers/savkiv2019gasdynamic-3.webp
+      alt: "Line chart: the gap and the tilt grow with the displacement, the calculated values are close to the measured ones"
+      caption: "Measured (red) and calculated (blue) gap h and tilt δ, when the center of mass is displaced by L."
+      source: "Fig. 10 of the paper, © 2018 Elsevier"
+      size: 1000x652

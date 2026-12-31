@@ -49,8 +49,8 @@ layout: default
 
       <section class="page__content{% if page.collection == "posts" or page.collection == "talks" %} page__content--photos{% endif %}" itemprop="text">
         {% include brief.html paper=page %}
-        {% include key-points.html paper=page %}
-        {% include lazy-media.html html=content %}
+        {% include paper-sections.html paper=page %}
+        {% if page.cite_key %}{% include talk-text.html html=content %}{% else %}{% include lazy-media.html html=content %}{% endif %}
         {% if page.cite_key %}{% include bibtex.html %}{% endif %}
         {% include related-works.html paper=page %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}

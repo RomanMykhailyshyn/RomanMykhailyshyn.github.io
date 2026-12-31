@@ -1,0 +1,43 @@
+- heading: "Around the corner"
+  text:
+    - "Robots often carry parts along an arc. There, a part is pushed outward during the whole movement, not only when the robot speeds up or brakes. A Bernoulli gripper that stays horizontal must hold against this force all the time with compressed air."
+    - "This paper calculates how the robot has to tilt the gripper at every moment of the arc, so that the forces press the part against the gripper. The arc has three sections: speeding up, steady movement and slowing down."
+  figures:
+    - src: /images/papers/savkiv2018modeling-1.webp
+      alt: "Drawing of a cylinder with a rising arc and coordinate axes"
+      caption: "The arc of the example. The part is lifted while it moves around the vertical axis."
+      source: "Fig. 3 of the paper, CC BY 4.0"
+      size: 740x729
+    - src: /images/papers/savkiv2018modeling-2.webp
+      alt: "Line chart with a blue curve that rises in steps and a red curve with two small bumps"
+      caption: "The two angles of the gripper during the movement. The tilt (red) changes only while speeding up and slowing down."
+      source: "Fig. 8 of the paper, CC BY 4.0"
+      size: 1000x515
+- heading: "The gripper almost for free"
+  text:
+    - "The example is a part of 1 kg on an arc with a radius of 0.8 m, lifted by 0.5 m in 1.9 seconds."
+  points:
+    - "With a horizontal gripper, up to 20 N are needed, and the gripper uses about as much energy as the robot."
+    - "With the best angles, the calculated force is below zero during the whole movement: the part would stay on the gripper even without suction."
+    - "The robot itself needs 19% more energy for the extra turning. In total the transport still takes 41% less: 1140 J instead of 1937 J."
+  figures:
+    - src: /images/papers/savkiv2018modeling-3.webp
+      alt: "Line chart with two peaks, 20 newtons at the start and 16 newtons at the end"
+      caption: "Smallest holding force with a horizontal gripper."
+      source: "Fig. 12 of the paper, CC BY 4.0"
+      size: 1000x667
+    - src: /images/papers/savkiv2018modeling-4.webp
+      alt: "Line chart: the solid curve reaches about 1900 joules, the dashed one about 1100"
+      caption: "Total energy of robot and gripper. Solid line: horizontal gripper. Dashed line: best angles."
+      source: "Fig. 14 of the paper, CC BY 4.0"
+      size: 1000x510
+- heading: "Heavier parts and wider arcs"
+  text:
+    - "With a horizontal gripper, the necessary force grows with the mass of the part and with the radius of the arc. With the best angles it is the other way round: the part is pressed on more firmly. This is a disadvantage for parts that bend easily. The model also assumes that the center of mass lies in the middle of the gripper."
+  figures:
+    - src: /images/papers/savkiv2018modeling-5.webp
+      alt: "Line chart with three curves above zero with two peaks and three curves below zero"
+      caption: "Holding force for three radii of the arc. Upper curves: horizontal gripper. Lower curves: best angles."
+      source: "Fig. 16 of the paper, CC BY 4.0"
+      size: 1600x819
+      wide: true

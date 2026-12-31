@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2021-Gripping Devices of Industrial Robots for Manipulating Offset Dish Antenna Billets and Controlling their Shape
 excerpt: ''
 date: 2021-03-30
+last_modified_at: 2026-12-31
 venue: 'Transport'
 paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, P. Maruschak, V. Kyrylovych, F. Duchon, & Ľ. Chovanec, (2021). &quot;Gripping Devices of Industrial Robots for Manipulating Offset Dish Antenna Billets and Controlling their Shape.&quot; <i>Transport</i>. 36(1), 63-74. https://doi.org/10.3846/transport.2021.14622.'

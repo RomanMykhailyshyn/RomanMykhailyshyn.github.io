@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2025-Aerial medical platform for soldiers and civils evacuation – Concept, implementation plan and assessment of adaptation possibility of existing technologies
 excerpt: ''
 date: 2025-01-01
+last_modified_at: 2026-12-31
 venue: 'Advances in Science and Technology Research Journal'
 paperurl: 'https://doi.org/10.12913/22998624/195344'
 citation: 'Krzysztof Puchała, Grzegorz Moneta, Daniel Lichoń, Rafał Grzejda, Arkadiusz Bednarz, Witold Mielniczek, Marian Łopatka, Elżbieta Szymczyk, Sergii Ignatovych, and Roman Mykhailyshyn, (2025). &quot;Aerial medical platform for soldiers and civils evacuation – Concept, implementation plan and assessment of adaptation possibility of existing technologies.&quot; <i>Advances in Science and Technology Research Journal</i>. 19(2), 28-50. https://doi.org/10.12913/22998624/195344.'
@@ -11,6 +12,7 @@ authors: ["Krzysztof Puchała", "Grzegorz Moneta", "Daniel Lichoń", "Rafał Grz
 cite_key: puchala2025aerial
 kind: journal article
 online: 2024-10-29
+license: CC BY 4.0
 topics: [motion]
 takeaway: "A concept for a drone that picks up a wounded person and flies them to medical care, with a review of the technology that already exists."
 question: "Could a drone pick up a wounded person and bring them to medical care?"

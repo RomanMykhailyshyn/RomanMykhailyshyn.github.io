@@ -1,0 +1,37 @@
+- heading: "A pair of an electron and a hole"
+  text:
+    - "In a semiconductor, an electron can leave its place. The empty place, called a hole, behaves like a positive charge. The two attract each other and can form a pair, the exciton."
+    - "This paper calculates excitons in a stack of nitride layers that are only a few nanometers thin. Such a stack had been built before by others as one stage of an infrared detector (quantum cascade detector). In these materials a strong electric field exists inside the layers, and it changes the energy of every electron and hole."
+  figures:
+    - src: /images/papers/boyko2022excitons-1.webp
+      alt: "Chart of energy over position in nanometers with many wave-shaped lines between the walls of the layers"
+      caption: "Energy of the electrons (top) and holes (bottom) across the layers. The electric field tilts the steps."
+      source: "Fig. 1 of the paper, Ukrainian Journal of Physical Optics, 2022"
+      size: 1000x784
+- heading: "Two ways to the same answer"
+  text:
+    - "Usually a variational method is used: one assumes a form of the solution and adjusts it until the energy is as low as possible. It was not known how well this works with strong internal fields. The authors therefore developed a second, iterative method and compared the two."
+  points:
+    - "If each layer is divided into 8 or 10 parts, the iterative method reaches the value of the direct numerical calculation."
+    - "With 2 or 4 parts it does not settle on one value."
+  figures:
+    - src: /images/papers/boyko2022excitons-2.webp
+      alt: "Chart with five zigzag lines, the upper ones reach the horizontal black line"
+      caption: "The iterative method approaches the exact value (black line) only if the layers are divided finely enough."
+      source: "Fig. 2 of the paper, Ukrainian Journal of Physical Optics, 2022"
+      size: 940x696
+- heading: "What the calculation shows"
+  points:
+    - "The internal electric field has the strongest influence on the energy levels."
+    - "The pair of the first electron state and the first hole state is bound most strongly."
+    - "Pairs with heavy holes react more strongly to a change of the layer thickness than pairs with light holes."
+  figures:
+    - src: /images/papers/boyko2022excitons-3.webp
+      alt: "Two charts with four pairs of colored curves over the layer thickness"
+      caption: "Binding energy (a) and energy (b) of the excitons for different layer thickness: light holes (solid) and heavy holes (dashed)."
+      source: "Fig. 5 of the paper, Ukrainian Journal of Physical Optics, 2022"
+      size: 1600x649
+      wide: true
+- heading: "What it is good for"
+  text:
+    - "The strength of the light transitions was calculated as well. Such results help to choose the layers of a detector before it is made. The paper is theoretical and contains no new measurements."

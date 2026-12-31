@@ -49,7 +49,6 @@ The abstract of the paper.
 | `basis` | What the summary was written from: for example `full text`, `abstract` or `preprint` |
 | `preprint` | Address of the preprint, only if it is the same work: `preprint: "https://arxiv.org/abs/2501.05198"` |
 | `pdf`, `license` | `pdf: /publication/mykhailyshyn2027title.pdf` and `license: CC BY 4.0`. Only for open access papers, see below. |
-| `key_points`, `figures` | For papers that are not open access, see below. |
 | `related_works` | Up to three papers of this site, by `cite_key`. May be left out. |
 
 **Conference paper:** use `collection: talks`, `permalink: /talks/2027-ShortName`, the name of the event in `venue`,
@@ -64,23 +63,41 @@ When the paper is published, keep the file, its `permalink` and `cite_key`, remo
 **Open access paper** (the paper or the publisher names an open license such as CC BY): put the PDF of the publisher into the folder `publication` (conference papers: `talks`), named like the
 `cite_key`. This is the folder of the page; Google Scholar needs both in the same one. The page then shows the button "PDF".
 
-**Paper that is not open access, or without a named license** (most IEEE papers): no PDF. Write what matters most in `key_points`, and show up to two figures
-from the paper. The pictures belong into `images/papers`:
+**Paper that is not open access, or without a named license** (most IEEE papers): no PDF, only the description below.
+
+**Description with figures:** each paper can have a file `_data/papers/<cite_key>.yml`. It tells in simple words what the problem is,
+how the solution works, what was found and where it helps. Papers with you as the first author get more text and figures than the others.
+The pictures belong into `images/papers`:
 
 ```yaml
-key_points:
-  - "One sentence with one result."
-figures:
-  - src: /images/papers/mykhailyshyn2027title-1.webp
-    alt: "What the picture shows, for people who cannot see it"
-    caption: "What it means."
-    source: "Fig. 3 of the paper, © 2027 IEEE"
-    size: 1000x750
-    wide: true
+- heading: "Why fabric is hard to grip"
+  text:
+    - "A paragraph."
+    - "Another paragraph."
+  points:
+    - "One sentence with one result."
+  figures:
+    - src: /images/papers/mykhailyshyn2027title-1.webp
+      alt: "What the picture shows, for people who cannot see it"
+      caption: "What it means."
+      source: "Fig. 3 of the paper, © 2027 IEEE"
+      size: 1000x750
+      wide: true
+  videos:
+    - youtube: "EPyknf2_78Q"
+      caption: "What the video shows."
+- heading: "The next section"
+  text:
+    - "A paragraph."
 ```
 
-`size` is the width and height of the file. `wide: true` shows the picture over the full width; leave it out for two pictures
-beside each other.
+Put every text in double quotes. `points`, `figures` and `videos` may be left out. `size` is the width and height of the file.
+`wide: true` shows the picture over the full width; leave it out for two pictures beside each other. A single picture or video is always wide.
+`youtube` is the last part of the address of the video.
+Use only figures that the authors made themselves, and name the source: `CC BY 4.0`, or the copyright line of the publisher.
+Numbers and results must come from the paper.
+
+**Photo or video of a talk:** in the file of the talk it comes first, then the abstract after the word `Abstract: `. The page gives both a heading.
 
 **2. Check the file:**
 

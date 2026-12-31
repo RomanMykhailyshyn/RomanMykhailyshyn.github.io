@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2019-Control of a small quadrotor for swarm operation
 excerpt: ''
 date: 2019-02-01
+last_modified_at: 2026-12-31
 venue: 'Journal of Electrical Engineering'
 paperurl: ''
 citation: 'A. Trizuljak, F. Duchoň, J. Rodina, A. Babinec, M. Dekan, R. Mykhailyshyn, (2019). &quot;Control of a Small Quadrotor for Swarm Operation.&quot; <i>Journal of Electrical Engineering</i>. 70(1). 3 - 15. https://doi.org/10.2478/jee-2019-0001.'

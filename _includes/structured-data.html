@@ -131,6 +131,8 @@
       "creativeWorkStatus": "Preprint",
       {% else %}"isPartOf": {{ source_part | strip }},
       {% endif %}
+      {% assign paper_pictures = site.data.papers[page.cite_key] | map: "figures" | compact %}
+      {% if paper_pictures.size > 0 %}"image": [{% for picture in paper_pictures %}{{ picture.src | absolute_url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],{% endif %}
       {% if page.license %}"license": "https://creativecommons.org/licenses/{{ page.license | remove: "CC " | downcase | replace: " ", "/" }}/",{% endif %}
       {% if page.pdf %}"isAccessibleForFree": true,
       "encoding": { "@type": "MediaObject", "contentUrl": {{ page.pdf | absolute_url | jsonify }}, "encodingFormat": "application/pdf" },{% endif %}

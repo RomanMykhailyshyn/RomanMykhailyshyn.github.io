@@ -1,0 +1,71 @@
+- heading: "Why grippers need a map"
+  text:
+    - "Robots get better every year, but grasping is still one of the things that slow down automation. There are many grippers that work with air, from simple suction cups to devices that hold an object without touching it. Until now there was no complete system that puts them in order. Earlier reviews often showed all of them as one type, the suction cup."
+    - "This paper sorts them. It looks at scientific papers, patents and products, and asks the same questions about each gripper: How does it touch the object? How does it center it? How many grippers work together? How is it controlled, and how is it fixed to the robot?"
+  figures:
+    - src: /images/papers/mykhailyshyn2022systematic-1.webp
+      alt: "Chart with ten rows, for example type, contact type, working range and number of grippers"
+      caption: "The general classification: ten features that every pneumatic gripper has."
+      source: "Fig. 10 of the paper, CC BY 4.0"
+      size: 954x1000
+      wide: true
+    - src: /images/papers/mykhailyshyn2022systematic-2.webp
+      alt: "Three drawings of a gripper on an object, on small stops and floating above the object"
+      caption: "The first question: does the gripper touch the object? Contact, little contact or no contact at all."
+      source: "Fig. 5 of the paper, CC BY 4.0"
+      size: 1000x285
+      wide: true
+- heading: "Vacuum grippers"
+  text:
+    - "The best known type holds an object with a suction cup. The review compares the ways to create the vacuum: by pressing the cup on the object, with a piston, with an ejector that uses compressed air, or with a pump. It also compares shapes and materials of the cups, because a cup for a flat plate looks different from one for a piece of meat."
+    - "Their weak points are porous and rough objects, where air gets in under the cup."
+  figures:
+    - src: /images/papers/mykhailyshyn2022systematic-3.webp
+      alt: "Drawings of suction cups with different sources of vacuum"
+      caption: "Ways to create a vacuum under a cup: without a pump, with a piston, with an ejector, and with a pump or a fan."
+      source: "Fig. 11 of the paper, CC BY 4.0"
+      size: 1000x481
+    - src: /images/papers/mykhailyshyn2022systematic-4.webp
+      alt: "Chart with five rows, among them the source of the vacuum, the type and the material of the cup"
+      caption: "The classification of vacuum grippers."
+      source: "Fig. 24 of the paper, CC BY 4.0"
+      size: 1000x894
+- heading: "Jet grippers"
+  text:
+    - "Jet grippers do the opposite: they blow air out. The fast air creates a vacuum above the object and lifts it, often without contact. To this family belong Bernoulli grippers, ejection grippers, vortex grippers, in which the air rotates, and support grippers for small parts. They suit thin, fragile, hot or porous objects."
+    - "The review shows how the nozzles differ: one or many, straight or curved, with air that flows parallel to the surface, straight down or at an angle. Special shapes can also hold round objects such as tubes."
+  figures:
+    - src: /images/papers/mykhailyshyn2022systematic-5.webp
+      alt: "Drawings of four grippers with different nozzles in section and from below"
+      caption: "Nozzles of jet grippers can be round, straight, or curved, open or closed."
+      source: "Fig. 31 of the paper, CC BY 4.0"
+      size: 858x1000
+    - src: /images/papers/mykhailyshyn2022systematic-6.webp
+      alt: "Three drawings of grippers on a flat, a round and a curved object"
+      caption: "The same principle for flat, cylindrical and freely shaped objects."
+      source: "Fig. 35 of the paper, CC BY 4.0"
+      size: 1000x446
+    - src: /images/papers/mykhailyshyn2022systematic-7.webp
+      alt: "Chart with five rows, among them the method, the shape and the number of the nozzles"
+      caption: "The classification of jet grippers."
+      source: "Fig. 37 of the paper, CC BY 4.0"
+      size: 1202x651
+      wide: true
+- heading: "Combined grippers"
+  text:
+    - "Many tasks need two abilities at once. A suction cup can catch an object from a distance and an air cushion can then hold it without contact. Soft fingers can bring a suction cup to the right place. The review sorts such combinations by what is combined and by what each part does: gripping, turning or both."
+- heading: "Where the field is going"
+  text:
+    - "At the end the authors look ahead. In factories, where the robot knows exactly where everything is, the aim is to be faster, more precise and to use less energy. In homes, warehouses and hospitals the robot does not know its surroundings. There, grippers have to be soft, universal and safe next to people."
+    - "The review names the directions that will grow: 3D-printed, modular and collaborative grippers, new materials and effects, medical and bionic grippers, and simulation of the whole gripping process. For an engineer it is a starting point: from the object to the type of gripper, and from there to the literature."
+  figures:
+    - src: /images/papers/mykhailyshyn2022systematic-8.webp
+      alt: "Chart: gripping accuracy, adaptability and energy efficiency, with ways such as optimization and new materials"
+      caption: "When the surroundings are known: the challenges and the ways to solve them."
+      source: "Fig. 48 of the paper, CC BY 4.0"
+      size: 1000x385
+    - src: /images/papers/mykhailyshyn2022systematic-9.webp
+      alt: "Chart: accuracy, adaptability and collaboration with humans, with ways such as medical, flexible and universal grippers"
+      caption: "When the surroundings are unknown: other challenges and other solutions."
+      source: "Fig. 49 of the paper, CC BY 4.0"
+      size: 1000x385

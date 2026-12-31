@@ -1,0 +1,50 @@
+- heading: "Why a contactless gripper needs pads"
+  text:
+    - "A Bernoulli gripper pulls an object with fast air and does not touch it. But when the robot moves sideways, the object would simply slide away. That is why most of these grippers have small rubber pads on their surface, called friction elements. The object rests on them, and friction holds it."
+    - "The pads stand in the way of the air, though, and the air is what creates the force. The paper asks where they should be, what shape they should have and how many of them a gripper can take. It compares a classic flat gripper with an improved one that has a rounded nozzle and a partly curved surface. Both have a diameter of 60 mm."
+- heading: "Where: as far out as possible"
+  text:
+    - "Near the nozzle the air is fast and the gap has little space. Pads that stand there block the air so much that the gripper pushes the object away instead of pulling it. The farther out the pads are, the less they disturb. At 24 mm from the center, three pads leave the flat gripper with 15.3 N and the improved one with 35.5 N."
+  figures:
+    - src: /images/papers/mykhailyshyn2021substantiation-1.svg
+      alt: "Line chart: pads closer than 7 to 10 mm to the center make the force negative, and beyond 15 mm the force almost reaches the value without pads"
+      caption: "Lifting force for different distances of the pads from the center of the gripper."
+      source: "Chart drawn for this website from the values in Fig. 8 of the paper"
+      size: 720x400
+      wide: true
+- heading: "Which shape: nothing the air can swirl behind"
+  text:
+    - "Manufacturers often use round pads or pads shaped like a piece of a ring. In the simulation the air swirls behind a round pad, and the vacuum there becomes weaker. A smooth shape avoids this. For the flat gripper the best pad is a circle with two straight lines that meet at the edge, like a drop. For the improved gripper it is half of an ellipse that becomes wider toward the edge. It gave 35.8 N."
+  figures:
+    - src: /images/papers/mykhailyshyn2021substantiation-2.svg
+      alt: "Three drawings of a pad at the edge of the gripper with arrows for the air: a circle, half of an ellipse, and a drop"
+      caption: "The three shapes that were compared. The air flows from the center (bottom) to the edge (top). Behind the circle it swirls."
+      source: "Drawing made for this website after Fig. 11 and 14 of the paper"
+      size: 720x330
+      wide: true
+- heading: "How many: three, or many more"
+  text:
+    - "For the flat gripper the answer is simple. It should have only three pads, because every pad takes space away from the air. With 17 pads only about 5 N of the 17 N are left."
+    - "The improved gripper is different. Its surface is curved where the pads stand, so there is more room for the air. With up to 15 elliptical pads the force even grows. They cover 73% of the gap at the edge, and the gripper is 7% stronger than without pads."
+    - "Many pads spread the load. This helps with flexible and fragile objects, which would bend or break on three points."
+  figures:
+    - src: /images/papers/mykhailyshyn2021substantiation-3.svg
+      alt: "Line chart: the force of the gripper with the rounded nozzle stays at 36 to 39 newtons, the force of the flat gripper falls from 17 to 5 newtons"
+      caption: "Lifting force for different numbers of pads."
+      source: "Chart drawn for this website from the values in Fig. 15 of the paper"
+      size: 720x366
+      wide: true
+- heading: "How rough: at least 0.5"
+  text:
+    - "When the robot moves to the side, only friction keeps the object in place. The less friction there is, the stronger the gripper has to pull. The paper gives a formula for this. When the robot speeds up quickly (6 m/s²), an object of 2 kg needs about 140 N with a friction coefficient of 0.1, but only 44 N with 0.5."
+    - "Above 0.5 the force changes little. So the material of the pads should be chosen for the object. Usually it is rubber of different hardness or silicone."
+  figures:
+    - src: /images/papers/mykhailyshyn2021substantiation-4.svg
+      alt: "Line chart of three curves that fall steeply up to a friction coefficient of about 0.3 and then become flat"
+      caption: "Lifting force needed for an object of 2 kg that moves to the side."
+      source: "Chart calculated for this website with the formula and the values of Fig. 18 of the paper"
+      size: 720x386
+      wide: true
+- heading: "What to remember"
+  text:
+    - "The usual pads are not the best ones: position, shape and number have to fit the gripper. All results come from airflow simulations. The same question came back later with softer objects: the vortex gripper for tissue also needed small friction elements to stop the tissue from slipping."
