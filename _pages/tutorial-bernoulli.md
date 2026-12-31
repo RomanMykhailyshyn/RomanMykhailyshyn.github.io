@@ -36,6 +36,15 @@ A Bernoulli gripper lifts objects with compressed air and hardly touches them. I
 
 This page explains how the gripper works, when it is the right choice and how to design one. Most numbers come from our own simulations and experiments, and each one is linked to its paper.
 
+<div class="brief" markdown="1">
+## The short answer
+
+* **When to use it.** For flat objects that are thin, fragile, hot or flexible ([Mykhailyshyn et al., Transport, 2022][transport-2022]). For small objects that are soft, curved or uneven, look at the [vortex gripper](/vortex-gripper/) first.
+* **How to design it.** Round the edges of the nozzle. In our simulations, this gave 30 to 50% more lifting force for 4 to 8% more air ([Mykhailyshyn et al., Machines, 2023][machines-2023]). For a nozzle of 6&nbsp;mm diameter at a supply pressure of 300&nbsp;kPa, the best outer diameter was 50&nbsp;mm and the best gap was 0.3&nbsp;mm ([Mykhailyshyn et al., Machines, 2023][machines-2023]).
+* **How much it lifts.** In our tests at 300&nbsp;kPa, with a gripper diameter of 60&nbsp;mm and a gap of 0.4&nbsp;mm, an aluminum gripper lifted with 30&nbsp;N and the best 3D-printed gripper with 24&nbsp;N ([Mykhailyshyn et al., Robotics, 2022][robotics-2022]).
+* **What to keep in mind.** The gripper must come very close: it grips only from a distance of 0.2 to 2&nbsp;mm, depending on the weight of the object ([Mykhailyshyn and Xiao, Applied Sciences, 2022][applsci-2022]). Fabric vibrates in the air jet, so it needs a gripper with an insert against vibration ([Mykhailyshyn et al., IEEE T-ASE, 2023][tase-2023]).
+</div>
+
 ## How it works
 
 <div class="guide-split">
