@@ -36,9 +36,9 @@ This tutorial is about flat pieces of fabric that a robot lifts by one edge, for
 <div class="brief" markdown="1">
 ## The short answer
 
-* **Gripper.** If the fabric lets air through, use a jet gripper with a grid. For airtight sheets, such as leather or film, a suction cup is enough.
-* **Movement.** Do not lift the piece straight up. Move and turn the gripper at the same time, so that it always points along the hanging fabric.
-* **Pressure.** Find the lowest pressure by trying. Our 11 materials needed 30 to 320&nbsp;kPa. The [table below](#starting-values-for-the-pressure) gives you a value to start with.
+* **Gripper.** If the fabric lets air through, use a jet gripper with a grid ([Mykhailyshyn et al., IEEE T-ASE, 2023][tase-2023]). For airtight sheets, such as leather or film, a suction cup is enough ([Mykhailyshyn et al., RCIM, 2027][rcim-2027]).
+* **Movement.** Do not lift the piece straight up. All four fabrics in our test fell off that way ([Mykhailyshyn et al., RCIM, 2027][rcim-2027]). Move and turn the gripper at the same time, so that it always points along the hanging fabric.
+* **Pressure.** Find the lowest pressure by trying. With this movement and a rounded grid, our 11 materials needed between 30&nbsp;kPa for PET film and 320&nbsp;kPa for two-layer rubber ([Mykhailyshyn et al., RCIM, 2027][rcim-2027]). The [table below](#starting-values-for-the-pressure) gives you a value to start with.
 </div>
 
 ## Why fabric is difficult

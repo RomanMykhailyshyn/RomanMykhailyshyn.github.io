@@ -54,9 +54,9 @@ This tutorial is for grippers that hold an object on one side with air: suction 
 <div class="brief" markdown="1">
 ## The short answer
 
-* **Fabric and film.** Turn the gripper by 90°, so that the sheet hangs down along it. In our test, a film was held with 0.2&nbsp;N at 30° and with 2&nbsp;N at 90°.
-* **Rigid parts.** For fast movements, turn the gripper over, so that the part lies on it like on a tray, and lean the tray into the movement. Then the part is pressed onto the gripper, and little or no lifting force is needed.
-* **Energy.** This pays off for heavy parts and fast robots. In our calculations, one transport took 7 to 54% less energy. Below 0.6&nbsp;kg or 3&nbsp;m/s² it was not worth it.
+* **Fabric and film.** Turn the gripper by 90°, so that the sheet hangs down along it. In our test at a supply pressure of 100&nbsp;kPa, a film was held with 0.2&nbsp;N at 30° and with 2&nbsp;N at 90° ([Mykhailyshyn et al., IEEE/ASME T-Mech, 2024][tmech-2024]).
+* **Rigid parts.** For fast movements, turn the gripper over, so that the part lies on it like on a tray, and lean the tray into the movement. Then the part is pressed onto the gripper, and little or no lifting force is needed ([Savkiv et al., Journal of Electrical Engineering, 2017][jee-2017]).
+* **Energy.** Turning the gripper over pays off for heavy parts and fast robots. In our calculations for an ABB IRB&nbsp;4600 robot and a part of 0.9&nbsp;kg on a straight path, the transport took 7 to 54% less energy ([Savkiv et al., Journal of Electrical Engineering, 2017][jee-2017]). With this robot, it was not worth it below 0.6&nbsp;kg or 3&nbsp;m/s² ([Savkiv et al., Journal of Electrical Engineering, 2017][jee-2017]).
 </div>
 
 ## Flexible sheets: let them hang

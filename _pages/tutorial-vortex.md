@@ -46,10 +46,10 @@ This tutorial explains how the gripper works, how strong it is and how to design
 <div class="brief" markdown="1">
 ## The short answer
 
-* **When to use it.** For small objects that are soft, curved or uneven, so that a suction cup cannot seal. For flat and thin objects, look at the [Bernoulli gripper](/bernoulli-gripper/) first.
-* **How to design it.** Wide nozzles need less pressure. For the same force on a soft cylinder, nozzles of 1.0&nbsp;mm needed 100&nbsp;kPa and nozzles of 0.6&nbsp;mm needed 300&nbsp;kPa.
-* **What to add.** Three small friction pads. The spinning air turns the object, and the pads stop it.
-* **What is not proven.** The use in surgery. We tested real tissue only outside the body.
+* **When to use it.** For small objects that are soft, curved or uneven, so that a suction cup cannot seal ([Mykhailyshyn and Majewicz Fey, IEEE Access, 2026][access-2026]). For flat and thin objects, look at the [Bernoulli gripper](/bernoulli-gripper/) first.
+* **How to design it.** Wide nozzles need less pressure. For a target lifting force of 2&nbsp;N on a soft cylinder with a radius of 50&nbsp;mm, increasing the nozzle diameter from 0.6 to 1.0&nbsp;mm reduced the required supply pressure from 300 to 100&nbsp;kPa ([Mykhailyshyn and Majewicz Fey, IEEE Access, 2026][access-2026]).
+* **What to add.** Three small friction pads. The spinning air turns the object, and the pads stop it ([Mykhailyshyn and Majewicz Fey, IEEE Access, 2026][access-2026]).
+* **What is not proven.** The use in surgery. We tested real tissue only outside the body ([Mykhailyshyn and Majewicz Fey, IEEE Access, 2026][access-2026]).
 </div>
 
 ## How it works
