@@ -14,7 +14,7 @@
   <h3 class="publication__title" itemprop="headline"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h3>
   {% if authors != "" %}
     <p class="publication__authors">{{ authors }}</p>
-    <p class="publication__source">{{ journal }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}{% if post.paperurl and post.paperurl != "" and post.paperurl != doi_url %} &middot; <a href="{{ post.paperurl }}">Publisher page</a>{% endif %}</p>
+    <p class="publication__source">{{ journal }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}{% if post.paperurl and post.paperurl != "" and post.paperurl != doi_url %} &middot; <a href="{{ post.paperurl }}">Publisher page</a>{% endif %}{% if post.pdf %} &middot; <a href="{{ base_path }}{{ post.pdf }}">PDF</a>{% endif %}{% if post.status %} &middot; {{ post.status | escape_once }}{% endif %}</p>
   {% else %}
     <p class="publication__source">{% if post.citation %}{{ post.citation }}{% else %}<i>{{ post.venue }}</i>{% endif %}{% if post.paperurl and post.paperurl != "" %} <a href="{{ post.paperurl }}">Publisher page</a>{% endif %}</p>
   {% endif %}

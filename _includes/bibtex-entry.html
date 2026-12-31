@@ -1,6 +1,6 @@
 {% comment %}
   One BibTeX entry as plain text (not escaped for HTML), from the paper's own fields, see paper-details.html. The kind of entry comes from "kind":
-    journal article, review article: @article    book chapter: @incollection    conference paper, workshop paper: @inproceedings
+    journal article, review article: @article    book chapter: @incollection    conference paper, workshop paper: @inproceedings    preprint: @misc
   Use: include bibtex-entry.html paper=page
   "\\&" writes one backslash: Ruby reads "\&" as "the text that was found"
 {% endcomment %}{% capture setup %}
@@ -18,6 +18,9 @@
   {% when "conference paper" or "workshop paper" %}
     {% assign bib_type = "inproceedings" %}
     {% assign bib_source = "booktitle" %}
+  {% when "preprint" %}
+    {% assign bib_type = "misc" %}
+    {% assign bib_source = "howpublished" %}
   {% else %}
     {% assign bib_type = "article" %}
     {% assign bib_source = "journal  " %}
@@ -35,6 +38,8 @@
   volume    = {{ open }}{{ volume }}{{ close }}{% endif %}{% if issue != "" %},
   number    = {{ open }}{{ issue }}{{ close }}{% endif %}{% if page_range[0] %},
   pages     = {{ open }}{{ page_range | join: "--" }}{{ close }}{% endif %}{% if doi != "" %},
-  doi       = {{ open }}{{ doi }}{{ close }}{% endif %},
+  doi       = {{ open }}{{ doi }}{{ close }}{% endif %}{% if include.paper.kind == "preprint" %},
+  eprint    = {{ open }}{{ include.paper.preprint | split: "/abs/" | last }}{{ close }},
+  archivePrefix = {{ open }}arXiv{{ close }}{% endif %},
   url       = {{ open }}{{ bib_url }}{{ close }}
 }

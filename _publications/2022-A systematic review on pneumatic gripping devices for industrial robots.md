@@ -9,6 +9,8 @@ paperurl: 'https://journals.vilniustech.lt/index.php/Transport/article/view/1711
 citation: 'R. Mykhailyshyn, V. Savkiv, P. Maruschak, J. Xiao, (2022). &quot;A Systematic Review on Pneumatic Gripping Devices for Industrial Robots.&quot; <i>Transport</i>. 37(3), 201–231. https://doi.org/10.3846/transport.2022.17110.'
 cite_key: mykhailyshyn2022systematic
 kind: review article
+pdf: /publication/mykhailyshyn2022systematic.pdf
+license: CC BY 4.0
 authors: ["Roman Mykhailyshyn", "Volodymyr Savkiv", "Pavlo Maruschak", "Jing Xiao"]
 topics: [pneumatic]
 takeaway: "A classification of vacuum, jet and combined pneumatic grippers for industrial robots, with the advantages and disadvantages of typical designs."

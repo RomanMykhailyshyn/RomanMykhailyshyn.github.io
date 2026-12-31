@@ -12,11 +12,28 @@ cite_key: savkiv2019optimization
 kind: conference paper
 authors: ["V. Savkiv", "R. Mykhailyshyn", "P. Maruschak", "L. Chovanec", "E. Prada", "I. Virgala", "O. Prentkovskis"]
 topics: [pneumatic]
-takeaway: "Simulation of Bernoulli grippers with a ring-shaped nozzle, with improved shapes of the nozzle and the active surface."
+takeaway: "In simulation, a curved surface raised the lifting force of a Bernoulli gripper with a ring nozzle by up to 60%, a supersonic nozzle by another 15%."
 question: "How should a Bernoulli gripper with a ring-shaped nozzle be designed?"
-answer: "The paper simulates the air in the chamber, in the ring nozzle and in the gap above a flat object. It proposes better shapes for the nozzle and the active surface, and compares designs with different dimensions."
-tested: "Simulation in Ansys CFX."
-basis: abstract
+answer: "With a surface that is first flat and then curved (toroidal), and with a supersonic nozzle. In the simulation the surface raised the lifting force by up to 60%. The nozzle added another 15%, with only 5% more air."
+tested: "Airflow simulation in Ansys CFX."
+limits: "The results come from simulation."
+basis: full text
+key_points:
+  - "The air leaves the usual (transonic) nozzle at 370 m/s and the supersonic nozzle at 550 m/s."
+  - "The supersonic nozzle reaches its highest force at a larger gap. This helps with rough objects and objects that are not quite flat."
+figures:
+  - src: /images/papers/savkiv2019optimization-1.webp
+    alt: "Two simulation pictures: the air is fast over a longer distance in the supersonic nozzle"
+    caption: "Speed of the air in a transonic (left) and a supersonic (right) ring nozzle."
+    source: "Fig. 5 of the paper, Transport Means 2019"
+    size: 1600x536
+    wide: true
+  - src: /images/papers/savkiv2019optimization-2.webp
+    alt: "Line chart: the design with the supersonic nozzle and the toroidal surface has the highest force, about 48 N at 0.2 mm; the usual gripper reaches about 26 N"
+    caption: "Lifting force of the three designs at different gaps h."
+    source: "Fig. 7 of the paper, Transport Means 2019"
+    size: 1299x900
+    wide: true
 related_works:
   - key: mykhailyshyn2022influence
     why: "the air supply of a gripper with a ring nozzle"

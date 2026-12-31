@@ -102,6 +102,7 @@
         { "@type": "Book", "name": {{ journal | strip_html | strip | replace: "&amp;", "&" | jsonify }} }
         {% when "book chapter" %}
         { "@type": "Book", "name": {{ page.book | jsonify }}, "isPartOf": { "@type": "BookSeries", "name": {{ page.venue | strip | jsonify }} } }
+        {% when "preprint" %}
         {% else %}
           {% capture periodical %}{ "@type": "Periodical", "name": {{ page.venue | strip | jsonify }} }{% endcapture %}
           {% if volume != "" %}{% capture periodical %}{ "@type": "PublicationVolume", "volumeNumber": {{ volume | jsonify }}, "isPartOf": {{ periodical }} }{% endcapture %}{% endif %}
@@ -126,7 +127,13 @@
       {% endif %}
       {% if page_range[0] %}"pagination": {{ page_range | join: "-" | jsonify }},{% endif %}
       {% if keywords.size > 0 %}"keywords": {{ keywords | jsonify }},{% endif %}
-      "isPartOf": {{ source_part | strip }},
+      {% if page.kind == "preprint" %}"publisher": { "@type": "Organization", "name": "arXiv" },
+      "creativeWorkStatus": "Preprint",
+      {% else %}"isPartOf": {{ source_part | strip }},
+      {% endif %}
+      {% if page.license %}"license": "https://creativecommons.org/licenses/{{ page.license | remove: "CC " | downcase | replace: " ", "/" }}/",{% endif %}
+      {% if page.pdf %}"isAccessibleForFree": true,
+      "encoding": { "@type": "MediaObject", "contentUrl": {{ page.pdf | absolute_url | jsonify }}, "encodingFormat": "application/pdf" },{% endif %}
       "author": [
         {% for author in names %}
           {% if author == "Roman Mykhailyshyn" or author == "R. Mykhailyshyn" %}

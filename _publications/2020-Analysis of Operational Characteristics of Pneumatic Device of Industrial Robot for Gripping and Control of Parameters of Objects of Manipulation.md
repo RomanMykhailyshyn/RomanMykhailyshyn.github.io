@@ -14,9 +14,25 @@ authors: ["Volodymyr Savkiv", "Roman Mykhailyshyn", "Frantisek Duchon", "Olegas 
 topics: [pneumatic]
 takeaway: "A Bernoulli gripper that can also check the dimensions and weight of the object it holds, designed with airflow simulation."
 question: "Can a Bernoulli gripper measure an object while holding it?"
-answer: "The paper proposes Bernoulli grippers that can also check the dimensions and the weight of the object. It simulates the airflow in a stepped nozzle and in the gap, and determines the characteristics of the gripper and of its measuring nozzle."
-tested: "Simulation in Ansys CFX with flat surfaces."
-basis: abstract
+answer: "Yes. A small channel leads from the stepped nozzle to a pressure sensor. The pressure there shows the size of the gap between the gripper and the object. From it, the thickness and the weight of the object can be checked without touching its surface."
+tested: "Airflow simulation in Ansys CFX at 400 kPa, with gaps of 0.05 to 1 mm."
+limits: "The results come from simulation."
+basis: full text
+key_points:
+  - "The thickness of an object is measured best at gaps of 0.2 to 0.4 mm, its weight at 0.12 to 0.25 mm."
+  - "The attraction is strongest at a gap of about 0.3 mm."
+  - "Such a gripper could sort objects by weight and check their thickness while it carries them."
+figures:
+  - src: /images/papers/savkiv2020analysis-1.webp
+    alt: "Section drawing of the gripper above a flat object, with a pressure sensor"
+    caption: "Section of the gripper with a stepped nozzle and a channel (6) to the pressure sensor."
+    source: "Fig. 1 of the paper, © 2020 Springer Nature"
+    size: 806x601
+  - src: /images/papers/savkiv2020analysis-2.webp
+    alt: "Line chart: below about 0.13 mm the gripper pushes the object away, at 0.3 mm the attraction is highest, about 36 N"
+    caption: "Attraction force F at different gaps."
+    source: "Fig. 5 of the paper, © 2020 Springer Nature"
+    size: 748x606
 related_works:
   - key: savkiv2021gripping
     why: "a gripper that checks the shape of antenna blanks"

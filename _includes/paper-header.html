@@ -6,6 +6,7 @@
 {% include publication-parts.html paper=page %}
 {% include own-name.html %}
 {% include related-project.html paper=page %}
+{% include paper-links.html paper=page %}
 
 {% assign paper_text = content %}
 {% assign first_line = content | split: "</p>" | first %}
@@ -17,7 +18,7 @@
 
 {% if authors != "" %}
   <p class="publication__authors">{{ authors }}</p>
-  <p class="publication__source">{{ journal }}, {{ page.date | date: "%Y" }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}{% if page.paperurl and page.paperurl != "" and page.paperurl != doi_url %}{% unless buttons contains page.paperurl %} &middot; <a href="{{ page.paperurl }}">Publisher page</a>{% endunless %}{% endif %}{% if page.preprint %} &middot; Preprint: <a href="{{ page.preprint }}">{{ page.preprint | replace: "https://arxiv.org/abs/", "arXiv:" }}</a>{% endif %}</p>
+  <p class="publication__source">{{ journal }}, {{ page.date | date: "%Y" }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}{% if page.paperurl and page.paperurl != "" and page.paperurl != doi_url %}{% unless buttons contains page.paperurl %} &middot; <a href="{{ page.paperurl }}">Publisher page</a>{% endunless %}{% endif %}{{ paper_notes }}</p>
 {% else %}
   <p class="publication__source">Published in <i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
 {% endif %}
@@ -25,4 +26,4 @@
   <p class="publication__source">Project: <a href="{{ base_path }}{{ related_project.url }}">{{ related_project.title }}</a></p>
 {% endunless %}{% endif %}
 {% assign button_list = buttons | split: "</a>" | reverse %}
-<p class="link-buttons">{% for button in button_list %}{{ button | strip | append: "</a>" }} {% endfor %}<a class="link-button" href="#cite">Cite</a></p>
+<p class="link-buttons">{% if button_list.size == 0 %}{{ pdf_button }}{% endif %}{% for button in button_list %}{{ button | strip | append: "</a>" }} {% if forloop.first %}{{ pdf_button }}{% endif %}{% endfor %}<a class="link-button" href="#cite">Cite</a></p>

@@ -9,6 +9,8 @@ paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2017). &quot;Energy Efficiency Analysis of the Manipulation Process by the Industrial Objects With the Use of Bernoulli Gripping Devices.&quot; <i>Journal of Electrical Engineering</i>. 68(6). 496 – 502. https://doi.org/10.1515/jee-2017-0087.'
 cite_key: savkiv2017energy
 kind: journal article
+pdf: /publication/savkiv2017energy.pdf
+license: CC BY-NC-ND 4.0
 online: 2018-01-19
 authors: ["Volodymyr Savkiv", "Roman Mykhailyshyn", "Frantisek Duchon", "Mykhailo Mikhalishin"]
 topics: [orientation]

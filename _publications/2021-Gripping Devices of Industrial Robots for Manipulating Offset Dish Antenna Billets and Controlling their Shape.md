@@ -9,6 +9,8 @@ paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, P. Maruschak, V. Kyrylovych, F. Duchon, & Ľ. Chovanec, (2021). &quot;Gripping Devices of Industrial Robots for Manipulating Offset Dish Antenna Billets and Controlling their Shape.&quot; <i>Transport</i>. 36(1), 63-74. https://doi.org/10.3846/transport.2021.14622.'
 cite_key: savkiv2021gripping
 kind: journal article
+pdf: /publication/savkiv2021gripping.pdf
+license: CC BY 4.0
 authors: ["Volodymyr Savkiv", "Roman Mykhailyshyn", "Pavlo Maruschak", "Valerii Kyrylovych", "Frantisek Duchon", "Ľuboš Chovanec"]
 topics: [pneumatic]
 takeaway: "A gripper with three Bernoulli grips loads curved antenna blanks and checks their shape. A curve radius of 0.6 m costs 39% of the lifting force."

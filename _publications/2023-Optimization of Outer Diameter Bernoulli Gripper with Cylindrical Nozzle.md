@@ -10,6 +10,8 @@ citation: 'Roman Mykhailyshyn, František Duchoň, Ivan Virgala, Peter Jan Sinč
 authors: ["Roman Mykhailyshyn", "František Duchoň", "Ivan Virgala", "Peter Jan Sinčák", "Ann Majewicz Fey"]
 cite_key: mykhailyshyn2023optimization
 kind: journal article
+pdf: /publication/mykhailyshyn2023optimization.pdf
+license: CC BY 4.0
 topics: [pneumatic]
 takeaway: "For a 6 mm nozzle, the best Bernoulli gripper has an outer diameter of 50 mm and a gap of 0.3 mm. A rounded nozzle adds 30 to 50% of force."
 question: "Which outer diameter, gap and nozzle shape give a Bernoulli gripper the most lifting force?"

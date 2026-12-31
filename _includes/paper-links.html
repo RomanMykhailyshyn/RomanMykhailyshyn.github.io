@@ -1,0 +1,12 @@
+{% comment %}
+  Two parts of the top of a paper page:
+    paper_notes   status of a preprint, license of an open access paper, address of the preprint of a published paper
+    pdf_button    link to the PDF on this website
+  Written in the paper's file:
+    pdf: /publication/mykhailyshyn2023finite.pdf    only if the license or the publisher allows it; in the same folder as the page
+    license: CC BY 4.0                              Creative Commons license of the paper
+    status: "Under review for ICRA 2027"            only for preprints
+  Use: include paper-links.html paper=page
+{% endcomment %}
+{% capture paper_notes %}{% if include.paper.status %} &middot; {{ include.paper.status | escape_once }}{% endif %}{% if include.paper.license %} &middot; Open access, <a href="https://creativecommons.org/licenses/{{ include.paper.license | remove: "CC " | downcase | replace: " ", "/" }}/">{{ include.paper.license }}</a>{% endif %}{% if include.paper.preprint and include.paper.kind != "preprint" %} &middot; Preprint: <a href="{{ include.paper.preprint }}">{{ include.paper.preprint | replace: "https://arxiv.org/abs/", "arXiv:" }}</a>{% endif %}{% endcapture %}
+{% capture pdf_button %}{% if include.paper.pdf %}<a class="link-button" href="{{ base_path }}{{ include.paper.pdf }}">PDF</a> {% endif %}{% endcapture %}

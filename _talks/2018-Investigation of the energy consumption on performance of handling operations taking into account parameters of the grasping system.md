@@ -13,8 +13,27 @@ authors: ["Roman Mykhailyshyn", "Volodymyr Savkiv", "Frantisek Duchon", "Volodym
 topics: [orientation]
 takeaway: "How the mass of the gripper, its extender and the object change the motor power and energy a robot needs to move the object."
 question: "How do the masses of the gripper and the object change the energy a robot needs?"
-answer: "The paper gives formulas for the center of mass and the moment of inertia of the extender, the gripper and the object together. Graphs show how their mass changes the total motor power and energy when the orientation of the gripper is optimized on a straight path."
-basis: abstract
+answer: "The heavier the object and the farther its center of mass from the robot's flange, the more energy the robot needs. The paper gives formulas for the center of mass and the moment of inertia of the gripper, its extender and the object together."
+tested: "Simulation of an ABB IRB 1600 robot in RobotStudio with objects of 1, 4 and 8 kg."
+limits: "The results come from simulation."
+basis: full text
+key_points:
+  - "The gripper is tilted with the help of an extender between the robot and the gripper. It should be short, light and stiff."
+  - "With an object of 8 kg, an extender that is 0.25 m longer raised the energy 1.6 times."
+  - "If the extender is too long, a motor of the robot can reach the limit of its power."
+figures:
+  - src: /images/papers/mykhailyshyn2018investigation-1.webp
+    alt: "Simulation of a gray industrial robot that holds a blue disc above a conveyor"
+    caption: "The simulated task: the robot moves an object from a conveyor to a table with the best orientation of the gripper."
+    source: "Fig. 4 of the paper, © 2018 IEEE"
+    size: 1116x635
+    wide: true
+  - src: /images/papers/mykhailyshyn2018investigation-2.webp
+    alt: "Line chart: the energy after six seconds is lowest for 1 kg and highest for 8 kg"
+    caption: "Total power (left scale) and energy (right scale) of the robot's motors for objects of 1, 4 and 8 kg."
+    source: "Fig. 7 of the paper, © 2018 IEEE"
+    size: 1600x716
+    wide: true
 related_works:
   - key: savkiv2017energy
     why: "the energy saved with the best orientation"

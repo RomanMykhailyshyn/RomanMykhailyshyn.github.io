@@ -11,10 +11,27 @@ cite_key: mykhailyshyn2019research
 kind: conference paper
 authors: ["Roman Mykhailyshyn", "Volodymyr Savkiv", "Frantisek Duchon", "Rostyslav Trembach", "Illia M. Diahovchenko"]
 topics: [orientation]
-takeaway: "Energy use of vacuum, vortex and Bernoulli grippers when a robot moves large objects, with and without an optimized orientation."
+takeaway: "Turning the gripper to the best angle saved 69% of the energy with Bernoulli, 62% with vortex and 25% with vacuum grippers in simulation."
 question: "Does the best orientation save energy with vacuum, vortex and Bernoulli grippers alike?"
-answer: "The paper compares moving large objects with and without optimized orientation for the three kinds of grippers. It concludes that the method is effective with pneumatic grippers."
-basis: abstract
+answer: "The best orientation saves energy with all three. For an object of 4 kg it lowered the energy of the robot and the grippers together by 69% with Bernoulli grippers, 62% with vortex grippers and 25% with vacuum pads."
+tested: "Simulation of an ABB IRB 1600 robot in RobotStudio, with three grippers on one frame and an object of 4 kg."
+limits: "The results come from simulation."
+basis: full text
+key_points:
+  - "Vacuum pads used the least energy, but they are not suitable for every object, for example for porous, thin or fragile ones."
+  - "Turning the gripper costs the robot itself 43% more energy, but the grippers save much more than that."
+  - "On the horizontal part of the path, the lifting force needed fell from 186 N to below zero, because the movement presses the object against the grippers."
+figures:
+  - src: /images/papers/mykhailyshyn2019research-1.webp
+    alt: "Line chart: the vacuum pad needs the least power per kilogram, the vortex gripper the most"
+    caption: "Power that each kind of gripper needs per kilogram of load (C-factor) at different supply pressures."
+    source: "Fig. 4 of the paper, © 2019 IEEE"
+    size: 978x1000
+  - src: /images/papers/mykhailyshyn2019research-2.webp
+    alt: "Line chart: with all three kinds of grippers the energy is lower with the best orientation"
+    caption: "Energy of the robot and the grippers with and without the best orientation: Bernoulli (BGD) and vortex (VG) on the left scale, vacuum (VP) on the right scale."
+    source: "Fig. 8 of the paper, © 2019 IEEE"
+    size: 806x1000
 related_works:
   - key: savkiv2017energy
     why: "the energy saved with a Bernoulli gripper"

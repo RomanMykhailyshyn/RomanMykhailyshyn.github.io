@@ -17,7 +17,7 @@
     <h3 class="publication__title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h3>
     {% if authors != "" %}<p class="publication__authors">{{ authors }}</p>{% endif %}
     {% if source != "" %}
-      <p class="publication__source">{{ source }}</p>
+      <p class="publication__source">{{ source }}{% if post.pdf %} &middot; <a href="{{ base_path }}{{ post.pdf }}">PDF</a>{% endif %}</p>
     {% else %}
       <p class="publication__source"><i>{{ post.venue }}</i></p>
       {% unless include.pictures == false %}{% if intro != "" %}<div class="publication__text">{{ intro }}</div>{% endif %}{% endunless %}

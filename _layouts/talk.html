@@ -33,21 +33,23 @@ layout: default
         {% if page.cite_key %}
           {% include talk-parts.html talk=page %}
           {% include own-name.html %}
+          {% include paper-links.html paper=page %}
           <p class="publication__authors">{{ authors }}</p>
-          <p class="publication__source">{{ source }}{% if page.preprint %} &middot; Preprint: <a href="{{ page.preprint }}">{{ page.preprint | replace: "https://arxiv.org/abs/", "arXiv:" }}</a>{% endif %}</p>
+          <p class="publication__source">{{ source }}{{ paper_notes }}</p>
         {% else %}
           <p class="publication__source"><i>{{ page.venue }}</i></p>
         {% endif %}
         <p class="publication__source">{{ page.type }} &middot; {{ page.location }} &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
         {% include related-project.html paper=page %}
         {% if related_project %}<p class="publication__source">Project: <a href="{{ base_path }}{{ related_project.url }}">{{ related_project.title }}</a></p>{% endif %}
-        {% if page.cite_key %}<p class="link-buttons">{% assign paper_link = doi_url | default: page.paperurl %}{% if paper_link and paper_link != "" %}<a class="link-button" href="{{ paper_link }}">Read the paper</a> {% endif %}<a class="link-button" href="#cite">Cite</a></p>{% endif %}
+        {% if page.cite_key %}<p class="link-buttons">{% assign paper_link = doi_url | default: page.paperurl %}{% if paper_link and paper_link != "" %}<a class="link-button" href="{{ paper_link }}">Read the paper</a> {% endif %}{{ pdf_button }}<a class="link-button" href="#cite">Cite</a></p>{% endif %}
 
         </header>
       {% endunless %}
 
       <section class="page__content{% if page.collection == "posts" or page.collection == "talks" %} page__content--photos{% endif %}" itemprop="text">
         {% include brief.html paper=page %}
+        {% include key-points.html paper=page %}
         {% include lazy-media.html html=content %}
         {% if page.cite_key %}{% include bibtex.html %}{% endif %}
         {% include related-works.html paper=page %}

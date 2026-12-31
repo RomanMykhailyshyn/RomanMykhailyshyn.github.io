@@ -1,0 +1,27 @@
+{% comment %}
+  Key points and a few figures of a paper whose full text is not open. Written in the paper's file:
+    key_points:
+      - "one sentence"
+    figures:
+      - src: /images/papers/mykhailyshyn2023gripping-1.webp
+        alt: "what the picture shows, for people who cannot see it"
+        caption: "what it means"
+        source: "Fig. 10 of the paper, © 2022 IEEE"
+        size: 520x954                width x height of the file
+        wide: true                   over the full width (optional)
+  Use: include key-points.html paper=page
+{% endcomment %}
+{% if include.paper.key_points %}
+<h2 id="key-points">Key points</h2>
+<ul class="related-works">
+{% for point in include.paper.key_points %}<li>{{ point | escape_once }}</li>
+{% endfor %}</ul>
+{% endif %}
+{% if include.paper.figures %}
+<div class="paper-figures">
+{% for figure in include.paper.figures %}{% assign size = figure.size | split: "x" %}<figure{% if figure.wide %} class="paper-figures__wide"{% endif %}>
+<a href="{{ base_path }}{{ figure.src }}"><img src="{{ base_path }}{{ figure.src }}" alt="{{ figure.alt | escape_once }}" width="{{ size[0] }}" height="{{ size[1] }}" loading="lazy"></a>
+<figcaption>{{ figure.caption | escape_once }} <span class="paper-figures__source">{{ figure.source | escape_once }}.</span></figcaption>
+</figure>
+{% endfor %}</div>
+{% endif %}

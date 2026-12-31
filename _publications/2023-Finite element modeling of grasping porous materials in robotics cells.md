@@ -9,6 +9,8 @@ paperurl: 'https://doi.org/10.1017/S0263574723001121'
 citation: 'Roman Mykhailyshyn, Ann Majewicz Fey, Jing Xiao, (2023). &quot;Finite element modeling of grasping porous materials in robotics cells.&quot; <i>Robotica</i>. 41(11), 3485-3500. https://doi.org/10.1017/S0263574723001121.'
 cite_key: mykhailyshyn2023finite
 kind: journal article
+pdf: /publication/mykhailyshyn2023finite.pdf
+license: CC BY 4.0
 online: 2023-08-17
 authors: ["Roman Mykhailyshyn", "Ann Majewicz Fey", "Jing Xiao"]
 topics: [deformable, pneumatic]

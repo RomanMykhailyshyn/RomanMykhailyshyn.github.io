@@ -13,8 +13,22 @@ authors: ["Roman Mykhailyshyn", "Volodymyr Savkiv", "Igor Boyko", "Erik Prada", 
 topics: [pneumatic]
 takeaway: "How the shape, number and position of the friction pads change the lifting force of a Bernoulli gripper with a round nozzle."
 question: "How should the friction pads of a Bernoulli gripper be designed?"
-answer: "The paper studies the position, shape, number and friction coefficient of the pads. In the design with a rounded nozzle and a flat and toroidal surface, elliptical pads that cover 73% of the gap at the edge increased the lifting force by 7% compared with no pads."
-basis: abstract
+answer: "The pads should be as far from the center as possible and must not disturb the air. A flat gripper should have only three. With a rounded nozzle and a flat and toroidal surface, fifteen elliptical pads that covered 73% of the gap raised the lifting force by 7%."
+tested: "Airflow simulation of two grippers with a diameter of 60 mm."
+limits: "The results come from simulation."
+basis: full text
+key_points:
+  - "Pads close to the nozzle block the air so much that the gripper pushes the object away."
+  - "On a flat gripper, the best pad is a circle with two straight lines that lead to the edge (17.1 N). On the gripper with the toroidal surface it is an ellipse (35.8 N)."
+  - "Behind a round pad the air swirls and the vacuum becomes weaker. Behind an elliptical pad it does not."
+  - "The friction coefficient of the pads should be at least 0.5. Below that, the lifting force needed rises quickly."
+figures:
+  - src: /images/papers/mykhailyshyn2021substantiation-1.svg
+    alt: "Line chart: pads closer than 7 to 10 mm to the center make the force negative, and beyond 15 mm the force almost reaches the value without pads"
+    caption: "Lifting force for different distances of the pads from the center of the gripper."
+    source: "Chart drawn for this website from the values in Fig. 8 of the paper"
+    size: 720x400
+    wide: true
 related_works:
   - key: mykhailyshyn2023optimization
     why: "the best outer diameter and gap"

@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = {"journal article": "article", "review article": "article", "book chapter": "incollection",
-         "conference paper": "inproceedings", "workshop paper": "inproceedings"}
+         "conference paper": "inproceedings", "workshop paper": "inproceedings", "preprint": "misc"}
 OTHER_REPOSITORIES = ("/artis/", "/stiff/")   # parts of the host that are deployed from their own repositories
 SEARCH_BOTS = ("Googlebot", "Bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot")
 PRIVATE = re.compile(r"(^|/)(_[^/]*|\.[^/]*|AGENTS\.md|CLAUDE[^/]*\.md|node_modules)(/|$)|\.(py|ipynb|md|csv|log|yml|lock)$", re.I)
@@ -53,6 +53,7 @@ def read_records():
                 continue
             fields = {k: value(v) for k, v in re.findall(r"^(\w+):[ \t]*(.*?)[ \t]*\r?$", head[1], re.M)}
             fields["related_works"] = re.findall(r"^\s+- key:\s*(\S+)", head[1], re.M)
+            fields["figures"] = [{k: value(v) for k, v in re.findall(r"^[ -]+(\w+):[ \t]*(.*?)[ \t]*\r?$", part, re.M)} for part in re.findall(r"^  - src:.*(?:\n    .*)*", head[1], re.M)]
             records.append((name, folder, fields))
     return records
 
@@ -82,6 +83,9 @@ def check_records(records):
             error(name, "kind must be one of: " + ", ".join(KINDS))
         if f.get("kind") == "book chapter" and not f.get("book"):
             error(name, "a book chapter needs the field book")
+        if (f.get("kind") == "preprint") != bool(f.get("status")) or f.get("kind") == "preprint" and "arxiv.org/abs/" not in f.get("preprint", ""):
+            error(name, "a preprint needs the fields status and preprint (its arXiv address), and only a preprint has a status")
+        check_files(name, f)
         citation = f.get("citation") or ""
         parts = re.match(r"(.+?),? \((\d{4})\)\. ?&quot;(.+?)[.?!]?&quot;,? ?<i>(.+?)</i>", citation)
         if not parts:
@@ -122,6 +126,27 @@ def check_records(records):
             if key not in keys or key == f.get("cite_key"):
                 error(name, f"related work {key} does not exist")
     return keys
+
+
+def check_files(name, f):
+    """The PDF and the pictures that belong to a paper"""
+    if f.get("pdf"):
+        if not (ROOT / f["pdf"].lstrip("/")).is_file():
+            error(name, f"pdf does not exist: {f['pdf']}")
+        if f["pdf"].rsplit("/", 1)[0] != f.get("permalink", "").rsplit("/", 1)[0]:
+            error(name, "pdf must be in the same folder as the page, otherwise Google Scholar does not use it")
+        if f.get("figures"):
+            warn(name, "has a PDF and also figures; figures are meant for papers without a PDF")
+    if f.get("license") and not re.fullmatch(r"CC BY(-NC)?(-ND|-SA)? \d\.\d", f["license"]):
+        error(name, f"license must look like CC BY 4.0: {f['license']}")
+    for figure in f["figures"]:
+        if not (ROOT / figure["src"].lstrip("/")).is_file():
+            error(name, f"picture does not exist: {figure['src']}")
+        for field in ("alt", "caption", "source", "size"):
+            if not figure.get(field):
+                error(name, f"{field} is missing for {figure['src']}")
+        if not re.fullmatch(r"\d+x\d+", figure.get("size", "")):
+            error(name, f"size of {figure['src']} must look like 1000x750")
 
 
 # ---------------------------------------------------------------- the built site
@@ -389,7 +414,7 @@ def check_papers(site, base, records, pages, addresses, graphs, linked_from):
             "volume": [paper["volume"], tag("volume"), bib.get("volume")] + ([source.get("PublicationVolume", {}).get("volumeNumber")] if "Periodical" in source else []),
             "issue": [paper["issue"], tag("issue"), bib.get("number")] + ([source.get("PublicationIssue", {}).get("issueNumber")] if "Periodical" in source else []),
             "pages": [pages_text, "-".join(filter(None, (tag("firstpage"), tag("lastpage")))) or None, article.get("pagination"), bib.get("pages", "").replace("--", "-") or None],
-            "journal or conference": [venue, tag("conference_title") or tag("inbook_title") or tag("journal_title"), (source.get("Periodical") or source.get("Book") or {}).get("name"), bib.get("journal") or bib.get("booktitle")],
+            "journal or conference": [venue, tag("conference_title") or tag("inbook_title") or tag("journal_title"), (source.get("Periodical") or source.get("Book") or {}).get("name"), bib.get("journal") or bib.get("booktitle")] if kind != "misc" else [f["venue"], venue, bib.get("howpublished")],
             "type": [KINDS.get(paper["type"]), kind],
             "summary": [f.get("takeaway") or None, paper["summary"], article.get("description")],
         }
@@ -400,10 +425,18 @@ def check_papers(site, base, records, pages, addresses, graphs, linked_from):
             error(name, "different first or last page")
         if paper["doi"] and "https://doi.org/" + paper["doi"] not in page.links:
             error(name, "no DOI link on the page")
-        if page.meta["citation_pdf_url"]:
-            here, pdf = path.parent, locate(site, urllib.parse.urlsplit(tag("pdf_url")).path)
-            if not pdf or pdf.parent != here:
-                error(name, "citation_pdf_url must be a PDF in the same folder as the page")
+        if kind == "misc" and not (tag("arxiv_id") and tag("arxiv_id") == bib.get("eprint") == f["preprint"].split("/abs/")[1] and article.get("creativeWorkStatus") == "Preprint" and paper["status"] == f["status"]):
+            error(name, "the preprint is not marked in the same way everywhere")
+        pdf = [base + f["pdf"] if f.get("pdf") else None, paper["pdf_url"], tag("pdf_url"), article.get("encoding", {}).get("contentUrl")]
+        if len(set(pdf)) > 1:
+            error(name, f"different PDF: {pdf}")
+        elif pdf[0] and (locate(site, f["pdf"]) is None or locate(site, f["pdf"]).parent != path.parent):
+            error(name, "the PDF is not in the same folder as the page")
+        elif pdf[0] and not any(link.endswith(f["pdf"]) for link in page.links):
+            error(name, "no link to the PDF on the page")
+        for figure in f["figures"]:
+            if not any((source or "").endswith(figure["src"]) for source, _ in page.images):
+                error(name, f"picture is not on the page: {figure['src']}")
         if lists[folder] not in linked_from[path] or lists["_publications"] not in linked_from[path]:
             error(name, "is not in the list of papers or not in the list of topics")
         if (page.meta["description"] or [""])[0] != (f.get("takeaway") or (page.meta["description"] or [""])[0]):

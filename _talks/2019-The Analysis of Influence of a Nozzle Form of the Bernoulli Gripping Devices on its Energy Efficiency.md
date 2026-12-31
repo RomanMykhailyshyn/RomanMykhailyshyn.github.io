@@ -9,6 +9,8 @@ location: "Ternopil, Ukraine"
 citation: 'P. Maruschak, V. Savkiv, R. Mykhailyshyn, F. Duchon, L. Chovanec, (2019). &quot;The Analysis of Influence of a Nozzle Form of the Bernoulli Gripping Devices on its Energy Efficiency.&quot; <i>ICCPT 2019: Current Problems of Transport: Proceedings of the 1st International Scientific Conference</i>. 66-74. https://doi.org/10.5281/zenodo.3387275.'
 cite_key: maruschak2019analysis
 kind: conference paper
+pdf: /talks/maruschak2019analysis.pdf
+license: CC BY 4.0
 authors: ["Pavlo Maruschak", "Volodymyr Savkiv", "Roman Mykhailyshyn", "Frantisek Duchon", "Lubos Chovanec"]
 topics: [pneumatic]
 takeaway: "A rounded or stepped nozzle raises the lifting force of a Bernoulli gripper by 26% on average. The gap decides which one saves more energy."

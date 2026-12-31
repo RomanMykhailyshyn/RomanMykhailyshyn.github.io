@@ -8,7 +8,7 @@
 <h2 id="what-each-paper-adds">What Each Paper Adds</h2>
 <ul class="related-works">
 {% for work in all_works %}{% if work.takeaway and work.topics contains project_topic.id %}
-<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a> ({{ work.date | date: "%Y" }}). {{ work.takeaway | escape_once }}</li>
+<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a> ({{ work.date | date: "%Y" }}{% if work.kind == "preprint" %}, preprint{% endif %}). {{ work.takeaway | escape_once }}</li>
 {% endif %}{% endfor %}
 </ul>
 {% endif %}

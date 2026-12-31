@@ -5,7 +5,7 @@ The pages, the lists, the topics, the BibTeX and JSON files, the sitemaps and th
 
 ## Add one new paper
 
-**1. Create the file.** Journal article, review or book chapter: `_publications/2027-ShortName.md`.
+**1. Create the file.** Journal article, review, book chapter or preprint: `_publications/2027-ShortName.md`.
 Conference or workshop paper: `_talks/2027-ShortName.md`. Copy this text and change it:
 
 ```yaml
@@ -43,16 +43,44 @@ The abstract of the paper.
 | `citation` | Keep this form: authors in the published order, year, title, journal in `<i>`, volume(issue), pages or article number, DOI. Without a DOI, leave the DOI out and put the address of the paper in `paperurl`. |
 | `authors` | Only needed if `citation` has initials: `authors: ["Roman Mykhailyshyn", "Second Author"]`. Use full names only if the paper prints them. |
 | `cite_key` | Surname of the first author, year and first word of the title. It must be unique and must not change later. |
-| `kind` | `journal article`, `review article`, `book chapter` (add `book: "Title of the book"`), `conference paper` or `workshop paper` |
+| `kind` | `journal article`, `review article`, `book chapter` (add `book: "Title of the book"`), `conference paper`, `workshop paper` or `preprint` |
 | `topics` | One or two ids from `_data/topics.yml`. The project page of the topic then shows the paper by itself. |
 | `question`, `answer`, `tested`, `limits` | The box "In brief". Leave out what the paper does not say. Numbers must come from the paper. |
-| `basis` | What the summary was written from: `full text`, `abstract` or `abstract and preprint` |
+| `basis` | What the summary was written from: for example `full text`, `abstract` or `preprint` |
 | `preprint` | Address of the preprint, only if it is the same work: `preprint: "https://arxiv.org/abs/2501.05198"` |
+| `pdf`, `license` | `pdf: /publication/mykhailyshyn2027title.pdf` and `license: CC BY 4.0`. Only for open access papers, see below. |
+| `key_points`, `figures` | For papers that are not open access, see below. |
 | `related_works` | Up to three papers of this site, by `cite_key`. May be left out. |
 
 **Conference paper:** use `collection: talks`, `permalink: /talks/2027-ShortName`, the name of the event in `venue`,
 and add `type: "Session Talk"` and `location: "City, Country"`. In `citation`, the name of the proceedings stands in `<i>`.
 A lecture without a paper has no `citation`, `cite_key` and `kind`; it then does not appear among the papers.
+
+**Preprint:** use `kind: preprint`, `venue: 'arXiv preprint'`, `preprint: "https://arxiv.org/abs/..."` and
+`status: "Under review for ICRA 2027"`. In `citation`, write `<i>arXiv preprint</i>. https://doi.org/10.48550/arXiv.2610.00899.`
+When the paper is published, keep the file, its `permalink` and `cite_key`, remove `status`, and change `kind`, `date`, `venue`,
+`paperurl` and `citation`. The paper then stays in the list of publications, even if it appears at a conference.
+
+**Open access paper** (the paper or the publisher names an open license such as CC BY): put the PDF of the publisher into the folder `publication` (conference papers: `talks`), named like the
+`cite_key`. This is the folder of the page; Google Scholar needs both in the same one. The page then shows the button "PDF".
+
+**Paper that is not open access, or without a named license** (most IEEE papers): no PDF. Write what matters most in `key_points`, and show up to two figures
+from the paper. The pictures belong into `images/papers`:
+
+```yaml
+key_points:
+  - "One sentence with one result."
+figures:
+  - src: /images/papers/mykhailyshyn2027title-1.webp
+    alt: "What the picture shows, for people who cannot see it"
+    caption: "What it means."
+    source: "Fig. 3 of the paper, © 2027 IEEE"
+    size: 1000x750
+    wide: true
+```
+
+`size` is the width and height of the file. `wide: true` shows the picture over the full width; leave it out for two pictures
+beside each other.
 
 **2. Check the file:**
 

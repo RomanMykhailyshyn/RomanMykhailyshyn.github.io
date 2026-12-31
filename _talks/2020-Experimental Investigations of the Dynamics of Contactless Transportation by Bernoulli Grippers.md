@@ -14,8 +14,23 @@ topics: [orientation, pneumatic]
 takeaway: "Smoothing the path of a Bernoulli gripper reduced the inertial loads on the carried object by up to 70% in experiments."
 question: "How can a robot move a fragile object with a Bernoulli gripper without high dynamic loads?"
 answer: "By smoothing the path. On a path that goes up and then sideways, smoothing reduced the inertial loads on the object by up to 70%. For a vertical path, the paper gives the minimum lifting force at different accelerations. This matters for fragile and easily deformed objects."
-tested: "Experiments on a vertical path and on a vertical and horizontal path."
-basis: abstract
+tested: "Experiments with an industrial robot and acceleration sensors on the gripper and on the object, at speeds of up to 1 m/s."
+basis: abstract and presentation
+key_points:
+  - "Without smoothing, the object hits the side stops of the gripper at the corner of the path, with a force of 3 to 4 times its weight."
+  - "Rounding the corner by up to 100 mm lowered the acceleration by 68% on average. Rounding it more changed little."
+  - "The faster the robot accelerates upward, the more lifting force the gripper needs, so the acceleration should be limited there."
+figures:
+  - src: /images/papers/mykhailyshyn2020experimental-1.webp
+    alt: "Orange industrial robot above a metal plate, next to a control panel and a monitor with signals"
+    caption: "The robot with the Bernoulli gripper, and the acceleration signals on the screen."
+    source: "Presentation of the paper at MSNMC 2020"
+    size: 1000x521
+  - src: /images/papers/mykhailyshyn2020experimental-2.webp
+    alt: "Line chart: the acceleration falls until the rounding reaches about 100 mm and then stays almost the same"
+    caption: "Acceleration of the object for different rounding of the corner (z) and speeds from 300 to 1000 mm/s."
+    source: "Presentation of the paper at MSNMC 2020"
+    size: 1000x438
 related_works:
   - key: savkiv2018modeling
     why: "the best orientation on a curved path"

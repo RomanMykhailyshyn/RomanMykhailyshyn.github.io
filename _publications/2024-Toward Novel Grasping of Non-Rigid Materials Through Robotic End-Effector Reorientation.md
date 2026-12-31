@@ -13,10 +13,26 @@ authors: ["Roman Mykhailyshyn", "Ann Majewicz Fey", "Jing Xiao"]
 topics: [deformable, orientation]
 takeaway: "Turning the gripper by up to 90° increases the force that holds films and fabrics, because friction helps the suction."
 question: "Can a robot hold films and fabrics better by turning the gripper?"
-answer: "Yes. The holding force grows with the angle of the gripper, for two reasons: the suction cup loses less vacuum, and friction between the object and the gripper helps. The extra friction at 90° was calculated and measured for various films and fabrics."
-tested: "Theory and experiments with films and fabrics, lifted vertically at angles of up to 90°."
+answer: "Yes. The holding force grows as the gripper turns, for two reasons: the gripper loses less vacuum, and friction between the material and the gripper helps. At 90° the force was 22% to 900% higher than at 30°, depending on the material."
+tested: "One film and six textiles at seven angles from 30° to 120°, ten times each: 490 experiments at a supply pressure of 100 kPa."
 limits: "Changing the angle in real time under robot control is named as future work."
-basis: abstract
+basis: full text
+key_points:
+  - "At 0° and 15° the holding force is close to zero, because air gets in under the lifted edge."
+  - "The force is highest at 120°, but such a strong turn is hard for the robot because of collisions and singular positions of the arm."
+  - "At 90° the force is only about 15% lower than at 120°, so the paper recommends this angle for picking and placing."
+  - "The material bends into the holes of the gripper's grid, which works like additional friction. With this effect, the average error of the model is at most 5%."
+figures:
+  - src: /images/papers/mykhailyshyn2024toward-1.webp
+    alt: "Four drawings: grasping, reorientation, start of the upward movement, loss of the holding force"
+    caption: "The experiment: the gripper takes the material, turns and moves up while a sensor measures the force."
+    source: "Fig. 10(a) of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+    size: 806x1000
+  - src: /images/papers/mykhailyshyn2024toward-2.webp
+    alt: "Line chart: the holding force of all seven materials grows with the angle, most of all for material 1, which reaches 2 N at 90 degrees"
+    caption: "Holding force of the seven materials at different angles of the gripper. Material 1 is the film, the others are textiles."
+    source: "Fig. 18 of the paper, IEEE/ASME Transactions on Mechatronics, 2024"
+    size: 1000x767
 related_works:
   - key: mykhailyshyn2023increasing
     why: "the workshop paper on the same idea"

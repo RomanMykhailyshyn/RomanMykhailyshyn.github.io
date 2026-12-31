@@ -13,8 +13,25 @@ authors: ["Iryna Belyakova", "Volodymyr Medvid", "Vadim Piscio", "Oleh Shkodzins
 topics: [lighting]
 takeaway: "A circuit that dims LED lamps without a built-in controller for decorative lighting, with the limits of its voltage and current."
 question: "Can LED lamps without a built-in controller be dimmed for decorative lighting?"
-answer: "The paper considers how to adjust the brightness of such lamps and proposes an electric circuit for the lighting system. It calculates the limits of the voltage and the current, and estimates the quality of the electric energy."
-basis: abstract
+answer: "Yes, by lowering the supply voltage in steps with a transformer. The light of the lamps studied can be reduced up to six times, and they stay on even if the supply voltage drops by another 10%."
+tested: "Calculations and measurements for one type of lamp (E27, 3 W)."
+limits: "At low voltage the shape of the current gets worse and may exceed the permitted values."
+basis: authors' manuscript
+key_points:
+  - "The example is the ceiling of a café that looks like a night sky, with about 1300 LED lamps of 3 W."
+  - "The circuit is simple and cheap: one transformer with several outputs and a switch."
+  - "At the nominal voltage, the harmonic factor of the current is 0.4 to 0.5. Below 100 V it reaches 0.9."
+figures:
+  - src: /images/papers/belyakova2019usage-1.webp
+    alt: "Ceiling covered with rows of small round lamps"
+    caption: "The café ceiling with LED lamps."
+    source: "Fig. 1 of the authors' manuscript, © 2019 IEEE"
+    size: 936x695
+  - src: /images/papers/belyakova2019usage-2.webp
+    alt: "Two oscilloscope screens: at the lower voltage the current flows only in short peaks"
+    caption: "Voltage (1) and current (2) of a lamp at 220 V (a) and at 69.9 V (b)."
+    source: "Oscillogram from the authors' manuscript, © 2019 IEEE"
+    size: 657x1000
 related_works:
   - key: belyakova2021optimization
     why: "LED drivers and temperature"

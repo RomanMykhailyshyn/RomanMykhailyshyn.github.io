@@ -9,6 +9,8 @@ paperurl: 'https://www.mdpi.com/2076-3417/12/14/7074'
 citation: 'R. Mykhailyshyn, J. Xiao, (2022). &quot;Influence of Inlet Parameters on Power Characteristics of Bernoulli Gripping Devices for Industrial Robots.&quot; <i>Applied Sciences</i>. 12(14), 7074. https://doi.org/10.3390/app12147074.'
 cite_key: mykhailyshyn2022influence
 kind: journal article
+pdf: /publication/mykhailyshyn2022influence.pdf
+license: CC BY 4.0
 authors: ["Roman Mykhailyshyn", "Jing Xiao"]
 topics: [pneumatic]
 takeaway: "How the air inlet, hose fitting and nozzle radius change the force and energy use of a Bernoulli gripper: a narrow fitting can cost 55% of the force."

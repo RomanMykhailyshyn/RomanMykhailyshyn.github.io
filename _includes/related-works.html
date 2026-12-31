@@ -13,7 +13,7 @@
 <ul class="related-works">
 {% for item in include.paper.related_works limit: 3 %}
 {% assign work = all_works | where: "cite_key", item.key | first %}
-{% if work %}<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a> ({{ work.date | date: "%Y" }}): {{ item.why | escape_once }}</li>{% endif %}
+{% if work %}<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a> ({{ work.date | date: "%Y" }}{% if work.kind == "preprint" %}, preprint{% endif %}): {{ item.why | escape_once }}</li>{% endif %}
 {% endfor %}
 </ul>
 {% endif %}

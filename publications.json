@@ -11,7 +11,7 @@ sitemap: false
   "url": {{ "/publications/" | absolute_url | jsonify }},
   "bibtex": {{ "/publications.bib" | absolute_url | jsonify }},
   "person": { "name": {{ site.name | jsonify }}, "url": {{ "/" | absolute_url | jsonify }}, "orcid": {{ site.author.orcid | jsonify }} },
-  "coverage": "Papers with their own page on this website. Papers under review and papers listed only on project pages are not included.",
+  "coverage": "Papers with their own page on this website. Preprints have the type \"preprint\" and a status. Papers under review without a public preprint are not included.",
   "paper_count": {{ paper_count }},
   "talk_count": {{ talk_count }},
   "papers": [
@@ -36,6 +36,9 @@ sitemap: false
       "url": {{ work.url | absolute_url | jsonify }},
       "paper_url": {% if doi != "" %}{{ doi_url | jsonify }}{% elsif work.paperurl and work.paperurl != "" %}{{ work.paperurl | jsonify }}{% else %}null{% endif %},
       "preprint_url": {{ work.preprint | jsonify }},
+      "pdf_url": {% if work.pdf %}{{ work.pdf | absolute_url | jsonify }}{% else %}null{% endif %},
+      "license": {{ work.license | jsonify }},
+      "status": {{ work.status | jsonify }},
       "topics": {{ work.topics | jsonify }},
       "summary": {{ work.takeaway | jsonify }}
     }

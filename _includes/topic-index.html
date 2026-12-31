@@ -6,7 +6,7 @@
 <h2 id="topics" class="archive__subtitle">By topic</h2>
 <div class="topics">
 {% for topic in site.data.topics %}
-{% capture items %}{% for work in all_works %}{% if work.cite_key and work.topics contains topic.id %}<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a>, {{ work.date | date: "%Y" }}{% unless work.collection == "publications" %} ({{ work.kind }}){% endunless %}</li>
+{% capture items %}{% for work in all_works %}{% if work.cite_key and work.topics contains topic.id %}<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a>, {{ work.date | date: "%Y" }}{% if work.collection == "talks" or work.kind == "preprint" %} ({{ work.kind }}){% endif %}</li>
 {% endif %}{% endfor %}{% endcapture %}
 {% assign item_count = items | split: "<li>" | size | minus: 1 %}
 <details class="topics__topic" id="topic-{{ topic.id }}">

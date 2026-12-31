@@ -15,6 +15,8 @@
   {% when "book chapter" %}
 <meta name="citation_inbook_title" content="{{ page.book | strip | escape_once }}">
 <meta name="citation_journal_title" content="{{ page.venue | strip | escape_once }}">
+  {% when "preprint" %}
+<meta name="citation_arxiv_id" content="{{ page.preprint | split: "/abs/" | last }}">
   {% else %}
 <meta name="citation_journal_title" content="{{ page.venue | strip | escape_once }}">
 {% endcase %}
@@ -23,3 +25,4 @@
 {% if page_range[0] %}<meta name="citation_firstpage" content="{{ page_range[0] }}">{% endif %}
 {% if page_range[1] %}<meta name="citation_lastpage" content="{{ page_range[1] }}">{% endif %}
 {% if doi != "" %}<meta name="citation_doi" content="{{ doi }}">{% endif %}
+{% if page.pdf %}<meta name="citation_pdf_url" content="{{ page.pdf | absolute_url }}">{% endif %}

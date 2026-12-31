@@ -9,7 +9,7 @@ sitemap: false
 
 ## Papers
 
-- [Publications]({{ "/publications/" | absolute_url }}): journal articles and book chapters, by topic and by year
+- [Publications]({{ "/publications/" | absolute_url }}): journal articles, book chapters and preprints, by topic and by year
 - [Talks and conference papers]({{ "/talks/" | absolute_url }}): conference papers and lectures
 - [BibTeX of all papers]({{ "/publications.bib" | absolute_url }})
 - [All papers as JSON]({{ "/publications.json" | absolute_url }}): authors, DOI, page and a one-sentence summary of each paper
