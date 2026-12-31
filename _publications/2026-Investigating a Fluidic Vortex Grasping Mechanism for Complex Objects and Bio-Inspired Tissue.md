@@ -25,8 +25,8 @@ related_works:
     why: "the first conference paper on this gripper"
   - key: kojouharov2026soft
     why: "a soft vortex gripper on a robotic hand"
-  - key: mykhailyshyn2022systematic
-    why: "vortex grippers among pneumatic grippers"
+  - key: mykhailyshyn2026vortexinduced
+    why: "how strongly the air twists the object"
 ---
 [Download paper here](https://doi.org/10.1109/ACCESS.2026.3706808)
 
