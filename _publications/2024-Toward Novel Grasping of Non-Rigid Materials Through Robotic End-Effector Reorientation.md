@@ -1,12 +1,27 @@
 ---
-title: "Toward Novel Grasping of Non-Rigid Materials Through Robotic End-Effector Reorientation"
+title: "Toward Novel Grasping of Nonrigid Materials Through Robotic End-Effector Reorientation"
 collection: publications
 permalink: /publication/2024-Toward Novel Grasping of Non-Rigid Materials Through Robotic End-Effector Reorientation
 excerpt: ''
 date: 2024-08-01
 venue: 'IEEE/ASME Transactions on Mechatronics'
 paperurl: 'https://doi.org/10.1109/TMECH.2023.3337628'
-citation: 'Roman Mykhailyshyn, Ann Fey, and Jing Xiao, (2024). &quot;Toward Novel Grasping of Non-Rigid Materials Through Robotic End-Effector Reorientation.&quot; <i>IEEE/ASME Transactions on Mechatronics</i>. 29(4), 2614-2624. https://doi.org/10.1109/TMECH.2023.3337628.'
+citation: 'Roman Mykhailyshyn, Ann Majewicz Fey, and Jing Xiao, (2024). &quot;Toward Novel Grasping of Nonrigid Materials Through Robotic End-Effector Reorientation.&quot; <i>IEEE/ASME Transactions on Mechatronics</i>. 29(4), 2614-2624. https://doi.org/10.1109/TMECH.2023.3337628.'
+cite_key: mykhailyshyn2024toward
+kind: journal article
+authors: ["Roman Mykhailyshyn", "Ann Majewicz Fey", "Jing Xiao"]
+topics: [deformable, orientation]
+takeaway: "Turning the gripper by up to 90° increases the force that holds films and fabrics, because friction helps the suction."
+question: "Can a robot hold films and fabrics better by turning the gripper?"
+answer: "Yes. The holding force grows with the angle of the gripper, for two reasons: the suction cup loses less vacuum, and friction between the object and the gripper helps. The extra friction at 90° was calculated and measured for various films and fabrics."
+tested: "Theory and experiments with films and fabrics, lifted vertically at angles of up to 90°."
+limits: "Changing the angle in real time under robot control is named as future work."
+basis: abstract
+related_works:
+  - key: mykhailyshyn2023increasing
+    why: "the workshop paper on the same idea"
+  - key: mykhailyshyn2027dexterous
+    why: "turning the gripper while lifting fabric by one end"
 ---
 [Download paper here](https://doi.org/10.1109/TMECH.2023.3337628)
 

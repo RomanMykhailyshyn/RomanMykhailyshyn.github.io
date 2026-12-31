@@ -11,8 +11,8 @@ sitemap: false
       {%- unless doc.sitemap == false -%}
 <url>
 <loc>{{ doc.url | replace: "/index.html", "/" | absolute_url | xml_escape }}</loc>
-{% if doc.last_modified_at or doc.date -%}
-<lastmod>{{ doc.last_modified_at | default: doc.date | date_to_xmlschema }}</lastmod>
+{% if doc.last_modified_at -%}
+<lastmod>{{ doc.last_modified_at | date_to_xmlschema }}</lastmod>
 {% endif -%}
 </url>
 {% endunless -%}

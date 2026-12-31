@@ -41,6 +41,7 @@
   {% if seo_description.size > 160 %}{% capture seo_description %}{{ page.title }}. {{ page.venue }}, {{ page.date | date: "%Y" }}.{% endcapture %}{% endif %}
   {% if seo_description.size > 160 %}{% capture seo_description %}{{ page.title }}. Co-authored by {{ site.name }}, {{ page.date | date: "%Y" }}.{% endcapture %}{% endif %}
 {% endif %}
+{% if page.takeaway %}{% assign seo_description = page.takeaway %}{% endif %}
 {% if page.collection == "teaching" and seo_description == "" %}
   {% capture seo_description %}{{ page.title }}: {{ page.type }} by {{ site.name }} at {{ page.venue | split: "," | first }}, {{ page.location }}, {{ page.date | date: "%Y" }}.{% endcapture %}
 {% endif %}

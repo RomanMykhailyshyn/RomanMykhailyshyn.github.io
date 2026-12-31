@@ -1,0 +1,115 @@
+# Maintenance of the papers and the site checks
+
+This folder is not part of the published website. Every fact about a paper is written once, in the file of the paper.
+The pages, the lists, the topics, the BibTeX and JSON files, the sitemaps and the data for search engines are made from it.
+
+## Add one new paper
+
+**1. Create the file.** Journal article, review or book chapter: `_publications/2027-ShortName.md`.
+Conference or workshop paper: `_talks/2027-ShortName.md`. Copy this text and change it:
+
+```yaml
+---
+title: "Title of the Paper as Published"
+collection: publications
+permalink: /publication/2027-ShortName
+date: 2027-03-01
+venue: 'Name of the Journal'
+paperurl: 'https://doi.org/10.1234/abc.2027.001'
+citation: 'Roman Mykhailyshyn, Second Author, and Third Author, (2027). &quot;Title of the Paper as Published.&quot; <i>Name of the Journal</i>. 12(3), 45-67. https://doi.org/10.1234/abc.2027.001.'
+cite_key: mykhailyshyn2027title
+kind: journal article
+topics: [pneumatic]
+takeaway: "One sentence for a reader who does not know the topic, up to 160 characters."
+question: "Which question does the paper answer?"
+answer: "The answer in two or three plain sentences, with the main result and its conditions."
+tested: "What was tested, and how."
+limits: "What the paper does not show."
+basis: full text
+related_works:
+  - key: mykhailyshyn2023optimization
+    why: "what this other paper adds"
+---
+[Project page](https://romanmykhailyshyn.github.io/bernoulli-gripper/)
+[Download paper here](https://doi.org/10.1234/abc.2027.001)
+
+The abstract of the paper.
+```
+
+| Field | Rule |
+| --- | --- |
+| `permalink` | The address of the page. Never change it later. |
+| `date` | Date of the journal issue; its year must be the year in `citation`. If the online version is older, add `online: 2026-12-15`. |
+| `citation` | Keep this form: authors in the published order, year, title, journal in `<i>`, volume(issue), pages or article number, DOI. Without a DOI, leave the DOI out and put the address of the paper in `paperurl`. |
+| `authors` | Only needed if `citation` has initials: `authors: ["Roman Mykhailyshyn", "Second Author"]`. Use full names only if the paper prints them. |
+| `cite_key` | Surname of the first author, year and first word of the title. It must be unique and must not change later. |
+| `kind` | `journal article`, `review article`, `book chapter` (add `book: "Title of the book"`), `conference paper` or `workshop paper` |
+| `topics` | One or two ids from `_data/topics.yml`. The project page of the topic then shows the paper by itself. |
+| `question`, `answer`, `tested`, `limits` | The box "In brief". Leave out what the paper does not say. Numbers must come from the paper. |
+| `basis` | What the summary was written from: `full text`, `abstract` or `abstract and preprint` |
+| `preprint` | Address of the preprint, only if it is the same work: `preprint: "https://arxiv.org/abs/2501.05198"` |
+| `related_works` | Up to three papers of this site, by `cite_key`. May be left out. |
+
+**Conference paper:** use `collection: talks`, `permalink: /talks/2027-ShortName`, the name of the event in `venue`,
+and add `type: "Session Talk"` and `location: "City, Country"`. In `citation`, the name of the proceedings stands in `<i>`.
+A lecture without a paper has no `citation`, `cite_key` and `kind`; it then does not appear among the papers.
+
+**2. Check the file:**
+
+```
+python _tools/check_site.py
+```
+
+**3. Commit and push** with GitHub Desktop. GitHub builds the site in one or two minutes.
+
+**4. Check the live site:**
+
+```
+python _tools/check_site.py --live
+```
+
+The result must end with `OK: 0 errors`. "no DOI" is only a warning.
+
+Nothing else needs to be edited: the list of papers, the topics, the CV, the project page, `/publications.bib`,
+`/publications.json`, `/llms.txt` and both sitemaps update themselves. The hand-written list under "Publications" on a
+project page is optional.
+
+If the text of an old page changes a lot, add `last_modified_at: 2027-03-15` to its file. The sitemap shows this date.
+Do not add it for small corrections.
+
+## Check a build on this computer
+
+With Ruby and the gems of the `Gemfile`:
+
+```
+JEKYLL_ENV=production bundle exec jekyll build
+python _tools/check_site.py _site --old https://romanmykhailyshyn.github.io/sitemap.txt
+python _tools/test_tools.py _site
+```
+
+`check_site.py` compares every paper in all places (page, tags for Google Scholar, structured data, JSON, BibTeX), and checks
+links, canonical addresses, sitemaps, `robots.txt` and that no private file is published. `--old` finds lost addresses.
+`test_tools.py` puts faults into a copy of the build and checks that each one is found.
+
+## IndexNow (switched off)
+
+IndexNow tells Bing and some other search engines about changed pages. Google does not use it. It does not promise that a page
+is indexed. The tool sends nothing without `--send`:
+
+```
+python _tools/indexnow.py              shows what would be sent
+python _tools/indexnow.py --remember   remembers the pages as they are now
+```
+
+To switch it on:
+
+1. Make a key: 8 to 128 letters, digits or dashes. Put a file `KEY.txt` that contains only the key into the main folder of this
+   repository and push it. The file must open at `https://romanmykhailyshyn.github.io/KEY.txt`. This key is public by design: it
+   only shows that you own the site.
+2. Run `--remember` once.
+3. After a later push is live, set the environment variable `INDEXNOW_KEY` to the key and run `python _tools/indexnow.py --send`.
+
+The tool reads the live sitemap, and takes only pages of this site that answer and may be indexed. It sends each new, changed or
+removed page once, waits at least ten minutes between two messages, and stops if IndexNow answers with an error (429 means too
+many requests; 422 means that an address and the key do not belong together). The ARTiS and STIFF pages have their own
+repositories and are left out. To switch it off again, delete the key file.

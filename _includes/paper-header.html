@@ -17,7 +17,7 @@
 
 {% if authors != "" %}
   <p class="publication__authors">{{ authors }}</p>
-  <p class="publication__source">{{ journal }}, {{ page.date | date: "%Y" }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}{% if page.paperurl and page.paperurl != "" and page.paperurl != doi_url %}{% unless buttons contains page.paperurl %} &middot; <a href="{{ page.paperurl }}">Publisher page</a>{% endunless %}{% endif %}</p>
+  <p class="publication__source">{{ journal }}, {{ page.date | date: "%Y" }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}{% if page.paperurl and page.paperurl != "" and page.paperurl != doi_url %}{% unless buttons contains page.paperurl %} &middot; <a href="{{ page.paperurl }}">Publisher page</a>{% endunless %}{% endif %}{% if page.preprint %} &middot; Preprint: <a href="{{ page.preprint }}">{{ page.preprint | replace: "https://arxiv.org/abs/", "arXiv:" }}</a>{% endif %}</p>
 {% else %}
   <p class="publication__source">Published in <i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
 {% endif %}

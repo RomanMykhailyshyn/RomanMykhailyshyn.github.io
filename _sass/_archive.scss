@@ -462,3 +462,49 @@ li.cv__entry {
     }
   }
 }
+
+/*
+   Topics at the top of the Publications page
+   ========================================================================== */
+
+.topics {
+  margin: 0.8em 0 0.6em;
+
+  @include breakpoint($large) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2em;
+    align-items: start;
+  }
+}
+
+.topics__topic {
+  border-bottom: 1px solid $border-color;
+  scroll-margin-top: 5em;
+
+  /* an open topic takes the full width */
+  &[open] {
+    grid-column: 1 / -1;
+  }
+
+  summary {
+    padding: 0.45em 0;
+    cursor: pointer;
+  }
+
+  ul,
+  p {
+    margin: 0.2em 0 0.8em;
+    font-size: $type-size-6;
+  }
+
+  li {
+    margin-bottom: 0.4em;
+  }
+}
+
+.topics__count,
+.topics__export {
+  color: $gray;
+  font-size: $type-size-6;
+}

@@ -3,10 +3,23 @@ title: "Substantiation of Parameters of Friction Elements of Bernoulli Grippers 
 collection: publications
 permalink: /publication/2021-Substantiation of Parameters of Friction Elements of Bernoulli Grippers With a Cylindrical Nozzle
 excerpt: ''
-date: 2021-01-01
+date: 2021-04-01
 venue: 'International Journal of Manufacturing, Materials, and Mechanical Engineering '
 paperurl: ''
-citation: 'R. Mykhailyshyn, V. Savkiv, I. Boyko, E. Prada, & I. Virgala, (2021). &quot;Substantiation of Parameters of Friction Elements of Bernoulli Grippers With a Cylindrical Nozzle.&quot; <i>International Journal of Manufacturing, Materials, and Mechanical Engineering </i>. 11(2). 17 - 39. doi: 10.4018/IJMMME.2021040102'
+citation: 'R. Mykhailyshyn, V. Savkiv, I. Boyko, E. Prada, & I. Virgala, (2021). &quot;Substantiation of Parameters of Friction Elements of Bernoulli Grippers With a Cylindrical Nozzle.&quot; <i>International Journal of Manufacturing, Materials, and Mechanical Engineering </i>. 11(2). 17 - 39. https://doi.org/10.4018/IJMMME.2021040102.'
+cite_key: mykhailyshyn2021substantiation
+kind: journal article
+authors: ["Roman Mykhailyshyn", "Volodymyr Savkiv", "Igor Boyko", "Erik Prada", "Ivan Virgala"]
+topics: [pneumatic]
+takeaway: "How the shape, number and position of the friction pads change the lifting force of a Bernoulli gripper with a round nozzle."
+question: "How should the friction pads of a Bernoulli gripper be designed?"
+answer: "The paper studies the position, shape, number and friction coefficient of the pads. In the design with a rounded nozzle and a flat and toroidal surface, elliptical pads that cover 73% of the gap at the edge increased the lifting force by 7% compared with no pads."
+basis: abstract
+related_works:
+  - key: mykhailyshyn2023optimization
+    why: "the best outer diameter and gap"
+  - key: mykhailyshyn2022threedimensional
+    why: "printing grippers of this type"
 ---
 [Download paper here](https://www.igi-global.com/article/substantiation-of-parameters-of-friction-elements-of-bernoulli-grippers-with-a-cylindrical-nozzle/274865)
 

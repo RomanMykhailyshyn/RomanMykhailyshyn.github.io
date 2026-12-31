@@ -3,10 +3,24 @@ title: "Sensing of Continuum Robots: A Review"
 collection: publications
 permalink: /publication/2024-Sensing of Continuum Robots A Review
 excerpt: ''
-date: 2024-01-01
+date: 2024-02-18
 venue: 'Sensors'
 paperurl: 'https://doi.org/10.3390/s24041311'
-citation: 'Peter Sincak, Erik Prada, Ľubica Miková, Roman Mykhailyshyn, Martin Varga, Tomas Merva, and Ivan Virgala (2024). &quot; Sensing of Continuum Robots: A Review.&quot; <i>Sensors</i>. 24(4):1311. https://doi.org/10.3390/s24041311.'
+citation: 'Peter Sincak, Erik Prada, Ľubica Miková, Roman Mykhailyshyn, Martin Varga, Tomas Merva, and Ivan Virgala (2024). &quot;Sensing of Continuum Robots: A Review.&quot; <i>Sensors</i>. 24(4):1311. https://doi.org/10.3390/s24041311.'
+cite_key: sincak2024sensing
+kind: review article
+authors: ["Peter Sincak", "Erik Prada", "Ľubica Miková", "Roman Mykhailyshyn", "Martin Varga", "Tomas Merva", "Ivan Virgala"]
+topics: [sensing]
+takeaway: "A review of 52 papers on how continuum robots sense their shape and their contact with the environment: electric, magnetic and optical sensors."
+question: "How can a continuum robot sense its own shape and its contact with the environment?"
+answer: "The review sorts the sensors by what they sense (shape or environment) and by principle (electric, magnetic or optical). Optical sensors are the largest group, closely followed by electric ones. Electric sensors are inexpensive, but other devices can disturb their signal. The main challenges are smaller sensors and new sensing methods."
+tested: "A review of 52 papers, not a new experiment."
+basis: full text
+related_works:
+  - key: kovac2026investigation
+    why: "an experiment with optical sensors on a robot"
+  - key: virgala2024mathematical
+    why: "a model of a snake robot in a pipe"
 ---
 [Download paper here](https://doi.org/10.3390/s24041311)
 

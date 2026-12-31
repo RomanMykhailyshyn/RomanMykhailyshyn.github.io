@@ -3,10 +3,24 @@ title: "Gripping Devices of Industrial Robots for Manipulating Offset Dish Anten
 collection: publications
 permalink: /publication/2021-Gripping Devices of Industrial Robots for Manipulating Offset Dish Antenna Billets and Controlling their Shape
 excerpt: ''
-date: 2021-01-01
+date: 2021-03-30
 venue: 'Transport'
 paperurl: ''
-citation: 'V. Savkiv, R. Mykhailyshyn, P. Maruschak, V. Kyrylovych, F. Duchon, & Ľ. Chovanec, (2021). &quot;Gripping Devices of Industrial Robots for Manipulating Offset Dish Antenna Billets and Controlling their Shape.&quot; <i>Transport</i>. 36(1), 63-74. doi: 10.3846/transport.2021.14622.'
+citation: 'V. Savkiv, R. Mykhailyshyn, P. Maruschak, V. Kyrylovych, F. Duchon, & Ľ. Chovanec, (2021). &quot;Gripping Devices of Industrial Robots for Manipulating Offset Dish Antenna Billets and Controlling their Shape.&quot; <i>Transport</i>. 36(1), 63-74. https://doi.org/10.3846/transport.2021.14622.'
+cite_key: savkiv2021gripping
+kind: journal article
+authors: ["Volodymyr Savkiv", "Roman Mykhailyshyn", "Pavlo Maruschak", "Valerii Kyrylovych", "Frantisek Duchon", "Ľuboš Chovanec"]
+topics: [pneumatic]
+takeaway: "A gripper with three Bernoulli grips loads curved antenna blanks and checks their shape. A curve radius of 0.6 m costs 39% of the lifting force."
+question: "Can Bernoulli grippers hold curved metal plates, such as the blanks of dish antennas?"
+answer: "Yes, but strong curvature costs force. For a blank of 0.85 to 1.05 m, whose smallest radius of curvature is 0.6 m, the lifting force is 39% lower than on a flat object. From a radius of about 3 m it is close to the force on a flat object. The proposed gripper has three Bernoulli grips on a T-shaped base and a pneumatic sensor that checks the shape of the blank."
+tested: "Simulation of the airflow in Ansys CFX at a supply pressure of 400 kPa."
+basis: full text
+related_works:
+  - key: savkiv2020gripping
+    why: "the earlier conference paper on this gripper"
+  - key: savkiv2020analysis
+    why: "grippers that also measure the object"
 ---
 [Download paper here](https://journals.vilniustech.lt/index.php/Transport/article/view/14622)
 

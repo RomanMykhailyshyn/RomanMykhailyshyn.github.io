@@ -1,0 +1,16 @@
+{% comment %}
+  Short summary of a paper: the question, the answer, how it was tested and the limits. Written in the paper's file:
+    question, answer, tested, limits   short texts; "tested" and "limits" only if the paper says something about them
+    basis                              what the summary was written from: full text, abstract, preprint, abstract and preprint
+  Use: include brief.html paper=page
+{% endcomment %}
+{% if include.paper.question and include.paper.answer %}
+<div class="brief">
+<h2 id="in-brief">In brief</h2>
+<p class="brief__question">{{ include.paper.question | escape_once }}</p>
+<p>{{ include.paper.answer | escape_once }}</p>
+{% if include.paper.tested %}<p><strong>How it was studied:</strong> {{ include.paper.tested | escape_once }}</p>{% endif %}
+{% if include.paper.limits %}<p><strong>Limits:</strong> {{ include.paper.limits | escape_once }}</p>{% endif %}
+<p class="brief__note">Summary written for this website from the {{ include.paper.basis | default: "abstract" }}{% unless include.paper.basis contains "preprint" %} of the paper{% endunless %}. Please cite the paper, not this summary.</p>
+</div>
+{% endif %}

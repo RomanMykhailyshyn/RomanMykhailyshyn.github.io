@@ -30,16 +30,27 @@ layout: default
           {% if page.read_time %}
             <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
           {% endif %}
-        <p class="publication__source"><i>{{ page.venue }}</i></p>
+        {% if page.cite_key %}
+          {% include talk-parts.html talk=page %}
+          {% include own-name.html %}
+          <p class="publication__authors">{{ authors }}</p>
+          <p class="publication__source">{{ source }}{% if page.preprint %} &middot; Preprint: <a href="{{ page.preprint }}">{{ page.preprint | replace: "https://arxiv.org/abs/", "arXiv:" }}</a>{% endif %}</p>
+        {% else %}
+          <p class="publication__source"><i>{{ page.venue }}</i></p>
+        {% endif %}
         <p class="publication__source">{{ page.type }} &middot; {{ page.location }} &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
         {% include related-project.html paper=page %}
         {% if related_project %}<p class="publication__source">Project: <a href="{{ base_path }}{{ related_project.url }}">{{ related_project.title }}</a></p>{% endif %}
+        {% if page.cite_key %}<p class="link-buttons">{% assign paper_link = doi_url | default: page.paperurl %}{% if paper_link and paper_link != "" %}<a class="link-button" href="{{ paper_link }}">Read the paper</a> {% endif %}<a class="link-button" href="#cite">Cite</a></p>{% endif %}
 
         </header>
       {% endunless %}
 
       <section class="page__content{% if page.collection == "posts" or page.collection == "talks" %} page__content--photos{% endif %}" itemprop="text">
+        {% include brief.html paper=page %}
         {% include lazy-media.html html=content %}
+        {% if page.cite_key %}{% include bibtex.html %}{% endif %}
+        {% include related-works.html paper=page %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 

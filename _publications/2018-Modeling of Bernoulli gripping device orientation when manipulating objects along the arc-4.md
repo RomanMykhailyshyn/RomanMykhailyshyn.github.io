@@ -3,10 +3,24 @@ title: "Modeling of Bernoulli Gripping Device Orientation when Manipulating Obje
 collection: publications
 permalink: /publication/2018-Modeling of Bernoulli gripping device orientation when manipulating objects along the arc-4
 excerpt: ''
-date: 2018-01-01
+date: 2018-03-01
 venue: 'International Journal of Advanced Robotic Systems'
 paperurl: ''
-citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2018). &quot;Modeling of Bernoulli Gripping Device Orientation when Manipulating Objects Along the Arc.&quot; <i>International Journal of Advanced Robotic Systems</i>. 15(2). doi: 10.1177/1729881418762670.'
+citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, M. Mikhalishin, (2018). &quot;Modeling of Bernoulli Gripping Device Orientation when Manipulating Objects Along the Arc.&quot; <i>International Journal of Advanced Robotic Systems</i>. 15(2), 1729881418762670. https://doi.org/10.1177/1729881418762670.'
+cite_key: savkiv2018modeling
+kind: journal article
+online: 2018-03-13
+authors: ["Volodymyr Savkiv", "Roman Mykhailyshyn", "Frantisek Duchon", "Mykhailo Mikhalishin"]
+topics: [orientation]
+takeaway: "The best orientation of a Bernoulli gripper at every moment of an arc-shaped path. In the example given, it saved 41% of the energy."
+question: "Which orientation of a Bernoulli gripper needs the least energy on a curved path?"
+answer: "The arc is divided into speeding up, steady motion and slowing down. For every moment of each section, the paper calculates the orientation in which inertia and gravity help to hold the object. In the example given, this saved 41% of the energy."
+basis: abstract
+related_works:
+  - key: savkiv2017energy
+    why: "the energy saved on a straight path"
+  - key: savkiv2017orientation
+    why: "the model for off-center objects"
 ---
 [Download paper here](https://journals.sagepub.com/doi/full/10.1177/1729881418762670)
 

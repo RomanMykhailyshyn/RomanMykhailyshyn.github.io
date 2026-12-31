@@ -3,11 +3,22 @@ title: "Upgrade of Biaxial Mechatronic Testing Machine for Cruciform Specimens a
 collection: publications
 permalink: /publication/2022-Upgrade of Biaxial Mechatronic Testing Machine for Cruciform Specimens and Verification by FEM Analysis
 excerpt: ''
-date: 2022-10-01
+date: 2022-10-09
 venue: 'Machines'
 paperurl: 'https://www.mdpi.com/2075-1702/10/10/916'
-citation: 'Miková Ľ, Prada E, Kelemen M, Krys V, Mykhailyshyn R, Sinčák PJ, Merva T, Leštach L. (2022). &quot;Upgrade of Biaxial Mechatronic Testing Machine for Cruciform Specimens and Verification by FEM Analysis.&quot; <i>Machines</i>. 10(10), 916. https://doi.org/10.3390/machines10100916.'
+citation: 'Ľubica Miková, Erik Prada, Michal Kelemen, Václav Krys, Roman Mykhailyshyn, Peter Ján Sinčák, Tomáš Merva, and Lukáš Leštach, (2022). &quot;Upgrade of Biaxial Mechatronic Testing Machine for Cruciform Specimens and Verification by FEM Analysis.&quot; <i>Machines</i>. 10(10), 916. https://doi.org/10.3390/machines10100916.'
 authors: ["Ľubica Miková", "Erik Prada", "Michal Kelemen", "Václav Krys", "Roman Mykhailyshyn", "Peter Ján Sinčák", "Tomáš Merva", "Lukáš Leštach"]
+cite_key: mikova2022upgrade
+kind: journal article
+topics: [materials]
+takeaway: "An older machine that pulls sheet metal in two directions gets automatic hydraulic control. Tests agree with a finite element simulation."
+question: "How can an existing machine for biaxial tests of sheet metal be automated?"
+answer: "The paper adds proportional pressure valves, control electronics and a closed control loop to an existing hydraulic machine. In the test, the cross-shaped specimen behaved as the finite element model predicted. The authors conclude that the machine is suitable for measuring the elastic and plastic properties of sheet metal."
+tested: "Simulation of the control loop in MATLAB/Simulink, finite element simulation, and an experiment with a cross-shaped specimen."
+basis: full text
+related_works:
+  - key: mykhailyshyn2024mathematical
+    why: "a calculation method for plastic deformation"
 ---
 [Download paper here](https://www.mdpi.com/2075-1702/10/10/916)
 

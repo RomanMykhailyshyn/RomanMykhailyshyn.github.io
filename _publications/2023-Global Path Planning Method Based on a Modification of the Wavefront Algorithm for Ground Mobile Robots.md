@@ -3,11 +3,23 @@ title: "Global Path Planning Method Based on a Modification of the Wavefront Alg
 collection: publications
 permalink: /publication/2023-Global Path Planning Method Based on a Modification of the Wavefront Algorithm for Ground Mobile Robots
 excerpt: ''
-date: 2023-05-15
+date: 2023-02-08
 venue: 'Robotics'
 paperurl: 'https://www.mdpi.com/2218-6581/12/1/25'
-citation: 'Martin Psotka, František Duchoň, Roman Mykhailyshyn, Tölgyessy Michal, Dobiš Michal, (2023). &quot;Global Path Planning Method Based on a Modification of the Wavefront Algorithm for Ground Mobile Robots.&quot; <i>Robotics</i>. 12(1). https://doi.org/10.3390/robotics12010025.'
+citation: 'Martin Psotka, František Duchoň, Roman Mykhailyshyn, Michal Tölgyessy, Michal Dobiš, (2023). &quot;Global Path Planning Method Based on a Modification of the Wavefront Algorithm for Ground Mobile Robots.&quot; <i>Robotics</i>. 12(1), 25. https://doi.org/10.3390/robotics12010025.'
 authors: ["Martin Psotka", "František Duchoň", "Roman Mykhailyshyn", "Michal Tölgyessy", "Michal Dobiš"]
+cite_key: psotka2023global
+kind: journal article
+topics: [motion]
+takeaway: "Path planning for ground robots: a wavefront algorithm without redundant waypoints and with B-spline smoothing, compared with Dijkstra and A*."
+question: "Can the wavefront algorithm plan smoother paths for mobile robots?"
+answer: "The method removes redundant waypoints and smooths the path with B-spline curves. In the test map with many obstacles it needed 4.47 ms, compared with 7.27 ms for Dijkstra and 6.50 ms for A*. Its path had the smallest total change of direction, but was slightly longer than the path of Dijkstra (9.79 m and 9.49 m)."
+tested: "Computer maps with few and many obstacles, a house and the Willow Garage laboratory. In the two larger maps A* was the fastest, and the new method again turned the least."
+limits: "Tests with a real robot are named as future work."
+basis: full text
+related_works:
+  - key: trizuljak2019control
+    why: "control of small flying robots"
 ---
 [Download paper here](https://www.mdpi.com/2218-6581/12/1/25)
 

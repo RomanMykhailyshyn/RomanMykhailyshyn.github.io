@@ -499,3 +499,31 @@
     object-position: top;
   }
 }
+
+/*
+   Paper pages: the summary at the top and the list of related works
+   ========================================================================== */
+
+.page__content .brief {
+  margin: 1.5em 0 2em;
+  padding: 1.2em 1.4em 0.2em;
+  border: 1px solid $heading-line-color;
+  border-radius: 8px;
+
+  h2 {
+    margin-top: 0;
+  }
+
+  p {
+    margin-bottom: 0.9em;
+  }
+}
+
+.page__content .brief__question {
+  font-weight: bold;
+}
+
+.page__content .brief__note {
+  color: $gray;
+  font-size: $type-size-6;
+}

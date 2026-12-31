@@ -6,8 +6,21 @@ excerpt: ''
 date: 2025-01-01
 venue: 'Advances in Science and Technology Research Journal'
 paperurl: 'https://doi.org/10.12913/22998624/195344'
-citation: 'Puchała Krzysztof, Grzegorz Moneta, Daniel Lichoń, Rafał Grzejda, Arkadiusz Bednarz, Witold Mielniczek, Marian Łopatka, Elżbieta Szymczyk, Sergii Ignatovych, and Roman Mykhailyshyn, (2025). &quot;Aerial medical platform for soldiers and civils evacuation – Concept, implementation plan and assessment of adaptation possibility of existing technologies.&quot; <i>Advances in Science and Technology Research Journal</i>. 19(2), 28-50. https://doi.org/10.12913/22998624/195344.'
+citation: 'Krzysztof Puchała, Grzegorz Moneta, Daniel Lichoń, Rafał Grzejda, Arkadiusz Bednarz, Witold Mielniczek, Marian Łopatka, Elżbieta Szymczyk, Sergii Ignatovych, and Roman Mykhailyshyn, (2025). &quot;Aerial medical platform for soldiers and civils evacuation – Concept, implementation plan and assessment of adaptation possibility of existing technologies.&quot; <i>Advances in Science and Technology Research Journal</i>. 19(2), 28-50. https://doi.org/10.12913/22998624/195344.'
 authors: ["Krzysztof Puchała", "Grzegorz Moneta", "Daniel Lichoń", "Rafał Grzejda", "Arkadiusz Bednarz", "Witold Mielniczek", "Marian Łopatka", "Elżbieta Szymczyk", "Sergii Ignatovych", "Roman Mykhailyshyn"]
+cite_key: puchala2025aerial
+kind: journal article
+online: 2024-10-29
+topics: [motion]
+takeaway: "A concept for a drone that picks up a wounded person and flies them to medical care, with a review of the technology that already exists."
+question: "Could a drone pick up a wounded person and bring them to medical care?"
+answer: "The paper reviews existing drones and medical robots and proposes a helicopter layout with tandem and side rotors that keeps the patient horizontal. The preliminary design weighs 1690.5 kg, carries about 160 kg and flies at 120 km/h with a range of 35 km (70 km for the round trip)."
+tested: "A concept with preliminary calculations. No drone was built."
+limits: "Legal, ethical and medical questions also have to be solved before such a drone can be used."
+basis: full text
+related_works:
+  - key: trizuljak2019control
+    why: "control of small quadrotors"
 ---
 [Download paper here](https://doi.org/10.12913/22998624/195344)
 

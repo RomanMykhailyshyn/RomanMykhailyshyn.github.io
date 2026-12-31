@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+{% comment %} All papers of the site in BibTeX, made from the same files as the pages {% endcomment %}{% assign all_works = site.publications | concat: site.talks | sort: "date" | reverse %}% Papers of {{ site.name }}, {{ "/publications/" | absolute_url }}
+% Talks without a paper are not included.
+{% for work in all_works %}{% if work.cite_key %}
+{% include bibtex-entry.html paper=work %}{% endif %}{% endfor %}

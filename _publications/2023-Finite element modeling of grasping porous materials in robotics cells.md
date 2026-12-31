@@ -3,10 +3,26 @@ title: "Finite element modeling of grasping porous materials in robotics cells"
 collection: publications
 permalink: /publication/2023-Finite element modeling of grasping porous materials in robotics cells
 excerpt: ''
-date: 2023-08-01
+date: 2023-11-01
 venue: 'Robotica'
 paperurl: 'https://doi.org/10.1017/S0263574723001121'
-citation: 'Roman Mykhailyshyn, Ann Majewicz Fey, Jing Xiao, (2023). &quot; Finite element modeling of grasping porous materials in robotics cells.&quot; <i>Robotica</i>. 41(11), 3485-3500. https://doi.org/10.1017/S0263574723001121.'
+citation: 'Roman Mykhailyshyn, Ann Majewicz Fey, Jing Xiao, (2023). &quot;Finite element modeling of grasping porous materials in robotics cells.&quot; <i>Robotica</i>. 41(11), 3485-3500. https://doi.org/10.1017/S0263574723001121.'
+cite_key: mykhailyshyn2023finite
+kind: journal article
+online: 2023-08-17
+authors: ["Roman Mykhailyshyn", "Ann Majewicz Fey", "Jing Xiao"]
+topics: [deformable, pneumatic]
+takeaway: "A simulation model for gripping porous objects such as fabric. Its lifting force differs from experiments by 13%."
+question: "How can the force of a gripper on fabric, which lets air through, be simulated?"
+answer: "The model represents the porous object by a channel through which the air flows. The length of this channel is chosen to match the permeability of the material. For three textile materials, the calculated lifting force differs from the measured force by 13%. The pressure on the fabric is uneven, so the paper recommends feeding the air into the chamber through radial holes."
+tested: "Finite element simulation with the SST turbulence model, and experiments with three textile materials."
+limits: "If the anti-vibration insert or the gap of the ring nozzle changes, the parameters of the model have to be determined again."
+basis: full text
+related_works:
+  - key: mykhailyshyn2023gripping
+    why: "the gripper that is modeled here"
+  - key: alkis2026robotic
+    why: "automatic tests of materials with a gripper"
 ---
 [Download paper here](https://www.cambridge.org/core/journals/robotica/article/finite-element-modeling-of-grasping-porous-materials-in-robotics-cells/2F3370037A36269D8690047F8A488880)
 

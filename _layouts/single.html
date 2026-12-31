@@ -59,11 +59,14 @@ layout: default
 
       <section class="page__content{% if page.collection == "posts" or page.collection == "talks" %} page__content--photos{% endif %}" itemprop="text">
         {% if page.collection == 'publications' %}
+          {% include brief.html paper=page %}
           <h2>Abstract</h2>
           {{ paper_text }}
           {% include bibtex.html %}
+          {% include related-works.html paper=page %}
         {% else %}
           {% include lazy-media.html html=content %}
+          {% if page.collection == "portfolio" %}{% include project-papers.html project=page %}{% endif %}
         {% endif %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>

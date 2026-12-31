@@ -1,0 +1,21 @@
+{% comment %}
+  Up to three related works and the topics of a paper or talk. Written in its file:
+    related_works:
+      - key: mykhailyshyn2024toward      the cite_key of the other paper
+        why: "what it adds"
+    topics: [deformable]                 ids from _data/topics.yml
+  Use: include related-works.html paper=page
+{% endcomment %}
+{% assign all_works = site.publications | concat: site.talks %}
+{% if include.paper.related_works or include.paper.topics %}
+<h2 id="related">Related work</h2>
+{% if include.paper.related_works %}
+<ul class="related-works">
+{% for item in include.paper.related_works limit: 3 %}
+{% assign work = all_works | where: "cite_key", item.key | first %}
+{% if work %}<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a> ({{ work.date | date: "%Y" }}): {{ item.why | escape_once }}</li>{% endif %}
+{% endfor %}
+</ul>
+{% endif %}
+<p>All papers on {% for id in include.paper.topics %}{% assign topic = site.data.topics | where: "id", id | first %}<a href="{{ base_path }}/publications/#topic-{{ topic.id }}">{{ topic.title | escape_once }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}</p>
+{% endif %}

@@ -8,7 +8,16 @@
   <meta name="citation_author" content="{{ name | escape_once }}">
 {% endfor %}
 <meta name="citation_publication_date" content="{{ page.date | date: "%Y" }}">
+{% if page.online %}<meta name="citation_online_date" content="{{ page.online | date: "%Y/%m/%d" }}">{% endif %}
+{% case page.kind %}
+  {% when "conference paper" or "workshop paper" %}
+<meta name="citation_conference_title" content="{{ journal | strip_html | strip | escape_once }}">
+  {% when "book chapter" %}
+<meta name="citation_inbook_title" content="{{ page.book | strip | escape_once }}">
 <meta name="citation_journal_title" content="{{ page.venue | strip | escape_once }}">
+  {% else %}
+<meta name="citation_journal_title" content="{{ page.venue | strip | escape_once }}">
+{% endcase %}
 {% if volume != "" %}<meta name="citation_volume" content="{{ volume }}">{% endif %}
 {% if issue != "" %}<meta name="citation_issue" content="{{ issue }}">{% endif %}
 {% if page_range[0] %}<meta name="citation_firstpage" content="{{ page_range[0] }}">{% endif %}

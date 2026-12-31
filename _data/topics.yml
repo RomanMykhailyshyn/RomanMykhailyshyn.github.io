@@ -1,0 +1,30 @@
+# Topics of the papers. A paper or talk belongs to a topic when its file lists the id: topics: [pneumatic, deformable]
+# project: the page of the project that covers the topic; it then shows its papers with one sentence about each (optional)
+- id: pneumatic
+  title: "Bernoulli and other pneumatic grippers"
+  project: /bernoulli-gripper/
+- id: deformable
+  title: "Grasping fabric and other deformable materials"
+  project: /portfolio/portfolio-1/
+- id: vortex
+  title: "Vortex grippers and soft tissue"
+  project: /portfolio/portfolio-4/
+- id: adaptive
+  title: "Adaptive and bio-inspired grippers"
+  project: /portfolio/portfolio-2/
+- id: orientation
+  title: "Gripper orientation, force and energy during motion"
+  project: /portfolio/portfolio-7/
+- id: learning
+  title: "Robot learning"
+  project: /portfolio/portfolio-3/
+- id: sensing
+  title: "Sensing and inspection"
+- id: motion
+  title: "Robot motion, mobile and flying robots"
+- id: materials
+  title: "Materials and manufacturing processes"
+- id: lighting
+  title: "LED and lamp electronics"
+- id: power
+  title: "Power measurement and smart grids"

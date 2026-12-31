@@ -3,10 +3,23 @@ title: "Surface Illumination as a Factor Influencing the Efficacy of Defect Reco
 collection: publications
 permalink: /publication/2024-Surface Illumination as a Factor Influencing the Efficacy of Defect Recognition on a Rolled Metal Surface Using a Deep Neural Network
 excerpt: ''
-date: 2024-01-05
+date: 2024-03-20
 venue: 'Applied Sciences'
 paperurl: 'https://doi.org/10.3390/app14062591'
-citation: 'Pavlo Maruschak, Ihor Konovalenko, Yaroslav Osadtsa, Volodymyr Medvid, Oleksandr Shovkun, Denys Baran, Halyna Kozbur, Roman Mykhailyshyn (2024). &quot; Surface Illumination as a Factor Influencing the Efficacy of Defect Recognition on a Rolled Metal Surface Using a Deep Neural Network.&quot; <i>Applied Sciences</i>. 14(6):2591. https://doi.org/10.3390/app14062591.'
+citation: 'Pavlo Maruschak, Ihor Konovalenko, Yaroslav Osadtsa, Volodymyr Medvid, Oleksandr Shovkun, Denys Baran, Halyna Kozbur, Roman Mykhailyshyn (2024). &quot;Surface Illumination as a Factor Influencing the Efficacy of Defect Recognition on a Rolled Metal Surface Using a Deep Neural Network.&quot; <i>Applied Sciences</i>. 14(6):2591. https://doi.org/10.3390/app14062591.'
+cite_key: maruschak2024surface
+kind: journal article
+authors: ["Pavlo Maruschak", "Ihor Konovalenko", "Yaroslav Osadtsa", "Volodymyr Medvid", "Oleksandr Shovkun", "Denys Baran", "Halyna Kozbur", "Roman Mykhailyshyn"]
+topics: [materials, sensing]
+takeaway: "How bright should the light be when a neural network looks for defects on rolled steel? About 200 lx gave the best result."
+question: "How does lighting change the way a neural network recognizes defects on rolled metal?"
+answer: "The best result was reached at about 200 lx (Dice similarity coefficient of 0.93). Below about 150 lx, most defects were missed. Above about 250 lx, more small objects were wrongly recognized as defects."
+tested: "One example surface of a steel sheet, lit by an LED unit and by an incandescent lamp at different brightness."
+limits: "The numbers are for the tested steel surface and neural network. The method can be used to find the best lighting for other setups."
+basis: full text
+related_works:
+  - key: beliakova2023research
+    why: "keeping the light of LEDs stable"
 ---
 [Download paper here](https://doi.org/10.3390/app14062591)
 

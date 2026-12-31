@@ -6,7 +6,25 @@ excerpt: ''
 date: 2026-06-24
 venue: 'IEEE Access'
 paperurl: 'https://doi.org/10.1109/ACCESS.2026.3706808'
-citation: 'Roman Mykhailyshyn, and Ann Majewicz Fey, (2026). &quot;Investigating a Fluidic Vortex Grasping Mechanism for Complex Objects and Bio-Inspired Tissue.&quot; <i>IEEE Access</i>. 14. https://doi.org/10.1109/ACCESS.2026.3706808.'
+citation: 'Roman Mykhailyshyn, and Ann Majewicz Fey, (2026). &quot;Investigating a Fluidic Vortex Grasping Mechanism for Complex Objects and Bio-Inspired Tissue.&quot; <i>IEEE Access</i>. 14, 101032-101048. https://doi.org/10.1109/ACCESS.2026.3706808.'
+cite_key: mykhailyshyn2026investigating
+kind: journal article
+authors: ["Roman Mykhailyshyn", "Ann Majewicz Fey"]
+preprint: "https://arxiv.org/abs/2501.07832"
+topics: [vortex]
+takeaway: "A vortex gripper lifts soft, curved surfaces, artificial tissue and ex vivo porcine intestine. Friction elements add 68% of force on average."
+question: "Can a vortex gripper lift soft, curved objects such as tissue without pinching them?"
+answer: "In laboratory tests it lifted soft surfaces of different shapes, artificial tissue and ex vivo porcine intestine. Small cylindrical friction elements reduced sliding and vibration, and increased the lifting force by 68% on average. The dataset is used to train a machine learning model of the force."
+tested: "41 soft surfaces (a flat one, and convex and concave domes and cylinders with ten radii each), nozzles of 0.6, 0.8 and 1.0 mm, and supply pressures of 100 to 400 kPa."
+limits: "These are not clinical results. The authors ask for studies of possible tissue damage and for clinical validation before medical use."
+basis: full text
+related_works:
+  - key: mykhailyshyn2024lowcontact
+    why: "the first conference paper on this gripper"
+  - key: kojouharov2026soft
+    why: "a soft vortex gripper on a robotic hand"
+  - key: mykhailyshyn2022systematic
+    why: "vortex grippers among pneumatic grippers"
 ---
 [Download paper here](https://doi.org/10.1109/ACCESS.2026.3706808)
 

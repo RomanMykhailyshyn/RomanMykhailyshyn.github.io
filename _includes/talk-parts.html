@@ -1,10 +1,16 @@
 {% comment %}
   Splits the text of one talk into: authors, source (conference, pages and DOI).
   Use: include talk-parts.html talk=post
-  The text of the talk is written like this:
+  A talk with a paper has the same "citation" field as a publication, see publication-parts.html.
+  Older way, still understood: the citation in the text of the talk, written like this:
     Recommended citation: A. Author, B. Author, (2026). "Title." Conference, City, 2026, pp. 1-6, doi: [10.1000/xyz](https://doi.org/10.1000/xyz).
   If it is written in another way, both stay empty.
 {% endcomment %}
+{% if include.talk.citation %}
+{% include publication-parts.html paper=include.talk %}
+{% capture source %}{{ journal }}{{ details }}{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% elsif include.talk.paperurl and include.talk.paperurl != "" %} <a href="{{ include.talk.paperurl }}">Download the paper</a>{% endif %}{% endcapture %}
+{% else %}
+{% assign doi_url = "" %}
 {% assign authors = "" %}
 {% assign source = "" %}
 {% assign citation_parts = include.talk.content | split: "Recommended citation:" %}
@@ -53,4 +59,5 @@
       {% endif %}
     {% endif %}
   {% endif %}
+{% endif %}
 {% endif %}

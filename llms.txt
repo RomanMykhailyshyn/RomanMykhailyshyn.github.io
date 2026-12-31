@@ -1,0 +1,41 @@
+---
+layout: null
+sitemap: false
+---
+{% comment %} Overview of the site for language models (llmstxt.org), made from the same files as the pages {% endcomment -%}
+# {{ site.title }}
+
+> {{ site.description }}
+
+## Papers
+
+- [Publications]({{ "/publications/" | absolute_url }}): journal articles and book chapters, by topic and by year
+- [Talks and conference papers]({{ "/talks/" | absolute_url }}): conference papers and lectures
+- [BibTeX of all papers]({{ "/publications.bib" | absolute_url }})
+- [All papers as JSON]({{ "/publications.json" | absolute_url }}): authors, DOI, page and a one-sentence summary of each paper
+
+## Projects
+
+{% for project in site.portfolio -%}
+- [{{ project.title }}]({{ project.url | absolute_url }}): {{ project.description }}
+{% endfor -%}
+- [ARTiS]({{ "/artis/" | absolute_url }}): project page of the ARTiS adaptive tool gripper, with videos and hardware files
+- [STIFF]({{ "/stiff/" | absolute_url }}): project page of the STIFF sectional Fin Ray fingers
+
+## Topics
+
+{% assign all_works = site.publications | concat: site.talks | sort: "date" | reverse -%}
+{% for topic in site.data.topics -%}
+{% assign topic_works = "" | split: "" -%}
+{% for work in all_works -%}{% if work.cite_key and work.topics contains topic.id %}{% assign topic_works = topic_works | push: work %}{% endif %}{% endfor -%}
+- [{{ topic.title }}]({{ "/publications/" | absolute_url }}#topic-{{ topic.id }}): {{ topic_works | size }} {% if topic_works.size == 1 %}paper{% else %}papers{% endif %}{% assign first_year = topic_works.last.date | date: "%Y" %}{% assign last_year = topic_works.first.date | date: "%Y" %}, {% if first_year != last_year %}{{ first_year }} to {% endif %}{{ last_year }}
+{% endfor %}
+## Reviews
+
+{% for work in all_works -%}{% if work.kind == "review article" -%}
+- [{{ work.title | strip }}]({{ work.url | absolute_url }}): {{ work.takeaway }}
+{% endif -%}{% endfor %}
+## About
+
+- [Home page]({{ "/" | absolute_url }}): research areas, affiliation and contact
+- [CV]({{ "/cv/" | absolute_url }})

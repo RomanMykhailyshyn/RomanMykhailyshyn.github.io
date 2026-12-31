@@ -3,11 +3,25 @@ title: "Three-Dimensional Printing of Cylindrical Nozzle Elements of Bernoulli G
 collection: publications
 permalink: /publication/2022-Three-Dimensional Printing of Cylindrical Nozzle Elements of Bernoulli Gripping Devices for Industrial Robots
 excerpt: ''
-date: 2022-12-01
+date: 2022-12-03
 venue: 'Robotics'
 paperurl: 'https://www.mdpi.com/2218-6581/11/6/140'
-citation: 'Mykhailyshyn, R.; Duchoň, F.; Mykhailyshyn, M.; Majewicz Fey, A. (2022). &quot;Three-Dimensional Printing of Cylindrical Nozzle Elements of Bernoulli Gripping Devices for Industrial Robots.&quot; <i>Robotics</i>. 11(6), 140. https://doi.org/10.3390/robotics11060140.'
+citation: 'Roman Mykhailyshyn, František Duchoň, Mykhailo Mykhailyshyn, and Ann Majewicz Fey, (2022). &quot;Three-Dimensional Printing of Cylindrical Nozzle Elements of Bernoulli Gripping Devices for Industrial Robots.&quot; <i>Robotics</i>. 11(6), 140. https://doi.org/10.3390/robotics11060140.'
 authors: ["Roman Mykhailyshyn", "František Duchoň", "Mykhailo Mykhailyshyn", "Ann Majewicz Fey"]
+cite_key: mykhailyshyn2022threedimensional
+kind: journal article
+topics: [pneumatic]
+takeaway: "How FDM print settings change the nozzle diameter and the lifting force of a 3D-printed Bernoulli gripper: thinner layers lift more."
+question: "How do 3D print settings and the gap change the lifting force of a printed Bernoulli gripper?"
+answer: "Thicker layers make a rougher surface, which causes swirls in the air and lowers the lifting force. As the gap grows, the effect of the roughness gets smaller. Printed holes come out too small, so the paper gives three coefficients to calculate the diameter that has to be drawn in the CAD model."
+tested: "Grippers with a nozzle of 6 mm, printed in PLA with layers of 0.05 to 0.2 mm. The effect of the gap was measured at 300 kPa."
+limits: "The filaments shrink differently, so the shrinkage has to be measured for each one."
+basis: full text
+related_works:
+  - key: mykhailyshyn2023optimization
+    why: "the best diameter and gap for a 6 mm nozzle"
+  - key: mykhailyshyn2021substantiation
+    why: "friction pads for these grippers"
 ---
 [Download paper here](https://www.mdpi.com/2218-6581/11/6/140)
 

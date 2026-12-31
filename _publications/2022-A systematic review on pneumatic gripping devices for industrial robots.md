@@ -3,10 +3,26 @@ title: "A Systematic Review on Pneumatic Gripping Devices for Industrial Robots"
 collection: publications
 permalink: /publication/2022-A systematic review on pneumatic gripping devices for industrial robots
 excerpt: ''
-date: 2022-08-01
+date: 2022-08-23
 venue: 'Transport'
 paperurl: 'https://journals.vilniustech.lt/index.php/Transport/article/view/17110'
 citation: 'R. Mykhailyshyn, V. Savkiv, P. Maruschak, J. Xiao, (2022). &quot;A Systematic Review on Pneumatic Gripping Devices for Industrial Robots.&quot; <i>Transport</i>. 37(3), 201–231. https://doi.org/10.3846/transport.2022.17110.'
+cite_key: mykhailyshyn2022systematic
+kind: review article
+authors: ["Roman Mykhailyshyn", "Volodymyr Savkiv", "Pavlo Maruschak", "Jing Xiao"]
+topics: [pneumatic]
+takeaway: "A classification of vacuum, jet and combined pneumatic grippers for industrial robots, with the advantages and disadvantages of typical designs."
+question: "Which pneumatic gripper suits which object and which kind of contact?"
+answer: "The review sorts pneumatic grippers into vacuum, jet and combined devices. It compares them by features such as the type of contact, the base of the object, the working range, the number of grippers and the type of control. For typical designs it lists advantages, disadvantages and examples of use."
+limits: "The review sorts published designs. It does not test them against each other under the same conditions."
+basis: full text
+related_works:
+  - key: mykhailyshyn2023gripping
+    why: "a gripper for fabric"
+  - key: mykhailyshyn2026investigating
+    why: "a vortex gripper for soft tissue"
+  - key: mykhailyshyn2023optimization
+    why: "the design of a Bernoulli gripper"
 ---
 [Download paper here](https://journals.vilniustech.lt/index.php/Transport/article/view/17110/11276)
 

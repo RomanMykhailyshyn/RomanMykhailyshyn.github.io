@@ -12,6 +12,8 @@ author_profile: true
 
 {% include base_path %}
 
+{% include topic-index.html %}
+
 {% assign shown_year = "" %}
 {% for post in site.publications reversed %}
 {% assign year = post.date | date: "%Y" %}

@@ -94,36 +94,44 @@
       "url": {{ home_url | jsonify }},
       "sameAs": {{ site.social.links | jsonify }}
     },
-    {% if page.collection == "publications" %}
-    {% include publication-parts.html paper=page %}
-    {% if page.authors %}
-      {% assign names = page.authors %}
-    {% else %}
-      {% assign names = authors | replace: " and ", "," | replace: "&", "," | split: "," %}
-    {% endif %}
+    {% if page.cite_key %}
+    {% include paper-details.html paper=page %}
+    {% capture source_part %}
+      {% case page.kind %}
+        {% when "conference paper" or "workshop paper" %}
+        { "@type": "Book", "name": {{ journal | strip_html | strip | replace: "&amp;", "&" | jsonify }} }
+        {% when "book chapter" %}
+        { "@type": "Book", "name": {{ page.book | jsonify }}, "isPartOf": { "@type": "BookSeries", "name": {{ page.venue | strip | jsonify }} } }
+        {% else %}
+          {% capture periodical %}{ "@type": "Periodical", "name": {{ page.venue | strip | jsonify }} }{% endcapture %}
+          {% if volume != "" %}{% capture periodical %}{ "@type": "PublicationVolume", "volumeNumber": {{ volume | jsonify }}, "isPartOf": {{ periodical }} }{% endcapture %}{% endif %}
+          {% if issue != "" %}{% capture periodical %}{ "@type": "PublicationIssue", "issueNumber": {{ issue | jsonify }}, "isPartOf": {{ periodical }} }{% endcapture %}{% endif %}
+          {{ periodical }}
+      {% endcase %}
+    {% endcapture %}
+    {% assign keywords = "" | split: "" %}
+    {% for id in page.topics %}{% assign topic = site.data.topics | where: "id", id | first %}{% assign keywords = keywords | push: topic.title %}{% endfor %}
     {
       "@type": "ScholarlyArticle",
       "@id": {{ page_url | append: "#paper" | jsonify }},
       "url": {{ page_url | jsonify }},
+      "mainEntityOfPage": {{ page_url | jsonify }},
       "headline": {{ plain_title | jsonify }},
       "name": {{ plain_title | jsonify }},
+      {% if page.takeaway %}"description": {{ page.takeaway | jsonify }},{% endif %}
       "datePublished": {{ page.date | date: "%Y" | jsonify }},
       {% if doi != "" %}
       "sameAs": {{ doi_url | jsonify }},
       "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ doi | jsonify }} },
       {% endif %}
-      "isPartOf": { "@type": "{% if page.venue contains "Lecture Notes" %}BookSeries{% else %}Periodical{% endif %}", "name": {{ page.venue | strip | jsonify }} },
+      {% if page_range[0] %}"pagination": {{ page_range | join: "-" | jsonify }},{% endif %}
+      {% if keywords.size > 0 %}"keywords": {{ keywords | jsonify }},{% endif %}
+      "isPartOf": {{ source_part | strip }},
       "author": [
-        {% for name in names %}
-          {% assign author = name | strip %}
-          {% assign last_char = author | slice: -1 %}
-          {% if last_char == "." %}
-            {% assign length = author | size | minus: 1 %}
-            {% assign author = author | slice: 0, length %}
-          {% endif %}
-          {% if author == "Roman Mykhailyshyn" or author == "R. Mykhailyshyn" or author == "Mykhailyshyn Roman" or author == "Mykhailyshyn R" %}
+        {% for author in names %}
+          {% if author == "Roman Mykhailyshyn" or author == "R. Mykhailyshyn" %}
         { "@id": {{ person_id | jsonify }} }{% unless forloop.last %},{% endunless %}
-          {% elsif author != "" %}
+          {% else %}
         { "@type": "Person", "name": {{ author | jsonify }} }{% unless forloop.last %},{% endunless %}
           {% endif %}
         {% endfor %}

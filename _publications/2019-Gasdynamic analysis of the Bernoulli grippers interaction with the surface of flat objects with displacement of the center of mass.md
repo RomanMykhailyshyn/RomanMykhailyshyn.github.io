@@ -7,6 +7,20 @@ date: 2019-01-01
 venue: 'Vacuum'
 paperurl: ''
 citation: 'V. Savkiv, R. Mykhailyshyn, F. Duchon, (2019). &quot;Gasdynamic Analysis of the Bernoulli Grippers Interaction with the Surface of Flat Objects with Displacement of the Center of Mass.&quot; <i>Vacuum</i>. 159. 524 – 533. https://doi.org/10.1016/j.vacuum.2018.11.005.'
+cite_key: savkiv2019gasdynamic
+kind: journal article
+authors: ["Volodymyr Savkiv", "Roman Mykhailyshyn", "Frantisek Duchon"]
+topics: [pneumatic]
+takeaway: "What happens to the air pressure, force and torque of a Bernoulli gripper when the center of mass of a flat object is not under the gripper."
+question: "What happens when a Bernoulli gripper lifts a flat object whose center of mass is off-center?"
+answer: "The object tilts, so the gap and the pressure in it become uneven. How uneven depends on how far the center of mass is displaced. The paper gives formulas for the pressure, the force and the torque, and determines the position of the object for different weights and centers of mass."
+tested: "Calculations and experiments with flat objects."
+basis: abstract
+related_works:
+  - key: mykhailyshyn2018substantiation
+    why: "the earlier conference paper on this topic"
+  - key: savkiv2021investigation
+    why: "how precisely the gripper positions objects"
 ---
 [Download paper here](https://doi.org/10.1016/j.vacuum.2018.11.005)
 

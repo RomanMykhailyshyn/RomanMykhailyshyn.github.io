@@ -3,11 +3,26 @@ title: "Optimization of Outer Diameter Bernoulli Gripper with Cylindrical Nozzle
 collection: publications
 permalink: /publication/2023-Optimization of Outer Diameter Bernoulli Gripper with Cylindrical Nozzle
 excerpt: ''
-date: 2023-06-19
+date: 2023-06-20
 venue: 'Machines'
 paperurl: 'https://doi.org/10.3390/machines11060667'
-citation: 'Mykhailyshyn Roman, František Duchoň, Ivan Virgala, Peter Jan Sinčák, and Ann Majewicz Fey (2023). &quot; Optimization of Outer Diameter Bernoulli Gripper with Cylindrical Nozzle.&quot; <i>Machines</i>. 11(6):667. https://doi.org/10.3390/machines11060667.'
+citation: 'Roman Mykhailyshyn, František Duchoň, Ivan Virgala, Peter Jan Sinčák, and Ann Majewicz Fey, (2023). &quot;Optimization of Outer Diameter Bernoulli Gripper with Cylindrical Nozzle.&quot; <i>Machines</i>. 11(6):667. https://doi.org/10.3390/machines11060667.'
 authors: ["Roman Mykhailyshyn", "František Duchoň", "Ivan Virgala", "Peter Jan Sinčák", "Ann Majewicz Fey"]
+cite_key: mykhailyshyn2023optimization
+kind: journal article
+topics: [pneumatic]
+takeaway: "For a 6 mm nozzle, the best Bernoulli gripper has an outer diameter of 50 mm and a gap of 0.3 mm. A rounded nozzle adds 30 to 50% of force."
+question: "Which outer diameter, gap and nozzle shape give a Bernoulli gripper the most lifting force?"
+answer: "For a nozzle of 6 mm, the best outer diameter is 50 mm and the best gap is 0.3 mm. A rounded nozzle gives 30 to 50% more force and uses less than 10% more air. The conclusions of the paper state 40 to 50%."
+tested: "Simulation of the airflow in Ansys, for example at 300 kPa, with outer diameters of 30 to 80 mm."
+basis: full text
+related_works:
+  - key: mykhailyshyn2022influence
+    why: "the air inlet, fitting and ring nozzle"
+  - key: mykhailyshyn2022threedimensional
+    why: "3D-printed grippers with a 6 mm nozzle"
+  - key: mykhailyshyn2021substantiation
+    why: "friction pads"
 ---
 [Download paper here](https://www.mdpi.com/2075-1702/11/6/667)
 

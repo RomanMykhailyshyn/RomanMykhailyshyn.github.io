@@ -3,10 +3,19 @@ title: "The influence of rheology and design of modelling rolls on the flow and 
 collection: publications
 permalink: /publication/2023-The influence of rheology and design of modelling rolls on the flow and specific gravity during dough rolling and injection
 excerpt: ''
-date: 2023-05-01
+date: 2023-06-01
 venue: 'Journal of Advanced Manufacturing Systems'
 paperurl: 'https://www.worldscientific.com/doi/epdf/10.1142/S0219686723500208'
 citation: 'Ihor Stadnyk, Volodymyr Piddubnyi, Roman Mykhailyshyn, Ievgenii Petrychenko, Viktor Fedoriv, Volodymyr Kaspruk, (2023). &quot;The influence of rheology and design of modelling rolls on the flow and specific gravity during dough rolling and injection.&quot; <i>Journal of Advanced Manufacturing Systems</i>. 22(2), 403–421. https://doi.org/10.1142/S0219686723500208.'
+cite_key: stadnyk2023influence
+kind: journal article
+online: 2022-09-30
+authors: ["Ihor Stadnyk", "Volodymyr Piddubnyi", "Roman Mykhailyshyn", "Ievgenii Petrychenko", "Viktor Fedoriv", "Volodymyr Kaspruk"]
+topics: [materials]
+takeaway: "A mathematical model of dough in the gap between rotating rolls, which links the design of the rolls to flow, pressure and power."
+question: "How do the properties of dough and the design of the rolls change the rolling process?"
+answer: "The paper models the flow of the dough in the gap between rotating rolls and calculates the useful specific power. The method links the quality of rolling, the speed and the pressure to the properties of the dough and to the shape and position of the rolls."
+basis: abstract
 ---
 [Download paper here](https://www.worldscientific.com/doi/epdf/10.1142/S0219686723500208)
 

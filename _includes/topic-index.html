@@ -1,0 +1,30 @@
+{% comment %}
+  Papers and conference papers by topic, for the top of the Publications page. The topics are in _data/topics.yml.
+  It works without JavaScript; the script only opens a topic when a link leads to it.
+{% endcomment %}
+{% assign all_works = site.publications | concat: site.talks | sort: "date" | reverse %}
+<h2 id="topics" class="archive__subtitle">By topic</h2>
+<div class="topics">
+{% for topic in site.data.topics %}
+{% capture items %}{% for work in all_works %}{% if work.cite_key and work.topics contains topic.id %}<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a>, {{ work.date | date: "%Y" }}{% unless work.collection == "publications" %} ({{ work.kind }}){% endunless %}</li>
+{% endif %}{% endfor %}{% endcapture %}
+{% assign item_count = items | split: "<li>" | size | minus: 1 %}
+<details class="topics__topic" id="topic-{{ topic.id }}">
+<summary>{{ topic.title | escape_once }} <span class="topics__count">({{ item_count }})</span></summary>
+{% if topic.project %}{% assign project = site.portfolio | where: "url", topic.project | first %}<p>Project: <a href="{{ base_path }}{{ topic.project }}">{{ project.title | escape_once }}</a></p>{% endif %}
+<ul>
+{{ items }}</ul>
+</details>
+{% endfor %}
+</div>
+<p class="topics__export">All papers as a file: <a href="{{ base_path }}/publications.bib">BibTeX</a> &middot; <a href="{{ base_path }}/publications.json">JSON</a></p>
+<script>
+(function () {
+  function show() {
+    var topic = location.hash.indexOf("#topic-") === 0 && document.getElementById(location.hash.slice(1));
+    if (topic) { topic.open = true; topic.scrollIntoView(); }
+  }
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>

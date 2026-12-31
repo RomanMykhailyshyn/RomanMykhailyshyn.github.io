@@ -6,7 +6,20 @@ excerpt: ''
 date: 2017-01-01
 venue: 'Procedia Engineering'
 paperurl: ''
-citation: 'V. Savkiv., R. Mykhailyshyn., O. Fendo, M. Mykhailyshyn,  (2017). &quot;Orientation Modeling of Bernoulli Gripper Device with Off-Centered Masses of the Manipulating Object.&quot; <i>Procedia Engineering</i>. 187, 264 – 271. https://doi.org/10.1016/j.proeng.2017.04.374.'
+citation: 'V. Savkiv, R. Mykhailyshyn, O. Fendo, M. Mykhailyshyn, (2017). &quot;Orientation Modeling of Bernoulli Gripper Device with Off-Centered Masses of the Manipulating Object.&quot; <i>Procedia Engineering</i>. 187, 264 – 271. https://doi.org/10.1016/j.proeng.2017.04.374.'
+cite_key: savkiv2017orientation
+kind: journal article
+authors: ["Volodymyr Savkiv", "Roman Mykhailyshyn", "Olena Fendo", "Mykhailo Mykhailyshyn"]
+topics: [orientation]
+takeaway: "A model of the best gripper orientation when the center of mass of the object is off-center and the robot moves along a straight path."
+question: "How should a robot orient a Bernoulli gripper when the center of mass of the object is not under the gripper?"
+answer: "The paper gives a model of the orientation that needs the least energy to hold the object, and a formula for the minimum lifting force in every segment of a straight path. The model includes air drag and the inertial forces that appear when the gripper turns."
+basis: abstract
+related_works:
+  - key: savkiv2018modeling
+    why: "the extension to a curved path"
+  - key: savkiv2019gasdynamic
+    why: "the airflow when the center of mass is displaced"
 ---
 [Download paper here](https://www.sciencedirect.com/science/article/pii/S1877705817319045)
 

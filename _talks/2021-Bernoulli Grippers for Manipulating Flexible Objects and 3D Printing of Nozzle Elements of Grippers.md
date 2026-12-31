@@ -6,6 +6,7 @@ permalink: /talks/2021-Bernoulli Grippers for Manipulating Flexible Objects and 
 venue: "Robotics Engineering Colloquium Series, Department of Robotics Engineering, Worcester Polytechnic Institute"
 date: 2021-10-29
 location: "Worcester MA, USA"
+topics: [pneumatic, deformable]
 ---
 <br/><img src='/images/wpi_col.jpg' alt='Roman Mykhailyshyn and the lecture hall during the colloquium talk at Worcester Polytechnic Institute' width='500' height='398'>
 <br />
