@@ -127,6 +127,8 @@ class Faults(unittest.TestCase):
         (PAGE, "Why lifting straight up fails</h2>", "Another heading</h2>", "section is not on the page"),
         (PAGE, '<meta name="description"', '<meta name="robots" content="noindex"><meta name="description"', "redirect or noindex page"),
         (PAGE, "/publications/#topic-deformable", "/publications/#topic-other", "no such place on the page"),
+        (PAGE, '/grasping-textiles/">', '/cv/">', "no link to the guide on the page"),
+        ("grasping-textiles/index.html", '"@type": "TechArticle"', '"@type": "WebPage"', "does not name the guide"),
         ("cv/index.html", 'href="https://romanmykhailyshyn.github.io/talks/', 'href="https://romanmykhailyshyn.github.io/talk/', "broken link"),
         ("sitemap.txt", "publication/2027-Dex\n", "publication/2027-Dax\n", "page does not exist"),
         ("robots.txt", "Sitemap:", "User-agent: OAI-SearchBot\nDisallow: /publication/\n\nSitemap:", "OAI-SearchBot may not read"),

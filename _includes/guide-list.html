@@ -1,0 +1,9 @@
+{% comment %} The practical guides of the site (pages with "guide: true"), for the top of the Posts page {% endcomment %}
+{% assign guides = site.portfolio | concat: site.pages | where: "guide", true %}
+<h2 id="guides" class="archive__subtitle">Practical guides</h2>
+{% for guide in guides %}
+<article class="publication">
+  <h3 class="publication__title"><a href="{{ base_path }}{{ guide.url }}">{{ guide.title | escape_once }}</a></h3>
+  <p class="publication__source">{{ guide.description | escape_once }}</p>
+</article>
+{% endfor %}

@@ -1,4 +1,4 @@
-# Maintenance of the papers and the site checks
+# Maintenance of the papers and guides, and the site checks
 
 This folder is not part of the published website. Every fact about a paper is written once, in the file of the paper.
 The pages, the lists, the topics, the BibTeX and JSON files, the sitemaps and the data for search engines are made from it.
@@ -122,6 +122,51 @@ project page is optional.
 If the text of an old page changes a lot, add `last_modified_at: 2027-03-15` to its file. The sitemap shows this date.
 Do not add it for small corrections.
 
+## Add one new guide
+
+A guide answers one practical question for engineers, for example `/bernoulli-gripper/`. Write one only if several of your own papers
+answer the question. Create the file `_pages/guide-shortname.md`:
+
+```yaml
+---
+title: "How Something Works and When to Use It"
+permalink: /something/
+description: "What the reader learns, up to 160 characters."
+share_image: share/something.jpg
+guide: true
+project: /portfolio/portfolio-4/
+research:
+  - key: mykhailyshyn2027title
+    why: "What the guide takes from this paper."
+sources:
+  - text: "A. Author, B. Author"
+    title: "Title of a paper by others"
+    venue: "Name of the Journal"
+    year: 2025
+    doi: 10.1234/abc.2025.001
+    why: "What the guide takes from it."
+last_modified_at: 2027-03-01
+---
+The text.
+
+{% include guide-research.html guide=page %}
+```
+
+| Field | Rule |
+| --- | --- |
+| `permalink` | Short, with the word that people search for. Never change it later. |
+| `share_image` | The picture for shared links, 1200 x 630 pixels, in the folder `images/share` |
+| `project` | The project page that the guide belongs to |
+| `research` | The papers of this site that the guide uses, by `cite_key` |
+| `sources` | Papers by others. May be left out. |
+| `last_modified_at` | The date of the last real change of the text |
+
+Start with the short answer. Each number in the text needs a link to its paper, and the conditions of the test. Say what was calculated
+and what was measured, and what is not known. The other guides show the styles for drawings, tables, charts and steps.
+
+These places update themselves: the line "Practical guide" on the project page and on the page of each paper, the list on the
+Posts page, `/llms.txt`, both sitemaps and the data for search engines.
+
 ## Check a build on this computer
 
 With Ruby and the gems of the `Gemfile`:
@@ -133,7 +178,7 @@ python _tools/test_tools.py _site
 ```
 
 `check_site.py` compares every paper in all places (page, tags for Google Scholar, structured data, JSON, BibTeX), and checks
-links, canonical addresses, sitemaps, `robots.txt` and that no private file is published. `--old` finds lost addresses.
+the guides, links, canonical addresses, sitemaps, `robots.txt` and that no private file is published. `--old` finds lost addresses.
 `test_tools.py` puts faults into a copy of the build and checks that each one is found.
 
 ## IndexNow (switched off)

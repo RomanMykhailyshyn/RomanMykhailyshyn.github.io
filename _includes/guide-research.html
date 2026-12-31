@@ -1,0 +1,33 @@
+{% comment %}
+  The papers that a guide is based on, for the end of the guide. A guide is a page with these lines at the top of its file:
+    guide: true
+    project: /portfolio/portfolio-1/         the project it belongs to; the page of the project then links to the guide
+    research:
+      - key: mykhailyshyn2027dexterous       the cite_key of a paper of this site; the page of the paper then links to the guide
+        why: "What the guide takes from it."
+    sources:                                 papers by others (may be left out)
+      - text: "J. Borràs, G. Alenyà, C. Torras"
+        title: "A Grasping-Centered Analysis for Cloth Manipulation"
+        venue: "IEEE Transactions on Robotics"
+        year: 2020
+        doi: 10.1109/TRO.2020.2986921
+        why: "What the guide takes from it."
+  Use: include guide-research.html guide=page
+{% endcomment %}
+{% assign all_works = site.publications | concat: site.talks %}
+<h2 id="research">Research behind this guide</h2>
+<ul class="guide-research">
+{% for item in include.guide.research %}{% assign work = all_works | where: "cite_key", item.key | first %}{% if work %}{% include publication-parts.html paper=work %}
+<li><a href="{{ base_path }}{{ work.url }}">{{ work.title | strip | escape_once }}</a>
+<span>{{ authors }}. {{ journal }}, {{ work.date | date: "%Y" }}.{% if doi != "" %} DOI:&nbsp;<a href="{{ doi_url }}">{{ doi }}</a>{% endif %}</span>
+{{ item.why | escape_once }}</li>{% endif %}{% endfor %}
+</ul>
+{% if include.guide.sources %}<h3 id="other-sources">Work by others</h3>
+<ul class="guide-research">
+{% for item in include.guide.sources %}
+<li><a href="https://doi.org/{{ item.doi }}">{{ item.title | escape_once }}</a>
+<span>{{ item.text }}. <i>{{ item.venue }}</i>, {{ item.year }}. DOI:&nbsp;<a href="https://doi.org/{{ item.doi }}">{{ item.doi }}</a></span>
+{{ item.why | escape_once }}</li>{% endfor %}
+</ul>{% endif %}
+{% assign project = site.portfolio | where: "url", include.guide.project | first %}
+<p class="guide-source">{% if project %}This guide is part of the project <a href="{{ base_path }}{{ project.url }}">{{ project.title | escape_once }}</a>. {% endif %}Please cite the papers, not this page.{% if include.guide.last_modified_at %} Last updated on {{ include.guide.last_modified_at | date: "%B %-d, %Y" }}.{% endif %}</p>

@@ -1,0 +1,194 @@
+{% comment %}
+  Charts for the guide about the orientation of the gripper. Sheets: read from Figure 18 of the paper of 2024. Block: Table I of the paper of 2017. Turning over: calculated.
+  Colors and sizes are in _sass/_guide.scss. Use: include orientation-charts.html part="sheets" or part="parts"
+{% endcomment %}
+{% if include.part == "sheets" %}
+<figure>
+  <h3>Holding force at different angles</h3>
+  <p>One film and six textiles, supply pressure of 100&nbsp;kPa</p>
+  <svg class="chart" viewBox="0 0 410 372" role="img" aria-label="Line chart for one film and six textiles. The holding force grows with the angle of the gripper. The film rises from 0.2 N at 30 degrees to 2.0 N at 90 degrees and 2.4 N at 120 degrees. The textiles reach 0.2 to 1.0 N at 90 degrees.">
+    <path class="chart__axis" d="M42 262.0H300"/>
+    <path class="chart__grid" d="M42 214.8H300"/>
+    <path class="chart__grid" d="M42 167.6H300"/>
+    <path class="chart__grid" d="M42 120.4H300"/>
+    <path class="chart__grid" d="M42 73.2H300"/>
+    <path class="chart__grid" d="M42 26.0H300"/>
+    <text x="35" y="266.5" text-anchor="end">0.0</text>
+    <text x="35" y="219.3" text-anchor="end">0.5</text>
+    <text x="35" y="172.1" text-anchor="end">1.0</text>
+    <text x="35" y="124.9" text-anchor="end">1.5</text>
+    <text x="35" y="77.7" text-anchor="end">2.0</text>
+    <text x="35" y="30.5" text-anchor="end">2.5 N</text>
+    <rect class="chart__wash" x="201.4" y="26" width="36" height="236"/>
+    <text x="58.1" y="279" text-anchor="middle">30°</text>
+    <text x="98.4" y="279" text-anchor="middle">45°</text>
+    <text x="138.8" y="279" text-anchor="middle">60°</text>
+    <text x="179.1" y="279" text-anchor="middle">75°</text>
+    <text x="219.4" y="279" text-anchor="middle">90°</text>
+    <text x="259.7" y="279" text-anchor="middle">105°</text>
+    <text x="300.0" y="279" text-anchor="middle">120°</text>
+    <g class="chart__icon"><g transform="translate(60.1 312) rotate(30)"><rect class="chart__icon-body" x="-17" y="-12" width="17" height="10" rx="1.5"/></g><path class="chart__icon-sheet" d="M45.4 303.5L60.1 312V339"/></g>
+    <g class="chart__icon"><g transform="translate(100.4 312) rotate(45)"><rect class="chart__icon-body" x="-17" y="-12" width="17" height="10" rx="1.5"/></g><path class="chart__icon-sheet" d="M88.4 300.0L100.4 312V339"/></g>
+    <g class="chart__icon"><g transform="translate(140.8 312) rotate(60)"><rect class="chart__icon-body" x="-17" y="-12" width="17" height="10" rx="1.5"/></g><path class="chart__icon-sheet" d="M132.2 297.3L140.8 312V339"/></g>
+    <g class="chart__icon"><g transform="translate(181.1 312) rotate(75)"><rect class="chart__icon-body" x="-17" y="-12" width="17" height="10" rx="1.5"/></g><path class="chart__icon-sheet" d="M176.7 295.6L181.1 312V339"/></g>
+    <g class="chart__icon"><g transform="translate(221.4 312) rotate(90)"><rect class="chart__icon-body" x="-17" y="-12" width="17" height="10" rx="1.5"/></g><path class="chart__icon-sheet" d="M221.4 295.0L221.4 312V339"/></g>
+    <g class="chart__icon"><g transform="translate(261.7 312) rotate(105)"><rect class="chart__icon-body" x="-17" y="-12" width="17" height="10" rx="1.5"/></g><path class="chart__icon-sheet" d="M266.1 295.6L261.7 312V339"/></g>
+    <g class="chart__icon"><g transform="translate(302.0 312) rotate(120)"><rect class="chart__icon-body" x="-17" y="-12" width="17" height="10" rx="1.5"/></g><path class="chart__icon-sheet" d="M310.5 297.3L302.0 312V339"/></g>
+    <text x="171.0" y="364" text-anchor="middle">Angle of the gripper</text>
+    <path class="chart__line chart__line--soft" d="M58.1 245.0L98.4 243.1L138.8 243.1L179.1 243.1L219.4 241.2L259.7 241.2L300.0 233.7"/>
+    <path class="chart__line chart__line--soft" d="M58.1 245.0L98.4 243.1L138.8 229.9L179.1 224.2L219.4 224.2L259.7 222.4L300.0 220.5"/>
+    <path class="chart__line chart__line--soft" d="M58.1 243.1L98.4 226.1L138.8 224.2L179.1 212.9L219.4 207.2L259.7 205.4L300.0 203.5"/>
+    <path class="chart__line chart__line--soft" d="M58.1 245.0L98.4 238.4L138.8 219.5L179.1 214.8L219.4 191.2L259.7 186.5L300.0 177.0"/>
+    <path class="chart__line chart__line--soft" d="M58.1 241.2L98.4 226.1L138.8 205.4L179.1 201.6L219.4 195.9L259.7 186.5L300.0 172.3"/>
+    <path class="chart__line chart__line--soft" d="M58.1 243.1L98.4 233.7L138.8 219.5L179.1 186.5L219.4 167.6L259.7 162.9L300.0 153.4"/>
+    <path class="chart__line" d="M58.1 243.1L98.4 233.7L138.8 214.8L179.1 129.8L219.4 73.2L259.7 54.3L300.0 35.4"/>
+    <text class="chart__note" x="308.0" y="39.9" text-anchor="start">Film</text>
+    <text x="308.0" y="156.9" text-anchor="start">Flannel</text>
+    <text x="308.0" y="173.3" text-anchor="start">Poplin</text>
+    <text x="308.0" y="188.0" text-anchor="start">Woven fabric</text>
+    <text x="308.0" y="208.0" text-anchor="start">Polyester, thin</text>
+    <text x="308.0" y="223.5" text-anchor="start">Satin</text>
+    <text x="308.0" y="239.2" text-anchor="start">Polyester, thick</text>
+    <circle class="chart__dot" cx="58.1" cy="243.1" r="4.5"/>
+    <circle class="chart__dot" cx="98.4" cy="233.7" r="4.5"/>
+    <circle class="chart__dot" cx="138.8" cy="214.8" r="4.5"/>
+    <circle class="chart__dot" cx="179.1" cy="129.8" r="4.5"/>
+    <circle class="chart__dot" cx="219.4" cy="73.2" r="4.5"/>
+    <circle class="chart__dot" cx="259.7" cy="54.3" r="4.5"/>
+    <circle class="chart__dot" cx="300.0" cy="35.4" r="4.5"/>
+    <g class="chart__point"><path class="chart__cross" d="M58.1 26V262"/><g class="chart__tip"><circle class="chart__dot" cx="58.1" cy="243.1" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="58.1" cy="243.1" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="58.1" cy="241.2" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="58.1" cy="245.0" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="58.1" cy="243.1" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="58.1" cy="245.0" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="58.1" cy="245.0" r="4.5"/><rect x="1.0" y="1" width="266.8" height="25" rx="4"/><text x="134.4" y="18" text-anchor="middle">30°: film 0.2 N, textiles 0.2 to 0.2 N</text></g><rect class="chart__hit" x="42.0" y="26" width="36.3" height="236.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M98.4 26V262"/><g class="chart__tip"><circle class="chart__dot" cx="98.4" cy="233.7" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="98.4" cy="233.7" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="98.4" cy="226.1" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="98.4" cy="238.4" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="98.4" cy="226.1" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="98.4" cy="243.1" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="98.4" cy="243.1" r="4.5"/><rect x="1.0" y="1" width="266.8" height="25" rx="4"/><text x="134.4" y="18" text-anchor="middle">45°: film 0.3 N, textiles 0.2 to 0.4 N</text></g><rect class="chart__hit" x="78.3" y="26" width="40.3" height="236.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M138.8 26V262"/><g class="chart__tip"><circle class="chart__dot" cx="138.8" cy="214.8" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="138.8" cy="219.5" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="138.8" cy="205.4" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="138.8" cy="219.5" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="138.8" cy="224.2" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="138.8" cy="229.9" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="138.8" cy="243.1" r="4.5"/><rect x="5.4" y="1" width="266.8" height="25" rx="4"/><text x="138.8" y="18" text-anchor="middle">60°: film 0.5 N, textiles 0.2 to 0.6 N</text></g><rect class="chart__hit" x="118.6" y="26" width="40.3" height="236.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M179.1 26V262"/><g class="chart__tip"><circle class="chart__dot" cx="179.1" cy="129.8" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="179.1" cy="186.5" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="179.1" cy="201.6" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="179.1" cy="214.8" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="179.1" cy="212.9" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="179.1" cy="224.2" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="179.1" cy="243.1" r="4.5"/><rect x="45.7" y="1" width="266.8" height="25" rx="4"/><text x="179.1" y="18" text-anchor="middle">75°: film 1.4 N, textiles 0.2 to 0.8 N</text></g><rect class="chart__hit" x="158.9" y="26" width="40.3" height="236.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M219.4 26V262"/><g class="chart__tip"><circle class="chart__dot" cx="219.4" cy="73.2" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="219.4" cy="167.6" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="219.4" cy="195.9" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="219.4" cy="191.2" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="219.4" cy="207.2" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="219.4" cy="224.2" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="219.4" cy="241.2" r="4.5"/><rect x="86.0" y="1" width="266.8" height="25" rx="4"/><text x="219.4" y="18" text-anchor="middle">90°: film 2.0 N, textiles 0.2 to 1.0 N</text></g><rect class="chart__hit" x="199.2" y="26" width="40.3" height="236.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M259.7 26V262"/><g class="chart__tip"><circle class="chart__dot" cx="259.7" cy="54.3" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="259.7" cy="162.9" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="259.7" cy="186.5" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="259.7" cy="186.5" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="259.7" cy="205.4" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="259.7" cy="222.4" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="259.7" cy="241.2" r="4.5"/><rect x="123.0" y="1" width="273.4" height="25" rx="4"/><text x="259.7" y="18" text-anchor="middle">105°: film 2.2 N, textiles 0.2 to 1.1 N</text></g><rect class="chart__hit" x="239.5" y="26" width="40.3" height="236.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M300.0 26V262"/><g class="chart__tip"><circle class="chart__dot" cx="300.0" cy="35.4" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="300.0" cy="153.4" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="300.0" cy="172.3" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="300.0" cy="177.0" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="300.0" cy="203.5" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="300.0" cy="220.5" r="4.5"/><circle class="chart__dot chart__dot--soft" cx="300.0" cy="233.7" r="4.5"/><rect x="135.6" y="1" width="273.4" height="25" rx="4"/><text x="272.3" y="18" text-anchor="middle">120°: film 2.4 N, textiles 0.3 to 1.1 N</text></g><rect class="chart__hit" x="279.8" y="26" width="20.2" height="236.0"/></g>
+  </svg>
+  <p class="guide-source">Measured, values read from Figure 18. Source: <a href="/publication/2024-Toward%20Novel%20Grasping%20of%20Non-Rigid%20Materials%20Through%20Robotic%20End-Effector%20Reorientation">Mykhailyshyn et al., IEEE/ASME Transactions on Mechatronics, 2024</a></p>
+  <details><summary>All values</summary>
+  <table><thead><tr><th>Angle</th><th>Film</th><th>Flannel</th><th>Poplin</th><th>Woven fabric</th><th>Polyester, thin</th><th>Satin</th><th>Polyester, thick</th></tr></thead><tbody>
+    <tr><td>30°</td><td>0.20 N</td><td>0.20 N</td><td>0.22 N</td><td>0.18 N</td><td>0.20 N</td><td>0.18 N</td><td>0.18 N</td></tr>
+    <tr><td>45°</td><td>0.30 N</td><td>0.30 N</td><td>0.38 N</td><td>0.25 N</td><td>0.38 N</td><td>0.20 N</td><td>0.20 N</td></tr>
+    <tr><td>60°</td><td>0.50 N</td><td>0.45 N</td><td>0.60 N</td><td>0.45 N</td><td>0.40 N</td><td>0.34 N</td><td>0.20 N</td></tr>
+    <tr><td>75°</td><td>1.40 N</td><td>0.80 N</td><td>0.64 N</td><td>0.50 N</td><td>0.52 N</td><td>0.40 N</td><td>0.20 N</td></tr>
+    <tr><td>90°</td><td>2.00 N</td><td>1.00 N</td><td>0.70 N</td><td>0.75 N</td><td>0.58 N</td><td>0.40 N</td><td>0.22 N</td></tr>
+    <tr><td>105°</td><td>2.20 N</td><td>1.05 N</td><td>0.80 N</td><td>0.80 N</td><td>0.60 N</td><td>0.42 N</td><td>0.22 N</td></tr>
+    <tr><td>120°</td><td>2.40 N</td><td>1.15 N</td><td>0.95 N</td><td>0.90 N</td><td>0.62 N</td><td>0.44 N</td><td>0.30 N</td></tr>
+  </tbody></table></details>
+</figure>
+{% else %}
+<div class="guide-charts">
+<figure>
+  <h3>Force needed while speeding up</h3>
+  <p>Block of 0.22&nbsp;kg on slippery pads (friction 0.185)</p>
+  <svg class="chart" viewBox="0 0 380 266" role="img" aria-label="Line chart. With the best orientation the block needs no lifting force at 1.75 m/s² and 4.4 N at 7 m/s². Without turning it needs 4.2 and 7.4 N.">
+    <path class="chart__axis" d="M40 224.0H290"/>
+    <path class="chart__grid" d="M40 174.5H290"/>
+    <path class="chart__grid" d="M40 125.0H290"/>
+    <path class="chart__grid" d="M40 75.5H290"/>
+    <path class="chart__grid" d="M40 26.0H290"/>
+    <text x="33" y="228.5" text-anchor="end">0</text>
+    <text x="33" y="179.0" text-anchor="end">2</text>
+    <text x="33" y="129.5" text-anchor="end">4</text>
+    <text x="33" y="80.0" text-anchor="end">6</text>
+    <text x="33" y="30.5" text-anchor="end">8 N</text>
+    <text x="40.0" y="241" text-anchor="middle">1</text>
+    <text x="81.7" y="241" text-anchor="middle">2</text>
+    <text x="123.3" y="241" text-anchor="middle">3</text>
+    <text x="165.0" y="241" text-anchor="middle">4</text>
+    <text x="206.7" y="241" text-anchor="middle">5</text>
+    <text x="248.3" y="241" text-anchor="middle">6</text>
+    <text x="290.0" y="241" text-anchor="middle">7</text>
+    <text x="165.0" y="261" text-anchor="middle">Acceleration (m/s²)</text>
+    <path class="chart__line chart__line--before" d="M71.2 120.0L81.7 115.8L102.5 107.7L123.3 100.2L144.2 92.8L165.0 84.9L185.8 76.7L206.7 68.1L227.5 60.7L248.3 53.2L269.2 47.0L290.0 40.8"/>
+    <path class="chart__line" d="M71.2 224.0L81.7 217.8L102.5 204.2L123.3 191.8L144.2 179.4L165.0 168.3L185.8 158.4L206.7 148.5L227.5 138.6L248.3 129.9L269.2 122.5L290.0 115.1"/>
+    <text x="298.0" y="38.8" text-anchor="start">never turned</text>
+    <text class="chart__note" x="298.0" y="113.1" text-anchor="start">best</text>
+    <text class="chart__note" x="298.0" y="128.1" text-anchor="start">orientation</text>
+    <g class="chart__point"><path class="chart__cross" d="M71.2 26V224"/><circle class="chart__dot chart__dot--before" cx="71.2" cy="120.0" r="4.5"/><circle class="chart__dot" cx="71.2" cy="224.0" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="233.8" height="25" rx="4"/><text x="117.9" y="18" text-anchor="middle">1.75 m/s²: 0.00 instead of 4.20 N</text></g><rect class="chart__hit" x="40.0" y="26" width="36.5" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M81.7 26V224"/><circle class="chart__dot chart__dot--before" cx="81.7" cy="115.8" r="4.5"/><circle class="chart__dot" cx="81.7" cy="217.8" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="214.0" height="25" rx="4"/><text x="108.0" y="18" text-anchor="middle">2 m/s²: 0.25 instead of 4.37 N</text></g><rect class="chart__hit" x="76.5" y="26" width="15.6" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M102.5 26V224"/><circle class="chart__dot chart__dot--before" cx="102.5" cy="107.7" r="4.5"/><circle class="chart__dot" cx="102.5" cy="204.2" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="227.2" height="25" rx="4"/><text x="114.6" y="18" text-anchor="middle">2.5 m/s²: 0.80 instead of 4.70 N</text></g><rect class="chart__hit" x="92.1" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M123.3 26V224"/><circle class="chart__dot chart__dot--before" cx="123.3" cy="100.2" r="4.5"/><circle class="chart__dot" cx="123.3" cy="191.8" r="4.5"/><g class="chart__tip"><rect x="16.3" y="1" width="214.0" height="25" rx="4"/><text x="123.3" y="18" text-anchor="middle">3 m/s²: 1.30 instead of 5.00 N</text></g><rect class="chart__hit" x="112.9" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M144.2 26V224"/><circle class="chart__dot chart__dot--before" cx="144.2" cy="92.8" r="4.5"/><circle class="chart__dot" cx="144.2" cy="179.4" r="4.5"/><g class="chart__tip"><rect x="30.6" y="1" width="227.2" height="25" rx="4"/><text x="144.2" y="18" text-anchor="middle">3.5 m/s²: 1.80 instead of 5.30 N</text></g><rect class="chart__hit" x="133.8" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M165.0 26V224"/><circle class="chart__dot chart__dot--before" cx="165.0" cy="84.9" r="4.5"/><circle class="chart__dot" cx="165.0" cy="168.3" r="4.5"/><g class="chart__tip"><rect x="58.0" y="1" width="214.0" height="25" rx="4"/><text x="165.0" y="18" text-anchor="middle">4 m/s²: 2.25 instead of 5.62 N</text></g><rect class="chart__hit" x="154.6" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M185.8 26V224"/><circle class="chart__dot chart__dot--before" cx="185.8" cy="76.7" r="4.5"/><circle class="chart__dot" cx="185.8" cy="158.4" r="4.5"/><g class="chart__tip"><rect x="72.2" y="1" width="227.2" height="25" rx="4"/><text x="185.8" y="18" text-anchor="middle">4.5 m/s²: 2.65 instead of 5.95 N</text></g><rect class="chart__hit" x="175.4" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M206.7 26V224"/><circle class="chart__dot chart__dot--before" cx="206.7" cy="68.1" r="4.5"/><circle class="chart__dot" cx="206.7" cy="148.5" r="4.5"/><g class="chart__tip"><rect x="99.7" y="1" width="214.0" height="25" rx="4"/><text x="206.7" y="18" text-anchor="middle">5 m/s²: 3.05 instead of 6.30 N</text></g><rect class="chart__hit" x="196.2" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M227.5 26V224"/><circle class="chart__dot chart__dot--before" cx="227.5" cy="60.7" r="4.5"/><circle class="chart__dot" cx="227.5" cy="138.6" r="4.5"/><g class="chart__tip"><rect x="113.9" y="1" width="227.2" height="25" rx="4"/><text x="227.5" y="18" text-anchor="middle">5.5 m/s²: 3.45 instead of 6.60 N</text></g><rect class="chart__hit" x="217.1" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M248.3 26V224"/><circle class="chart__dot chart__dot--before" cx="248.3" cy="53.2" r="4.5"/><circle class="chart__dot" cx="248.3" cy="129.9" r="4.5"/><g class="chart__tip"><rect x="141.3" y="1" width="214.0" height="25" rx="4"/><text x="248.3" y="18" text-anchor="middle">6 m/s²: 3.80 instead of 6.90 N</text></g><rect class="chart__hit" x="237.9" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M269.2 26V224"/><circle class="chart__dot chart__dot--before" cx="269.2" cy="47.0" r="4.5"/><circle class="chart__dot" cx="269.2" cy="122.5" r="4.5"/><g class="chart__tip"><rect x="151.8" y="1" width="227.2" height="25" rx="4"/><text x="265.4" y="18" text-anchor="middle">6.5 m/s²: 4.10 instead of 7.15 N</text></g><rect class="chart__hit" x="258.8" y="26" width="20.8" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M290.0 26V224"/><circle class="chart__dot chart__dot--before" cx="290.0" cy="40.8" r="4.5"/><circle class="chart__dot" cx="290.0" cy="115.1" r="4.5"/><g class="chart__tip"><rect x="165.0" y="1" width="214.0" height="25" rx="4"/><text x="272.0" y="18" text-anchor="middle">7 m/s²: 4.40 instead of 7.40 N</text></g><rect class="chart__hit" x="279.6" y="26" width="10.4" height="198.0"/></g>
+  </svg>
+  <p class="guide-source">Measured. Source: <a href="/talks/2017-Experimental%20Research%20of%20the%20Manipulatiom%20Process%20by%20the%20Objects%20Using%20Bernoulli%20Gripping%20Devices">Mykhailyshyn et al., IEEE YSF, 2017</a></p>
+  <details><summary>All values</summary>
+  <table><thead><tr><th>Acceleration</th><th>Never turned</th><th>Best orientation</th></tr></thead><tbody>
+    <tr><td>1.75 m/s²</td><td>4.20 N</td><td>0.00 N</td></tr>
+    <tr><td>2 m/s²</td><td>4.37 N</td><td>0.25 N</td></tr>
+    <tr><td>2.5 m/s²</td><td>4.70 N</td><td>0.80 N</td></tr>
+    <tr><td>3 m/s²</td><td>5.00 N</td><td>1.30 N</td></tr>
+    <tr><td>3.5 m/s²</td><td>5.30 N</td><td>1.80 N</td></tr>
+    <tr><td>4 m/s²</td><td>5.62 N</td><td>2.25 N</td></tr>
+    <tr><td>4.5 m/s²</td><td>5.95 N</td><td>2.65 N</td></tr>
+    <tr><td>5 m/s²</td><td>6.30 N</td><td>3.05 N</td></tr>
+    <tr><td>5.5 m/s²</td><td>6.60 N</td><td>3.45 N</td></tr>
+    <tr><td>6 m/s²</td><td>6.90 N</td><td>3.80 N</td></tr>
+    <tr><td>6.5 m/s²</td><td>7.15 N</td><td>4.10 N</td></tr>
+    <tr><td>7 m/s²</td><td>7.40 N</td><td>4.40 N</td></tr>
+  </tbody></table></details>
+</figure>
+<figure>
+  <h3>Force needed while turning over</h3>
+  <p>In multiples of the weight, friction 0.4</p>
+  <svg class="chart" viewBox="0 0 380 266" role="img" aria-label="Line chart. The force needed is equal to the weight when the part hangs below the gripper, 2.7 times the weight at 68 degrees, 2.5 times at the side and zero from 158 degrees on.">
+    <path class="chart__axis" d="M40 224.0H360"/>
+    <path class="chart__grid" d="M40 158.0H360"/>
+    <path class="chart__grid" d="M40 92.0H360"/>
+    <path class="chart__grid" d="M40 26.0H360"/>
+    <text x="33" y="228.5" text-anchor="end">0</text>
+    <text x="33" y="162.5" text-anchor="end">1</text>
+    <text x="33" y="96.5" text-anchor="end">2</text>
+    <text x="33" y="30.5" text-anchor="end">3</text>
+    <text x="40.0" y="241" text-anchor="middle">0°</text>
+    <text x="120.0" y="241" text-anchor="middle">45°</text>
+    <text x="200.0" y="241" text-anchor="middle">90°</text>
+    <text x="280.0" y="241" text-anchor="middle">135°</text>
+    <text x="360.0" y="241" text-anchor="middle">180°</text>
+    <text x="28.0" y="258" text-anchor="start">below</text>
+    <text x="200.0" y="258" text-anchor="middle">at the side</text>
+    <text x="372.0" y="258" text-anchor="end">on top</text>
+    <path class="chart__line" d="M40.0 158.0L47.1 146.7L54.2 135.7L61.3 125.1L68.4 115.1L75.6 105.5L82.7 96.6L89.8 88.3L96.9 80.6L104.0 73.6L111.1 67.4L118.2 61.9L125.3 57.2L132.4 53.3L139.6 50.3L146.7 48.1L153.8 46.8L160.9 46.3L168.0 46.7L175.1 47.9L182.2 50.0L189.3 53.0L196.4 56.8L203.6 61.4L210.7 66.8L217.8 73.0L224.9 79.9L232.0 87.5L239.1 95.7L246.2 104.6L253.3 114.1L260.4 124.1L267.6 134.6L274.7 145.5L281.8 156.9L288.9 168.5L296.0 180.4L303.1 192.5L310.2 204.8L317.3 217.2L321.2 224.0L360.0 224.0"/>
+    <text class="chart__note" x="161.2" y="34.3" text-anchor="middle">2.7 times the weight at 68°</text>
+    <circle class="chart__dot" cx="161.2" cy="46.3" r="4.5"/>
+    <g class="chart__point"><path class="chart__cross" d="M40.0 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="40.0" cy="158.0" r="4.5"/><rect x="1.0" y="1" width="174.4" height="25" rx="4"/><text x="88.2" y="18" text-anchor="middle">0°: 1.0 times the weight</text></g><rect class="chart__hit" x="40.0" y="26" width="13.3" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M66.7 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="66.7" cy="117.5" r="4.5"/><rect x="1.0" y="1" width="181.0" height="25" rx="4"/><text x="91.5" y="18" text-anchor="middle">15°: 1.6 times the weight</text></g><rect class="chart__hit" x="53.3" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M93.3 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="93.3" cy="84.3" r="4.5"/><rect x="2.8" y="1" width="181.0" height="25" rx="4"/><text x="93.3" y="18" text-anchor="middle">30°: 2.1 times the weight</text></g><rect class="chart__hit" x="80.0" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M120.0 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="120.0" cy="60.7" r="4.5"/><rect x="29.5" y="1" width="181.0" height="25" rx="4"/><text x="120.0" y="18" text-anchor="middle">45°: 2.5 times the weight</text></g><rect class="chart__hit" x="106.7" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M146.7 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="146.7" cy="48.1" r="4.5"/><rect x="56.2" y="1" width="181.0" height="25" rx="4"/><text x="146.7" y="18" text-anchor="middle">60°: 2.7 times the weight</text></g><rect class="chart__hit" x="133.3" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M173.3 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="173.3" cy="47.5" r="4.5"/><rect x="82.8" y="1" width="181.0" height="25" rx="4"/><text x="173.3" y="18" text-anchor="middle">75°: 2.7 times the weight</text></g><rect class="chart__hit" x="160.0" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M200.0 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="200.0" cy="59.0" r="4.5"/><rect x="109.5" y="1" width="181.0" height="25" rx="4"/><text x="200.0" y="18" text-anchor="middle">90°: 2.5 times the weight</text></g><rect class="chart__hit" x="186.7" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M226.7 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="226.7" cy="81.7" r="4.5"/><rect x="132.9" y="1" width="187.6" height="25" rx="4"/><text x="226.7" y="18" text-anchor="middle">105°: 2.2 times the weight</text></g><rect class="chart__hit" x="213.3" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M253.3 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="253.3" cy="114.1" r="4.5"/><rect x="159.5" y="1" width="187.6" height="25" rx="4"/><text x="253.3" y="18" text-anchor="middle">120°: 1.7 times the weight</text></g><rect class="chart__hit" x="240.0" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M280.0 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="280.0" cy="154.0" r="4.5"/><rect x="186.2" y="1" width="187.6" height="25" rx="4"/><text x="280.0" y="18" text-anchor="middle">135°: 1.1 times the weight</text></g><rect class="chart__hit" x="266.7" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M306.7 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="306.7" cy="198.7" r="4.5"/><rect x="191.4" y="1" width="187.6" height="25" rx="4"/><text x="285.2" y="18" text-anchor="middle">150°: 0.4 times the weight</text></g><rect class="chart__hit" x="293.3" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M333.3 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="333.3" cy="224.0" r="4.5"/><rect x="224.4" y="1" width="154.6" height="25" rx="4"/><text x="301.7" y="18" text-anchor="middle">165°: no force needed</text></g><rect class="chart__hit" x="320.0" y="26" width="26.7" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M360.0 26V224"/><g class="chart__tip"><circle class="chart__dot" cx="360.0" cy="224.0" r="4.5"/><rect x="224.4" y="1" width="154.6" height="25" rx="4"/><text x="301.7" y="18" text-anchor="middle">180°: no force needed</text></g><rect class="chart__hit" x="346.7" y="26" width="13.3" height="198.0"/></g>
+  </svg>
+  <p class="guide-source">Calculated for this page with equation (1) of <a href="/publication/2017-Energy%20efficiency%20analysis%20of%20the%20manipulation%20process%20by%20the%20industrial%20objects%20with%20the%20use%20of%20Bernoulli%20gripping%20devices-3">Savkiv et al., Journal of Electrical Engineering, 2017</a></p>
+  <details><summary>All values</summary>
+  <table><thead><tr><th>Angle</th><th>Force needed</th></tr></thead><tbody>
+    <tr><td>0°</td><td>1.00 × weight</td></tr>
+    <tr><td>15°</td><td>1.61 × weight</td></tr>
+    <tr><td>30°</td><td>2.12 × weight</td></tr>
+    <tr><td>45°</td><td>2.47 × weight</td></tr>
+    <tr><td>60°</td><td>2.67 × weight</td></tr>
+    <tr><td>75°</td><td>2.67 × weight</td></tr>
+    <tr><td>90°</td><td>2.50 × weight</td></tr>
+    <tr><td>105°</td><td>2.16 × weight</td></tr>
+    <tr><td>120°</td><td>1.67 × weight</td></tr>
+    <tr><td>135°</td><td>1.06 × weight</td></tr>
+    <tr><td>150°</td><td>0.38 × weight</td></tr>
+    <tr><td>165°</td><td>0.00 × weight</td></tr>
+    <tr><td>180°</td><td>0.00 × weight</td></tr>
+  </tbody></table></details>
+</figure>
+</div>
+{% endif %}

@@ -6,6 +6,20 @@ permalink: /bernoulli-gripper/
 redirect_from: /portfolio/portfolio-6/
 share_image: share/bernoulli-gripper.jpg
 description: "A Bernoulli gripper lifts objects with air and hardly touches them. See when to use it instead of a vacuum cup and how to design its nozzle, gap and air supply."
+guide: true
+research: # the papers this page is based on, by cite_key; their pages link back to this one
+  - key: mykhailyshyn2023optimization
+  - key: mykhailyshyn2022influence
+  - key: mykhailyshyn2022threedimensional
+  - key: mykhailyshyn2022systematic
+  - key: savkiv2021gripping
+  - key: mykhailyshyn2021substantiation
+  - key: savkiv2019gasdynamic
+  - key: mykhailyshyn2023gripping
+  - key: mykhailyshyn2025vibration
+  - key: savkiv2017energy
+  - key: savkiv2018modeling
+last_modified_at: 2026-12-31
 ---
 A Bernoulli gripper lifts objects with compressed air and hardly touches them. It is a type of non-contact gripper, also called a jet gripper. The air rushes through the narrow gap between the gripper and the object, the pressure in the gap falls, and the object is lifted towards the gripper. Robots use it for thin, fragile, hot or flexible objects, such as semiconductor wafers, solar cells, circuit boards, food, leather and fabric.
 
@@ -35,7 +49,7 @@ The suction around the nozzle is weaker than the push under it, but it acts on a
 | ------- | -------------- | ------------ |
 | **Bernoulli gripper** | Flat objects that are thin, fragile, hot or flexible. Rough surfaces, food, leather and fabric are possible too. | It grips only from a distance of 0.2 to 2&nbsp;mm, and it uses air as long as it holds the object. |
 | **Vacuum cup** | Smooth, airtight surfaces: glass, metal, stone, wood, plastic. | It fails on fabric, which lets air through. Large cups can bend or break thin plates, and hot objects wear the cups out quickly. |
-| **Vortex gripper** | Uneven surfaces, such as circuit boards with soldered parts or objects with holes. Its force depends less on the gap. | Rough surfaces weaken it more than a Bernoulli gripper. |
+| **[Vortex gripper](/vortex-gripper/)** | Soft or uneven surfaces, such as circuit boards with soldered parts or objects with holes. Its force depends less on the gap. | Rough surfaces weaken it more than a Bernoulli gripper. |
 {: .guide-table .guide-table--compare}
 
 The comparison is based on our review of pneumatic grippers ([Mykhailyshyn et al., Transport, 2022][transport-2022]). The review also gives typical loads: up to 1&nbsp;kg for a gripper with a round nozzle and up to 10&nbsp;kg for one with a ring nozzle. For parts above 5&nbsp;kg and for large parts, use several grippers at a lower pressure. They share the load and need less energy ([Mykhailyshyn and Xiao, Applied Sciences, 2022][applsci-2022]).
@@ -101,17 +115,17 @@ Fabric lets air through, and the jet makes it flutter. Two ideas help:
 * **An insert in the gripper.** A 3D-printed insert stops the vibration. The gripper then picks up fabric in different positions and from a longer distance ([Mykhailyshyn et al., IEEE T-ASE, 2023][tase-2023]).
 * **A guided air jet.** The jet is blocked or turned away from the fabric, as the smoke shows ([Mykhailyshyn et al., IEEE CASE, 2025][case-2025]).
 
-More videos and all tested materials are on the page [Grasping and Manipulation of Deformable Objects](/portfolio/portfolio-1/).
+How to build such a gripper and how to move the fabric is explained in the guide on [grasping textiles](/grasping-textiles/). More videos and all tested materials are on the page [Grasping and Manipulation of Deformable Objects](/portfolio/portfolio-1/).
 </div>
 </div>
 
 ## Moving objects with less air
 
-When a robot speeds up, the gripper needs more force to keep hold of the object. If the robot tilts the gripper in the right way, gravity and inertia press the object against the pads, and less air is enough.
+When a robot speeds up, the gripper needs more force to keep hold of the object. If the robot turns the gripper over, so that the object lies on it, and tilts it in the right way, gravity and inertia press the object against the pads, and less air is enough.
 
 For an ABB IRB 4600 robot, the calculated energy for one transport task fell by 7 to 54%, depending on how the object was picked up and how fast the robot moved ([Savkiv et al., Journal of Electrical Engineering, 2017][jee-2017]). With this robot, tilting only pays off for objects above 0.6&nbsp;kg and accelerations above 3&nbsp;m/s². In another example, on a curved path, the energy fell by 41% ([Savkiv et al., IJARS, 2018][ijars-2018]).
 
-More about this is on the page [Optimization of the Orientation of the Robot Arm Wrist](/portfolio/portfolio-7/).
+More about this is in the guide on [gripper orientation](/gripper-orientation/).
 
 ## About the project
 

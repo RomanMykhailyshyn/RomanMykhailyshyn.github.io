@@ -22,6 +22,12 @@ sitemap: false
 - [ARTiS]({{ "/artis/" | absolute_url }}): project page of the ARTiS adaptive tool gripper, with videos and hardware files. ARTiS is listed among the open-source hardware designs on [robot-manipulation.org](https://www.robot-manipulation.org/hardware)
 - [STIFF]({{ "/stiff/" | absolute_url }}): project page of the STIFF sectional Fin Ray fingers
 
+## Guides
+
+{% assign guides = site.portfolio | concat: site.pages | where: "guide", true -%}
+{% for guide in guides -%}
+- [{{ guide.title }}]({{ guide.url | absolute_url }}): {{ guide.description }}
+{% endfor %}
 ## Topics
 
 {% assign all_works = site.publications | concat: site.talks | sort: "date" | reverse -%}

@@ -1,0 +1,254 @@
+{% comment %}
+  Charts for the guide about vortex grippers. The values are the mean of ten measurements from the open datasets in /files/vortex/ (the figures of the paper in IEEE Access, 2026).
+  Colors and sizes are in _sass/_guide.scss. Use: include vortex-charts.html part="strength" or part="shapes"
+{% endcomment %}
+{% if include.part == "strength" %}
+<div class="guide-charts">
+<figure>
+  <h3>Force and supply pressure</h3>
+  <p>Flat soft surface, for nozzles of 0.6, 0.8 and 1.0&nbsp;mm</p>
+  <svg class="chart" viewBox="0 0 380 266" role="img" aria-label="Line chart. The lifting force grows with the supply pressure and with the width of the nozzles. At 400 kPa it is 2.6 N with nozzles of 0.6 mm, 3.4 N with 0.8 mm and 4.3 N with 1.0 mm.">
+    <path class="chart__axis" d="M40 224.0H318"/>
+    <path class="chart__grid" d="M40 184.4H318"/>
+    <path class="chart__grid" d="M40 144.8H318"/>
+    <path class="chart__grid" d="M40 105.2H318"/>
+    <path class="chart__grid" d="M40 65.6H318"/>
+    <path class="chart__grid" d="M40 26.0H318"/>
+    <text x="33" y="228.5" text-anchor="end">0</text>
+    <text x="33" y="188.9" text-anchor="end">1</text>
+    <text x="33" y="149.3" text-anchor="end">2</text>
+    <text x="33" y="109.7" text-anchor="end">3</text>
+    <text x="33" y="70.1" text-anchor="end">4</text>
+    <text x="33" y="30.5" text-anchor="end">5 N</text>
+    <text x="61.4" y="241" text-anchor="middle">100</text>
+    <text x="146.9" y="241" text-anchor="middle">200</text>
+    <text x="232.5" y="241" text-anchor="middle">300</text>
+    <text x="318.0" y="241" text-anchor="middle">400</text>
+    <text x="179.0" y="261" text-anchor="middle">Supply pressure (kPa)</text>
+    <path class="chart__line chart__line--1" d="M61.4 186.4L146.9 165.4L232.5 148.4L318.0 119.5"/>
+    <text class="chart__note" x="328.0" y="124.0" text-anchor="start">0.6 mm</text>
+    <path class="chart__line chart__line--3" d="M61.4 157.5L146.9 139.3L232.5 115.5L318.0 88.6"/>
+    <text class="chart__note" x="328.0" y="93.1" text-anchor="start">0.8 mm</text>
+    <path class="chart__line chart__line--4" d="M61.4 153.5L146.9 123.8L232.5 89.4L318.0 52.5"/>
+    <text class="chart__note" x="328.0" y="57.0" text-anchor="start">1.0 mm</text>
+    <text x="328.0" y="30.5" text-anchor="start">Nozzles</text>
+    <g class="chart__point"><path class="chart__cross" d="M61.4 26V224"/><circle class="chart__dot chart__dot--1" cx="61.4" cy="186.4" r="4.5"/><circle class="chart__dot chart__dot--3" cx="61.4" cy="157.5" r="4.5"/><circle class="chart__dot chart__dot--4" cx="61.4" cy="153.5" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="174.4" height="25" rx="4"/><text x="88.2" y="18" text-anchor="middle">100 kPa: 0.9, 1.7, 1.8 N</text></g><rect class="chart__hit" x="40.0" y="26" width="64.2" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M146.9 26V224"/><circle class="chart__dot chart__dot--1" cx="146.9" cy="165.4" r="4.5"/><circle class="chart__dot chart__dot--3" cx="146.9" cy="139.3" r="4.5"/><circle class="chart__dot chart__dot--4" cx="146.9" cy="123.8" r="4.5"/><g class="chart__tip"><rect x="59.7" y="1" width="174.4" height="25" rx="4"/><text x="146.9" y="18" text-anchor="middle">200 kPa: 1.5, 2.1, 2.5 N</text></g><rect class="chart__hit" x="104.2" y="26" width="85.5" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M232.5 26V224"/><circle class="chart__dot chart__dot--1" cx="232.5" cy="148.4" r="4.5"/><circle class="chart__dot chart__dot--3" cx="232.5" cy="115.5" r="4.5"/><circle class="chart__dot chart__dot--4" cx="232.5" cy="89.4" r="4.5"/><g class="chart__tip"><rect x="145.3" y="1" width="174.4" height="25" rx="4"/><text x="232.5" y="18" text-anchor="middle">300 kPa: 1.9, 2.7, 3.4 N</text></g><rect class="chart__hit" x="189.7" y="26" width="85.5" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M318.0 26V224"/><circle class="chart__dot chart__dot--1" cx="318.0" cy="119.5" r="4.5"/><circle class="chart__dot chart__dot--3" cx="318.0" cy="88.6" r="4.5"/><circle class="chart__dot chart__dot--4" cx="318.0" cy="52.5" r="4.5"/><g class="chart__tip"><rect x="204.6" y="1" width="174.4" height="25" rx="4"/><text x="291.8" y="18" text-anchor="middle">400 kPa: 2.6, 3.4, 4.3 N</text></g><rect class="chart__hit" x="275.2" y="26" width="42.8" height="198.0"/></g>
+  </svg>
+  <p class="guide-source">Measured. Source: <a href="/portfolio/portfolio-4/#datasets">our open datasets</a></p>
+  <details><summary>All values</summary>
+  <table><thead><tr><th>Pressure</th><th>Nozzles of 0.6 mm</th><th>Nozzles of 0.8 mm</th><th>Nozzles of 1.0 mm</th></tr></thead><tbody>
+    <tr><td>100 kPa</td><td>0.95 N</td><td>1.68 N</td><td>1.78 N</td></tr>
+    <tr><td>200 kPa</td><td>1.48 N</td><td>2.14 N</td><td>2.53 N</td></tr>
+    <tr><td>300 kPa</td><td>1.91 N</td><td>2.74 N</td><td>3.40 N</td></tr>
+    <tr><td>400 kPa</td><td>2.64 N</td><td>3.42 N</td><td>4.33 N</td></tr>
+  </tbody></table></details>
+</figure>
+<figure>
+  <h3>Force and gap</h3>
+  <p>Flat hard surface, nozzles of 0.6&nbsp;mm</p>
+  <svg class="chart" viewBox="0 0 380 266" role="img" aria-label="Line chart for four supply pressures. The lifting force is highest at a gap of 0.2 to 0.25 mm, up to 2.7 N at 400 kPa. At 1 mm about half of it is left. At 0.05 mm the gripper pushes the object away at most pressures.">
+    <path class="chart__grid" d="M40 224.0H300"/>
+    <path class="chart__grid" d="M40 184.4H300"/>
+    <path class="chart__axis" d="M40 144.8H300"/>
+    <path class="chart__grid" d="M40 105.2H300"/>
+    <path class="chart__grid" d="M40 65.6H300"/>
+    <path class="chart__grid" d="M40 26.0H300"/>
+    <text x="33" y="228.5" text-anchor="end">−2</text>
+    <text x="33" y="188.9" text-anchor="end">−1</text>
+    <text x="33" y="149.3" text-anchor="end">0</text>
+    <text x="33" y="109.7" text-anchor="end">1</text>
+    <text x="33" y="70.1" text-anchor="end">2</text>
+    <text x="33" y="30.5" text-anchor="end">3 N</text>
+    <text x="40.0" y="241" text-anchor="middle">0.0</text>
+    <text x="92.0" y="241" text-anchor="middle">0.2</text>
+    <text x="144.0" y="241" text-anchor="middle">0.4</text>
+    <text x="196.0" y="241" text-anchor="middle">0.6</text>
+    <text x="248.0" y="241" text-anchor="middle">0.8</text>
+    <text x="300.0" y="241" text-anchor="middle">1.0</text>
+    <text x="170.0" y="261" text-anchor="middle">Gap (mm)</text>
+    <path class="chart__line chart__line--1" d="M53.0 154.2L66.0 130.1L79.0 119.3L92.0 117.2L105.0 117.6L118.0 118.7L144.0 121.4L170.0 123.1L196.0 124.9L222.0 126.5L248.0 127.8L274.0 129.6L300.0 130.9"/>
+    <text class="chart__note" x="310.0" y="139.4" text-anchor="start">100</text>
+    <path class="chart__line chart__line--2" d="M53.0 139.0L66.0 114.1L79.0 99.5L92.0 94.5L105.0 94.5L118.0 96.9L144.0 101.4L170.0 105.2L196.0 108.0L222.0 110.7L248.0 114.1L274.0 117.2L300.0 119.2"/>
+    <text class="chart__note" x="310.0" y="124.2" text-anchor="start">200</text>
+    <path class="chart__line chart__line--3" d="M53.0 199.6L66.0 110.3L79.0 80.8L92.0 68.5L105.0 68.3L118.0 70.4L144.0 77.6L170.0 83.5L196.0 89.1L222.0 95.6L248.0 99.7L274.0 103.1L300.0 106.1"/>
+    <text class="chart__note" x="310.0" y="107.6" text-anchor="start">300</text>
+    <path class="chart__line chart__line--4" d="M53.0 212.4L66.0 147.6L79.0 67.6L92.0 48.1L105.0 38.5L118.0 42.7L144.0 50.6L170.0 58.0L196.0 67.2L222.0 76.7L248.0 81.6L274.0 85.3L300.0 88.8"/>
+    <text class="chart__note" x="310.0" y="88.8" text-anchor="start">400 kPa</text>
+    <text class="chart__note" x="74.0" y="206.2" text-anchor="start">too close: pushes away</text>
+    <g class="chart__point"><path class="chart__cross" d="M53.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="53.0" cy="154.2" r="4.5"/><circle class="chart__dot chart__dot--2" cx="53.0" cy="139.0" r="4.5"/><circle class="chart__dot chart__dot--3" cx="53.0" cy="199.6" r="4.5"/><circle class="chart__dot chart__dot--4" cx="53.0" cy="212.4" r="4.5"/><rect x="1.0" y="1" width="227.2" height="25" rx="4"/><text x="114.6" y="18" text-anchor="middle">0.05 mm: −0.2, 0.1, −1.4, −1.7 N</text></g><rect class="chart__hit" x="40.0" y="26" width="19.5" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M66.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="66.0" cy="130.1" r="4.5"/><circle class="chart__dot chart__dot--2" cx="66.0" cy="114.1" r="4.5"/><circle class="chart__dot chart__dot--3" cx="66.0" cy="110.3" r="4.5"/><circle class="chart__dot chart__dot--4" cx="66.0" cy="147.6" r="4.5"/><rect x="1.0" y="1" width="207.4" height="25" rx="4"/><text x="104.7" y="18" text-anchor="middle">0.1 mm: 0.4, 0.8, 0.9, −0.1 N</text></g><rect class="chart__hit" x="59.5" y="26" width="13.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M79.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="79.0" cy="119.3" r="4.5"/><circle class="chart__dot chart__dot--2" cx="79.0" cy="99.5" r="4.5"/><circle class="chart__dot chart__dot--3" cx="79.0" cy="80.8" r="4.5"/><circle class="chart__dot chart__dot--4" cx="79.0" cy="67.6" r="4.5"/><rect x="1.0" y="1" width="207.4" height="25" rx="4"/><text x="104.7" y="18" text-anchor="middle">0.15 mm: 0.6, 1.1, 1.6, 1.9 N</text></g><rect class="chart__hit" x="72.5" y="26" width="13.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M92.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="92.0" cy="117.2" r="4.5"/><circle class="chart__dot chart__dot--2" cx="92.0" cy="94.5" r="4.5"/><circle class="chart__dot chart__dot--3" cx="92.0" cy="68.5" r="4.5"/><circle class="chart__dot chart__dot--4" cx="92.0" cy="48.1" r="4.5"/><rect x="1.0" y="1" width="200.8" height="25" rx="4"/><text x="101.4" y="18" text-anchor="middle">0.2 mm: 0.7, 1.3, 1.9, 2.4 N</text></g><rect class="chart__hit" x="85.5" y="26" width="13.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M105.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="105.0" cy="117.6" r="4.5"/><circle class="chart__dot chart__dot--2" cx="105.0" cy="94.5" r="4.5"/><circle class="chart__dot chart__dot--3" cx="105.0" cy="68.3" r="4.5"/><circle class="chart__dot chart__dot--4" cx="105.0" cy="38.5" r="4.5"/><rect x="1.3" y="1" width="207.4" height="25" rx="4"/><text x="105.0" y="18" text-anchor="middle">0.25 mm: 0.7, 1.3, 1.9, 2.7 N</text></g><rect class="chart__hit" x="98.5" y="26" width="13.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M118.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="118.0" cy="118.7" r="4.5"/><circle class="chart__dot chart__dot--2" cx="118.0" cy="96.9" r="4.5"/><circle class="chart__dot chart__dot--3" cx="118.0" cy="70.4" r="4.5"/><circle class="chart__dot chart__dot--4" cx="118.0" cy="42.7" r="4.5"/><rect x="17.6" y="1" width="200.8" height="25" rx="4"/><text x="118.0" y="18" text-anchor="middle">0.3 mm: 0.7, 1.2, 1.9, 2.6 N</text></g><rect class="chart__hit" x="111.5" y="26" width="19.5" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M144.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="144.0" cy="121.4" r="4.5"/><circle class="chart__dot chart__dot--2" cx="144.0" cy="101.4" r="4.5"/><circle class="chart__dot chart__dot--3" cx="144.0" cy="77.6" r="4.5"/><circle class="chart__dot chart__dot--4" cx="144.0" cy="50.6" r="4.5"/><rect x="43.6" y="1" width="200.8" height="25" rx="4"/><text x="144.0" y="18" text-anchor="middle">0.4 mm: 0.6, 1.1, 1.7, 2.4 N</text></g><rect class="chart__hit" x="131.0" y="26" width="26.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M170.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="170.0" cy="123.1" r="4.5"/><circle class="chart__dot chart__dot--2" cx="170.0" cy="105.2" r="4.5"/><circle class="chart__dot chart__dot--3" cx="170.0" cy="83.5" r="4.5"/><circle class="chart__dot chart__dot--4" cx="170.0" cy="58.0" r="4.5"/><rect x="69.6" y="1" width="200.8" height="25" rx="4"/><text x="170.0" y="18" text-anchor="middle">0.5 mm: 0.5, 1.0, 1.5, 2.2 N</text></g><rect class="chart__hit" x="157.0" y="26" width="26.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M196.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="196.0" cy="124.9" r="4.5"/><circle class="chart__dot chart__dot--2" cx="196.0" cy="108.0" r="4.5"/><circle class="chart__dot chart__dot--3" cx="196.0" cy="89.1" r="4.5"/><circle class="chart__dot chart__dot--4" cx="196.0" cy="67.2" r="4.5"/><rect x="95.6" y="1" width="200.8" height="25" rx="4"/><text x="196.0" y="18" text-anchor="middle">0.6 mm: 0.5, 0.9, 1.4, 2.0 N</text></g><rect class="chart__hit" x="183.0" y="26" width="26.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M222.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="222.0" cy="126.5" r="4.5"/><circle class="chart__dot chart__dot--2" cx="222.0" cy="110.7" r="4.5"/><circle class="chart__dot chart__dot--3" cx="222.0" cy="95.6" r="4.5"/><circle class="chart__dot chart__dot--4" cx="222.0" cy="76.7" r="4.5"/><rect x="121.6" y="1" width="200.8" height="25" rx="4"/><text x="222.0" y="18" text-anchor="middle">0.7 mm: 0.5, 0.9, 1.2, 1.7 N</text></g><rect class="chart__hit" x="209.0" y="26" width="26.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M248.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="248.0" cy="127.8" r="4.5"/><circle class="chart__dot chart__dot--2" cx="248.0" cy="114.1" r="4.5"/><circle class="chart__dot chart__dot--3" cx="248.0" cy="99.7" r="4.5"/><circle class="chart__dot chart__dot--4" cx="248.0" cy="81.6" r="4.5"/><rect x="147.6" y="1" width="200.8" height="25" rx="4"/><text x="248.0" y="18" text-anchor="middle">0.8 mm: 0.4, 0.8, 1.1, 1.6 N</text></g><rect class="chart__hit" x="235.0" y="26" width="26.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M274.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="274.0" cy="129.6" r="4.5"/><circle class="chart__dot chart__dot--2" cx="274.0" cy="117.2" r="4.5"/><circle class="chart__dot chart__dot--3" cx="274.0" cy="103.1" r="4.5"/><circle class="chart__dot chart__dot--4" cx="274.0" cy="85.3" r="4.5"/><rect x="173.6" y="1" width="200.8" height="25" rx="4"/><text x="274.0" y="18" text-anchor="middle">0.9 mm: 0.4, 0.7, 1.1, 1.5 N</text></g><rect class="chart__hit" x="261.0" y="26" width="26.0" height="198.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M300.0 26V224"/><g class="chart__tip"><circle class="chart__dot chart__dot--1" cx="300.0" cy="130.9" r="4.5"/><circle class="chart__dot chart__dot--2" cx="300.0" cy="119.2" r="4.5"/><circle class="chart__dot chart__dot--3" cx="300.0" cy="106.1" r="4.5"/><circle class="chart__dot chart__dot--4" cx="300.0" cy="88.8" r="4.5"/><rect x="191.4" y="1" width="187.6" height="25" rx="4"/><text x="285.2" y="18" text-anchor="middle">1 mm: 0.4, 0.6, 1.0, 1.4 N</text></g><rect class="chart__hit" x="287.0" y="26" width="13.0" height="198.0"/></g>
+  </svg>
+  <p class="guide-source">Measured. Source: <a href="/portfolio/portfolio-4/#datasets">our open datasets</a></p>
+  <details><summary>All values</summary>
+  <table><thead><tr><th>Gap</th><th>100 kPa</th><th>200 kPa</th><th>300 kPa</th><th>400 kPa</th></tr></thead><tbody>
+    <tr><td>0.05 mm</td><td>−0.24 N</td><td>0.15 N</td><td>−1.38 N</td><td>−1.71 N</td></tr>
+    <tr><td>0.1 mm</td><td>0.37 N</td><td>0.78 N</td><td>0.87 N</td><td>−0.07 N</td></tr>
+    <tr><td>0.15 mm</td><td>0.64 N</td><td>1.14 N</td><td>1.62 N</td><td>1.95 N</td></tr>
+    <tr><td>0.2 mm</td><td>0.70 N</td><td>1.27 N</td><td>1.93 N</td><td>2.44 N</td></tr>
+    <tr><td>0.25 mm</td><td>0.69 N</td><td>1.27 N</td><td>1.93 N</td><td>2.69 N</td></tr>
+    <tr><td>0.3 mm</td><td>0.66 N</td><td>1.21 N</td><td>1.88 N</td><td>2.58 N</td></tr>
+    <tr><td>0.4 mm</td><td>0.59 N</td><td>1.10 N</td><td>1.70 N</td><td>2.38 N</td></tr>
+    <tr><td>0.5 mm</td><td>0.55 N</td><td>1.00 N</td><td>1.55 N</td><td>2.19 N</td></tr>
+    <tr><td>0.6 mm</td><td>0.50 N</td><td>0.93 N</td><td>1.41 N</td><td>1.96 N</td></tr>
+    <tr><td>0.7 mm</td><td>0.46 N</td><td>0.86 N</td><td>1.24 N</td><td>1.72 N</td></tr>
+    <tr><td>0.8 mm</td><td>0.43 N</td><td>0.78 N</td><td>1.14 N</td><td>1.60 N</td></tr>
+    <tr><td>0.9 mm</td><td>0.39 N</td><td>0.70 N</td><td>1.05 N</td><td>1.50 N</td></tr>
+    <tr><td>1 mm</td><td>0.35 N</td><td>0.65 N</td><td>0.98 N</td><td>1.42 N</td></tr>
+  </tbody></table></details>
+</figure>
+</div>
+{% else %}
+<div class="guide-charts guide-charts--four">
+<figure>
+  <img src="/images/guides/surface-dome.svg" alt="A dome" width="120" height="62">
+  <h3>Dome</h3>
+  <svg class="chart" viewBox="0 0 196 180" role="img" aria-label="Line chart for the shape dome: 3.3 N at 15 mm, 3.8 N at 20 mm, 4.0 N at 50 mm, 4.3 N at 100 mm. On a flat surface it is 4.3 N.">
+    <path class="chart__axis" d="M30 140.0H180"/>
+    <path class="chart__grid" d="M30 117.2H180"/>
+    <path class="chart__grid" d="M30 94.4H180"/>
+    <path class="chart__grid" d="M30 71.6H180"/>
+    <path class="chart__grid" d="M30 48.8H180"/>
+    <path class="chart__grid" d="M30 26.0H180"/>
+    <text x="23" y="144.5" text-anchor="end">0</text>
+    <text x="23" y="30.5" text-anchor="end">5 N</text>
+    <text x="38.2" y="157" text-anchor="middle">15</text>
+    <text x="95.2" y="157" text-anchor="middle">50</text>
+    <text x="176.7" y="157" text-anchor="middle">100</text>
+    <text x="105.0" y="177" text-anchor="middle">Radius (mm)</text>
+    <path class="chart__reference" d="M30 41.3H180"/>
+    <path class="chart__line" d="M38.2 64.8L46.3 53.4L54.5 53.1L62.6 48.1L70.8 33.1L78.9 38.5L87.1 45.6L95.2 48.3L136.0 47.7L176.7 41.3"/>
+    <g class="chart__point"><path class="chart__cross" d="M38.2 26V140"/><circle class="chart__dot" cx="38.2" cy="64.8" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">15 mm: 3.3 N</text></g><rect class="chart__hit" x="30.0" y="26" width="12.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M46.3 26V140"/><circle class="chart__dot" cx="46.3" cy="53.4" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">20 mm: 3.8 N</text></g><rect class="chart__hit" x="42.2" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M54.5 26V140"/><circle class="chart__dot" cx="54.5" cy="53.1" r="4.5"/><g class="chart__tip"><rect x="6.9" y="1" width="95.2" height="25" rx="4"/><text x="54.5" y="18" text-anchor="middle">25 mm: 3.8 N</text></g><rect class="chart__hit" x="50.4" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M62.6 26V140"/><circle class="chart__dot" cx="62.6" cy="48.1" r="4.5"/><g class="chart__tip"><rect x="15.0" y="1" width="95.2" height="25" rx="4"/><text x="62.6" y="18" text-anchor="middle">30 mm: 4.0 N</text></g><rect class="chart__hit" x="58.5" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M70.8 26V140"/><circle class="chart__dot" cx="70.8" cy="33.1" r="4.5"/><g class="chart__tip"><rect x="23.2" y="1" width="95.2" height="25" rx="4"/><text x="70.8" y="18" text-anchor="middle">35 mm: 4.7 N</text></g><rect class="chart__hit" x="66.7" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M78.9 26V140"/><circle class="chart__dot" cx="78.9" cy="38.5" r="4.5"/><g class="chart__tip"><rect x="31.3" y="1" width="95.2" height="25" rx="4"/><text x="78.9" y="18" text-anchor="middle">40 mm: 4.5 N</text></g><rect class="chart__hit" x="74.8" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M87.1 26V140"/><circle class="chart__dot" cx="87.1" cy="45.6" r="4.5"/><g class="chart__tip"><rect x="39.5" y="1" width="95.2" height="25" rx="4"/><text x="87.1" y="18" text-anchor="middle">45 mm: 4.1 N</text></g><rect class="chart__hit" x="83.0" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M95.2 26V140"/><circle class="chart__dot" cx="95.2" cy="48.3" r="4.5"/><g class="chart__tip"><rect x="47.6" y="1" width="95.2" height="25" rx="4"/><text x="95.2" y="18" text-anchor="middle">50 mm: 4.0 N</text></g><rect class="chart__hit" x="91.1" y="26" width="24.5" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M136.0 26V140"/><circle class="chart__dot" cx="136.0" cy="47.7" r="4.5"/><g class="chart__tip"><rect x="88.4" y="1" width="95.2" height="25" rx="4"/><text x="136.0" y="18" text-anchor="middle">75 mm: 4.0 N</text></g><rect class="chart__hit" x="115.6" y="26" width="40.8" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M176.7 26V140"/><circle class="chart__dot" cx="176.7" cy="41.3" r="4.5"/><g class="chart__tip"><rect x="93.2" y="1" width="101.8" height="25" rx="4"/><text x="144.1" y="18" text-anchor="middle">100 mm: 4.3 N</text></g><rect class="chart__hit" x="156.4" y="26" width="23.6" height="114.0"/></g>
+  </svg>
+</figure>
+<figure>
+  <img src="/images/guides/surface-cylinder.svg" alt="A lying cylinder" width="120" height="62">
+  <h3>Cylinder</h3>
+  <svg class="chart" viewBox="0 0 196 180" role="img" aria-label="Line chart for the shape cylinder: 2.9 N at 15 mm, 3.1 N at 20 mm, 4.1 N at 50 mm, 4.3 N at 100 mm. On a flat surface it is 4.3 N.">
+    <path class="chart__axis" d="M30 140.0H180"/>
+    <path class="chart__grid" d="M30 117.2H180"/>
+    <path class="chart__grid" d="M30 94.4H180"/>
+    <path class="chart__grid" d="M30 71.6H180"/>
+    <path class="chart__grid" d="M30 48.8H180"/>
+    <path class="chart__grid" d="M30 26.0H180"/>
+    <text x="23" y="144.5" text-anchor="end">0</text>
+    <text x="23" y="30.5" text-anchor="end">5 N</text>
+    <text x="38.2" y="157" text-anchor="middle">15</text>
+    <text x="95.2" y="157" text-anchor="middle">50</text>
+    <text x="176.7" y="157" text-anchor="middle">100</text>
+    <text x="105.0" y="177" text-anchor="middle">Radius (mm)</text>
+    <path class="chart__reference" d="M30 41.3H180"/>
+    <path class="chart__line" d="M38.2 73.7L46.3 69.5L54.5 59.3L62.6 60.0L70.8 54.0L78.9 49.3L87.1 50.2L95.2 47.2L136.0 42.0L176.7 41.7"/>
+    <g class="chart__point"><path class="chart__cross" d="M38.2 26V140"/><circle class="chart__dot" cx="38.2" cy="73.7" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">15 mm: 2.9 N</text></g><rect class="chart__hit" x="30.0" y="26" width="12.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M46.3 26V140"/><circle class="chart__dot" cx="46.3" cy="69.5" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">20 mm: 3.1 N</text></g><rect class="chart__hit" x="42.2" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M54.5 26V140"/><circle class="chart__dot" cx="54.5" cy="59.3" r="4.5"/><g class="chart__tip"><rect x="6.9" y="1" width="95.2" height="25" rx="4"/><text x="54.5" y="18" text-anchor="middle">25 mm: 3.5 N</text></g><rect class="chart__hit" x="50.4" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M62.6 26V140"/><circle class="chart__dot" cx="62.6" cy="60.0" r="4.5"/><g class="chart__tip"><rect x="15.0" y="1" width="95.2" height="25" rx="4"/><text x="62.6" y="18" text-anchor="middle">30 mm: 3.5 N</text></g><rect class="chart__hit" x="58.5" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M70.8 26V140"/><circle class="chart__dot" cx="70.8" cy="54.0" r="4.5"/><g class="chart__tip"><rect x="23.2" y="1" width="95.2" height="25" rx="4"/><text x="70.8" y="18" text-anchor="middle">35 mm: 3.8 N</text></g><rect class="chart__hit" x="66.7" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M78.9 26V140"/><circle class="chart__dot" cx="78.9" cy="49.3" r="4.5"/><g class="chart__tip"><rect x="31.3" y="1" width="95.2" height="25" rx="4"/><text x="78.9" y="18" text-anchor="middle">40 mm: 4.0 N</text></g><rect class="chart__hit" x="74.8" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M87.1 26V140"/><circle class="chart__dot" cx="87.1" cy="50.2" r="4.5"/><g class="chart__tip"><rect x="39.5" y="1" width="95.2" height="25" rx="4"/><text x="87.1" y="18" text-anchor="middle">45 mm: 3.9 N</text></g><rect class="chart__hit" x="83.0" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M95.2 26V140"/><circle class="chart__dot" cx="95.2" cy="47.2" r="4.5"/><g class="chart__tip"><rect x="47.6" y="1" width="95.2" height="25" rx="4"/><text x="95.2" y="18" text-anchor="middle">50 mm: 4.1 N</text></g><rect class="chart__hit" x="91.1" y="26" width="24.5" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M136.0 26V140"/><circle class="chart__dot" cx="136.0" cy="42.0" r="4.5"/><g class="chart__tip"><rect x="88.4" y="1" width="95.2" height="25" rx="4"/><text x="136.0" y="18" text-anchor="middle">75 mm: 4.3 N</text></g><rect class="chart__hit" x="115.6" y="26" width="40.8" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M176.7 26V140"/><circle class="chart__dot" cx="176.7" cy="41.7" r="4.5"/><g class="chart__tip"><rect x="93.2" y="1" width="101.8" height="25" rx="4"/><text x="144.1" y="18" text-anchor="middle">100 mm: 4.3 N</text></g><rect class="chart__hit" x="156.4" y="26" width="23.6" height="114.0"/></g>
+  </svg>
+</figure>
+<figure>
+  <img src="/images/guides/surface-hollow.svg" alt="A round hollow" width="120" height="62">
+  <h3>Round hollow</h3>
+  <svg class="chart" viewBox="0 0 196 180" role="img" aria-label="Line chart for the shape round hollow: 1.9 N at 15 mm, 4.0 N at 20 mm, 4.6 N at 50 mm, 4.7 N at 100 mm. On a flat surface it is 4.3 N.">
+    <path class="chart__axis" d="M30 140.0H180"/>
+    <path class="chart__grid" d="M30 117.2H180"/>
+    <path class="chart__grid" d="M30 94.4H180"/>
+    <path class="chart__grid" d="M30 71.6H180"/>
+    <path class="chart__grid" d="M30 48.8H180"/>
+    <path class="chart__grid" d="M30 26.0H180"/>
+    <text x="23" y="144.5" text-anchor="end">0</text>
+    <text x="23" y="30.5" text-anchor="end">5 N</text>
+    <text x="38.2" y="157" text-anchor="middle">15</text>
+    <text x="95.2" y="157" text-anchor="middle">50</text>
+    <text x="176.7" y="157" text-anchor="middle">100</text>
+    <text x="105.0" y="177" text-anchor="middle">Radius (mm)</text>
+    <path class="chart__reference" d="M30 41.3H180"/>
+    <path class="chart__line" d="M38.2 96.9L46.3 49.3L54.5 45.4L62.6 33.3L70.8 34.4L78.9 36.0L87.1 35.1L95.2 34.9L136.0 42.6L176.7 33.5"/>
+    <g class="chart__point"><path class="chart__cross" d="M38.2 26V140"/><circle class="chart__dot" cx="38.2" cy="96.9" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">15 mm: 1.9 N</text></g><rect class="chart__hit" x="30.0" y="26" width="12.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M46.3 26V140"/><circle class="chart__dot" cx="46.3" cy="49.3" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">20 mm: 4.0 N</text></g><rect class="chart__hit" x="42.2" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M54.5 26V140"/><circle class="chart__dot" cx="54.5" cy="45.4" r="4.5"/><g class="chart__tip"><rect x="6.9" y="1" width="95.2" height="25" rx="4"/><text x="54.5" y="18" text-anchor="middle">25 mm: 4.2 N</text></g><rect class="chart__hit" x="50.4" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M62.6 26V140"/><circle class="chart__dot" cx="62.6" cy="33.3" r="4.5"/><g class="chart__tip"><rect x="15.0" y="1" width="95.2" height="25" rx="4"/><text x="62.6" y="18" text-anchor="middle">30 mm: 4.7 N</text></g><rect class="chart__hit" x="58.5" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M70.8 26V140"/><circle class="chart__dot" cx="70.8" cy="34.4" r="4.5"/><g class="chart__tip"><rect x="23.2" y="1" width="95.2" height="25" rx="4"/><text x="70.8" y="18" text-anchor="middle">35 mm: 4.6 N</text></g><rect class="chart__hit" x="66.7" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M78.9 26V140"/><circle class="chart__dot" cx="78.9" cy="36.0" r="4.5"/><g class="chart__tip"><rect x="31.3" y="1" width="95.2" height="25" rx="4"/><text x="78.9" y="18" text-anchor="middle">40 mm: 4.6 N</text></g><rect class="chart__hit" x="74.8" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M87.1 26V140"/><circle class="chart__dot" cx="87.1" cy="35.1" r="4.5"/><g class="chart__tip"><rect x="39.5" y="1" width="95.2" height="25" rx="4"/><text x="87.1" y="18" text-anchor="middle">45 mm: 4.6 N</text></g><rect class="chart__hit" x="83.0" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M95.2 26V140"/><circle class="chart__dot" cx="95.2" cy="34.9" r="4.5"/><g class="chart__tip"><rect x="47.6" y="1" width="95.2" height="25" rx="4"/><text x="95.2" y="18" text-anchor="middle">50 mm: 4.6 N</text></g><rect class="chart__hit" x="91.1" y="26" width="24.5" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M136.0 26V140"/><circle class="chart__dot" cx="136.0" cy="42.6" r="4.5"/><g class="chart__tip"><rect x="88.4" y="1" width="95.2" height="25" rx="4"/><text x="136.0" y="18" text-anchor="middle">75 mm: 4.3 N</text></g><rect class="chart__hit" x="115.6" y="26" width="40.8" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M176.7 26V140"/><circle class="chart__dot" cx="176.7" cy="33.5" r="4.5"/><g class="chart__tip"><rect x="93.2" y="1" width="101.8" height="25" rx="4"/><text x="144.1" y="18" text-anchor="middle">100 mm: 4.7 N</text></g><rect class="chart__hit" x="156.4" y="26" width="23.6" height="114.0"/></g>
+  </svg>
+</figure>
+<figure>
+  <img src="/images/guides/surface-groove.svg" alt="A groove" width="120" height="62">
+  <h3>Groove</h3>
+  <svg class="chart" viewBox="0 0 196 180" role="img" aria-label="Line chart for the shape groove: 0.9 N at 15 mm, 2.2 N at 20 mm, 4.2 N at 50 mm, 4.5 N at 100 mm. On a flat surface it is 4.3 N.">
+    <path class="chart__axis" d="M30 140.0H180"/>
+    <path class="chart__grid" d="M30 117.2H180"/>
+    <path class="chart__grid" d="M30 94.4H180"/>
+    <path class="chart__grid" d="M30 71.6H180"/>
+    <path class="chart__grid" d="M30 48.8H180"/>
+    <path class="chart__grid" d="M30 26.0H180"/>
+    <text x="23" y="144.5" text-anchor="end">0</text>
+    <text x="23" y="30.5" text-anchor="end">5 N</text>
+    <text x="38.2" y="157" text-anchor="middle">15</text>
+    <text x="95.2" y="157" text-anchor="middle">50</text>
+    <text x="176.7" y="157" text-anchor="middle">100</text>
+    <text x="105.0" y="177" text-anchor="middle">Radius (mm)</text>
+    <path class="chart__reference" d="M30 41.3H180"/>
+    <path class="chart__line" d="M38.2 118.3L46.3 89.4L54.5 75.2L62.6 62.0L70.8 59.3L78.9 61.8L87.1 58.4L95.2 45.4L136.0 42.0L176.7 38.5"/>
+    <g class="chart__point"><path class="chart__cross" d="M38.2 26V140"/><circle class="chart__dot" cx="38.2" cy="118.3" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">15 mm: 0.9 N</text></g><rect class="chart__hit" x="30.0" y="26" width="12.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M46.3 26V140"/><circle class="chart__dot" cx="46.3" cy="89.4" r="4.5"/><g class="chart__tip"><rect x="1.0" y="1" width="95.2" height="25" rx="4"/><text x="48.6" y="18" text-anchor="middle">20 mm: 2.2 N</text></g><rect class="chart__hit" x="42.2" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M54.5 26V140"/><circle class="chart__dot" cx="54.5" cy="75.2" r="4.5"/><g class="chart__tip"><rect x="6.9" y="1" width="95.2" height="25" rx="4"/><text x="54.5" y="18" text-anchor="middle">25 mm: 2.8 N</text></g><rect class="chart__hit" x="50.4" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M62.6 26V140"/><circle class="chart__dot" cx="62.6" cy="62.0" r="4.5"/><g class="chart__tip"><rect x="15.0" y="1" width="95.2" height="25" rx="4"/><text x="62.6" y="18" text-anchor="middle">30 mm: 3.4 N</text></g><rect class="chart__hit" x="58.5" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M70.8 26V140"/><circle class="chart__dot" cx="70.8" cy="59.3" r="4.5"/><g class="chart__tip"><rect x="23.2" y="1" width="95.2" height="25" rx="4"/><text x="70.8" y="18" text-anchor="middle">35 mm: 3.5 N</text></g><rect class="chart__hit" x="66.7" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M78.9 26V140"/><circle class="chart__dot" cx="78.9" cy="61.8" r="4.5"/><g class="chart__tip"><rect x="31.3" y="1" width="95.2" height="25" rx="4"/><text x="78.9" y="18" text-anchor="middle">40 mm: 3.4 N</text></g><rect class="chart__hit" x="74.8" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M87.1 26V140"/><circle class="chart__dot" cx="87.1" cy="58.4" r="4.5"/><g class="chart__tip"><rect x="39.5" y="1" width="95.2" height="25" rx="4"/><text x="87.1" y="18" text-anchor="middle">45 mm: 3.6 N</text></g><rect class="chart__hit" x="83.0" y="26" width="8.2" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M95.2 26V140"/><circle class="chart__dot" cx="95.2" cy="45.4" r="4.5"/><g class="chart__tip"><rect x="47.6" y="1" width="95.2" height="25" rx="4"/><text x="95.2" y="18" text-anchor="middle">50 mm: 4.2 N</text></g><rect class="chart__hit" x="91.1" y="26" width="24.5" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M136.0 26V140"/><circle class="chart__dot" cx="136.0" cy="42.0" r="4.5"/><g class="chart__tip"><rect x="88.4" y="1" width="95.2" height="25" rx="4"/><text x="136.0" y="18" text-anchor="middle">75 mm: 4.3 N</text></g><rect class="chart__hit" x="115.6" y="26" width="40.8" height="114.0"/></g>
+    <g class="chart__point"><path class="chart__cross" d="M176.7 26V140"/><circle class="chart__dot" cx="176.7" cy="38.5" r="4.5"/><g class="chart__tip"><rect x="93.2" y="1" width="101.8" height="25" rx="4"/><text x="144.1" y="18" text-anchor="middle">100 mm: 4.5 N</text></g><rect class="chart__hit" x="156.4" y="26" width="23.6" height="114.0"/></g>
+  </svg>
+</figure>
+</div>
+<div class="guide-charts guide-charts--after">
+  <p class="guide-source">Lifting force on soft surfaces with nozzles of 1.0&nbsp;mm at 400&nbsp;kPa. Dashed line: flat surface (4.3&nbsp;N). Measured. Source: <a href="/portfolio/portfolio-4/#datasets">our open datasets</a></p>
+  <details><summary>All values</summary>
+  <table><thead><tr><th>Radius</th><th>Dome</th><th>Cylinder</th><th>Round hollow</th><th>Groove</th></tr></thead><tbody>
+    <tr><td>15 mm</td><td>3.30 N</td><td>2.91 N</td><td>1.89 N</td><td>0.95 N</td></tr>
+    <tr><td>20 mm</td><td>3.80 N</td><td>3.09 N</td><td>3.98 N</td><td>2.22 N</td></tr>
+    <tr><td>25 mm</td><td>3.81 N</td><td>3.54 N</td><td>4.15 N</td><td>2.84 N</td></tr>
+    <tr><td>30 mm</td><td>4.03 N</td><td>3.51 N</td><td>4.68 N</td><td>3.42 N</td></tr>
+    <tr><td>35 mm</td><td>4.69 N</td><td>3.77 N</td><td>4.63 N</td><td>3.54 N</td></tr>
+    <tr><td>40 mm</td><td>4.45 N</td><td>3.98 N</td><td>4.56 N</td><td>3.43 N</td></tr>
+    <tr><td>45 mm</td><td>4.14 N</td><td>3.94 N</td><td>4.60 N</td><td>3.58 N</td></tr>
+    <tr><td>50 mm</td><td>4.02 N</td><td>4.07 N</td><td>4.61 N</td><td>4.15 N</td></tr>
+    <tr><td>75 mm</td><td>4.05 N</td><td>4.30 N</td><td>4.27 N</td><td>4.30 N</td></tr>
+    <tr><td>100 mm</td><td>4.33 N</td><td>4.31 N</td><td>4.67 N</td><td>4.45 N</td></tr>
+    <tr><td>flat</td><td>4.33 N</td><td>4.33 N</td><td>4.33 N</td><td>4.33 N</td></tr>
+  </tbody></table></details>
+</div>
+{% endif %}
