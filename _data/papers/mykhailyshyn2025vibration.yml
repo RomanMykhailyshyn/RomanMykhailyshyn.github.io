@@ -44,7 +44,7 @@
     - "With an edge at least 3 mm high, the fabric did not vibrate at any of the supply pressures tested, from 200 to 400 kPa."
     - "If the gripper also turns while it moves the fabric, the paper recommends an edge 5 mm high."
     - "Without the rounded edge, fabric that hung over on one side vibrated most when 20 to 25 mm of it stuck out. A longer piece is heavier and calmer."
-    - "The new grid also makes the gripper stronger. In the simulation the force was 3.7 N at 100 kPa and 24.9 N at 400 kPa, 76% and 27% more than with the earlier gripper. On average it was 53% more."
+    - "The new grid also makes the gripper stronger. With an edge 5 mm high and a rounding that begins at 14 mm, the simulated force was 3.7 N at 100 kPa and 24.9 N at 400 kPa, 76% and 27% more than with the earlier gripper. On average it was 53% more."
     - "The place where the rounding begins matters most for the force. There is no single best value for all pressures; 14 mm was the best compromise."
   figures:
     - src: /images/papers/mykhailyshyn2025vibration-6.webp
