@@ -1,6 +1,8 @@
 ---
-title: 'NSF PI meeting'
+title: 'NSF PI Meeting: Low-Contact Grasping and Manipulation of Flexible Objects'
+seo_title: 'NSF PI Meeting: Low-Contact Grasping of Flexible Objects'
 date: 2023-05-03
+last_modified_at: 2026-12-31
 permalink: /posts/2023/05/NFS_PI_meeting/
 tags:
   - talks
