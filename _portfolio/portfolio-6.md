@@ -16,11 +16,11 @@ This page explains how the gripper works, when it is the right choice and how to
 <div class="guide-split">
 <figure>
 <img src="/images/bernoulli/how-it-works.svg" alt="Cross-section of a Bernoulli gripper: air flows down through the nozzle and outward through the gap above the object. The curve below shows 300 kPa above atmospheric pressure under the nozzle and up to 70 kPa below it in the ring around the nozzle." width="560" height="512">
-<figcaption markdown="span">Pressure calculated for a gripper of 30&nbsp;mm diameter with a gap of 0.2&nbsp;mm, at 300&nbsp;kPa ([Machines, 2023][machines-2023]). The gap is drawn larger than it is.</figcaption>
+<figcaption markdown="span">Pressure above and below atmospheric pressure, calculated for a gripper of 30&nbsp;mm diameter with a gap of 0.2&nbsp;mm at a supply pressure of 300&nbsp;kPa ([Mykhailyshyn et al., Machines, 2023][machines-2023]). The gap is drawn larger than it is.</figcaption>
 </figure>
 <div markdown="1">
 1. **Air leaves the nozzle.** It hits the object. Right under the nozzle the pressure is high and pushes the object away.
-2. **Air rushes through the gap.** It spreads outward faster than sound, and its pressure falls below atmospheric pressure.
+2. **Air rushes through the gap.** If the supply pressure is more than 30&nbsp;kPa above atmospheric pressure, the air reaches the speed of sound at the edge of the nozzle. Then it becomes even faster, and its pressure falls below atmospheric pressure. Farther out it slows down suddenly ([Mykhailyshyn et al., Machines, 2023][machines-2023]).
 3. **Atmospheric pressure lifts the object.** The pressure below the object is now higher than the pressure above it.
 4. **Friction pads hold the object.** They set the gap and keep the object from sliding sideways.
 {: .guide-steps}
@@ -38,7 +38,7 @@ The suction around the nozzle is weaker than the push under it, but it acts on a
 | **Vortex gripper** | Uneven surfaces, such as circuit boards with soldered parts or objects with holes. Its force depends less on the gap. | Rough surfaces weaken it more than a Bernoulli gripper. |
 {: .guide-table .guide-table--compare}
 
-The comparison is based on our review of pneumatic grippers ([Transport, 2022][transport-2022]). The review also gives typical loads: up to 1&nbsp;kg for a gripper with a round nozzle and up to 10&nbsp;kg for one with a ring nozzle. For parts above 5&nbsp;kg and for large parts, use several grippers at a lower pressure. They share the load and need less energy ([Applied Sciences, 2022][applsci-2022]).
+The comparison is based on our review of pneumatic grippers ([Mykhailyshyn et al., Transport, 2022][transport-2022]). The review also gives typical loads: up to 1&nbsp;kg for a gripper with a round nozzle and up to 10&nbsp;kg for one with a ring nozzle. For parts above 5&nbsp;kg and for large parts, use several grippers at a lower pressure. They share the load and need less energy ([Mykhailyshyn and Xiao, Applied Sciences, 2022][applsci-2022]).
 
 <div class="guide-videos">
 <figure>
@@ -53,8 +53,8 @@ The comparison is based on our review of pneumatic grippers ([Transport, 2022][t
 
 Two kinds of objects are difficult:
 
-* **Curved objects.** If the curve has a radius of 0.6&nbsp;m, the force is 39% lower than on a flat object. From a radius of 3&nbsp;m, there is no difference ([Transport, 2021][transport-2021]).
-* **Off-center objects.** If the center of mass is not under the gripper, the object tilts and the gap becomes uneven ([Vacuum, 2019][vacuum-2019]).
+* **Curved objects.** If the curve has a radius of 0.6&nbsp;m, the force is 39% lower than on a flat object. From a radius of 3&nbsp;m, there is no difference ([Savkiv et al., Transport, 2021][transport-2021]).
+* **Off-center objects.** If the center of mass is not under the gripper, the object tilts and the gap becomes uneven ([Savkiv et al., Vacuum, 2019][vacuum-2019]).
 
 ## How much it can lift
 
@@ -62,27 +62,27 @@ The gap matters most. If the object is too close, the air jet pushes it away. As
 
 {% include bernoulli-charts.html %}
 
-Experiments show the same behavior. At 300&nbsp;kPa, an aluminum gripper of 60&nbsp;mm diameter was strongest at a gap of 0.4&nbsp;mm, where it lifted with 30&nbsp;N ([Robotics, 2022][robotics-2022]).
+Experiments show the same behavior. At 300&nbsp;kPa, an aluminum gripper of 60&nbsp;mm diameter was strongest at a gap of 0.4&nbsp;mm, where it lifted with 30&nbsp;N ([Mykhailyshyn et al., Robotics, 2022][robotics-2022]).
 
 ## Design rules
 
 | Part | Rule | Effect |
 | ---- | ---- | ------ |
-| **Nozzle edges** | Round them on both sides. | 30 to 50% more force for 4 to 8% more air ([Machines, 2023][machines-2023]) |
-| **Narrowest part of the nozzle** | Diameter <i>d</i> = √(<i>k</i> · <i>r</i> · <i>h</i>), with <i>k</i> = 10.4 to 12, nozzle radius <i>r</i> and gap <i>h</i>. Example: 2.5 to 2.7&nbsp;mm for <i>r</i> = 3&nbsp;mm and <i>h</i> = 0.2&nbsp;mm. | Less push under the nozzle ([Machines, 2023][machines-2023]) |
-| **Outer diameter** | 50&nbsp;mm for a 6&nbsp;mm nozzle. Between 40 and 60&nbsp;mm the force is almost the same. | A gripper of 80&nbsp;mm diameter lifts with 22% less force ([Machines, 2023][machines-2023]) |
-| **Gap** | 0.3&nbsp;mm for a rounded nozzle, 0.2 to 0.3&nbsp;mm for a ring nozzle, 0.3 to 0.4&nbsp;mm for a 3D-printed gripper. | Most force ([Machines, 2023][machines-2023]; [Applied Sciences, 2022][applsci-2022]; [Robotics, 2022][robotics-2022]) |
-| **Friction pads** | Make them as high as the best gap. Use elliptical pads that cover 73% of the gap at the edge. | Up to 7% more force than without pads ([IJMMME, 2021][ijmmme-2021]) |
-| **Air inlet** | From the side, not from above. | An inlet from above can cost 13% of the force ([Applied Sciences, 2022][applsci-2022]) |
-| **Hose fitting** | Inner diameter of 5 to 6&nbsp;mm at 200 to 300&nbsp;kPa, 7 to 8&nbsp;mm at 400 to 500&nbsp;kPa. | An opening of only 2.5&nbsp;mm can cost 55% of the force ([Applied Sciences, 2022][applsci-2022]) |
-| **Ring nozzle** | Radius of 20&nbsp;mm instead of 15&nbsp;mm in a gripper of 60&nbsp;mm diameter. | 25% less energy: 105&nbsp;W for each kilogram ([Applied Sciences, 2022][applsci-2022]) |
+| **Nozzle edges** | Round them on both sides. | 30 to 50% more force for 4 to 8% more air ([Mykhailyshyn et al., Machines, 2023][machines-2023]) |
+| **Narrowest part of the nozzle** | Diameter <i>d</i> = √(<i>k</i> · <i>r</i> · <i>h</i>), with <i>k</i> = 10.4 to 12, nozzle radius <i>r</i> and gap <i>h</i>. Example: 2.5 to 2.7&nbsp;mm for <i>r</i> = 3&nbsp;mm and <i>h</i> = 0.2&nbsp;mm. | Less push under the nozzle ([Mykhailyshyn et al., Machines, 2023][machines-2023]) |
+| **Outer diameter** | 50&nbsp;mm for a 6&nbsp;mm nozzle. Between 40 and 60&nbsp;mm the force is almost the same. | A gripper of 80&nbsp;mm diameter lifts with 22% less force ([Mykhailyshyn et al., Machines, 2023][machines-2023]) |
+| **Gap** | 0.3&nbsp;mm for a rounded nozzle, 0.2 to 0.3&nbsp;mm for a ring nozzle, 0.3 to 0.4&nbsp;mm for a 3D-printed gripper. | Most force ([Mykhailyshyn et al., Machines, 2023][machines-2023]; [Mykhailyshyn and Xiao, Applied Sciences, 2022][applsci-2022]; [Mykhailyshyn et al., Robotics, 2022][robotics-2022]) |
+| **Friction pads** | Make them as high as the best gap. Use elliptical pads that cover 73% of the gap at the edge. | Up to 7% more force than without pads ([Mykhailyshyn et al., IJMMME, 2021][ijmmme-2021]) |
+| **Air inlet** | From the side, not from above. | An inlet from above can cost 13% of the force ([Mykhailyshyn and Xiao, Applied Sciences, 2022][applsci-2022]) |
+| **Hose fitting** | Inner diameter of 5 to 6&nbsp;mm at 200 to 300&nbsp;kPa, 7 to 8&nbsp;mm at 400 to 500&nbsp;kPa. | An opening of only 2.5&nbsp;mm can cost 55% of the force ([Mykhailyshyn and Xiao, Applied Sciences, 2022][applsci-2022]) |
+| **Ring nozzle** | Radius of 20&nbsp;mm instead of 15&nbsp;mm in a gripper of 60&nbsp;mm diameter. | 25% less energy: 105&nbsp;W for each kilogram ([Mykhailyshyn and Xiao, Applied Sciences, 2022][applsci-2022]) |
 {: .guide-table}
 
 The rules for the air inlet and the hose fitting were also calculated for a ring nozzle in a gripper of 60&nbsp;mm diameter.
 
 ## 3D-printed grippers
 
-A simple FDM printer is enough. In our tests the best printed gripper lifted with 24&nbsp;N, and the aluminum gripper with 30&nbsp;N. Three things help ([Robotics, 2022][robotics-2022]):
+A simple FDM printer is enough. In our tests the best printed gripper lifted with 24&nbsp;N, and the aluminum gripper with 30&nbsp;N. Three things help ([Mykhailyshyn et al., Robotics, 2022][robotics-2022]):
 
 * **Thin layers.** Layers of 0.05&nbsp;mm gave the most force, because the surface is smoother.
 * **A larger hole in the model.** Small holes come out too small. For a 6&nbsp;mm nozzle, the hole in the model had to be 6.325&nbsp;mm with one PLA filament. Other filaments shrink differently, so print a test piece first.
@@ -93,13 +93,13 @@ A simple FDM printer is enough. In our tests the best printed gripper lifted wit
 <div class="guide-split guide-split--photo">
 <figure>
 <img src="/images/Jet_gripper_air-flow.jpg" alt="Smoke showing the air jet of a modified Bernoulli gripper in three photos, each with a different flow direction" width="900" height="1414">
-<figcaption markdown="span">Smoke shows three ways to guide the air jet. The picture was a finalist in the [Wiki Science Competition 2025](/posts/2026/7/Wiki/).</figcaption>
+<figcaption markdown="span">Smoke shows the air jet at 200&nbsp;kPa. From top to bottom: a grid without a rounded edge, with an edge of 3&nbsp;mm and with an edge of 5&nbsp;mm ([Mykhailyshyn et al., IEEE CASE, 2025][case-2025]). The picture was a finalist in the [Wiki Science Competition 2025](/posts/2026/7/Wiki/).</figcaption>
 </figure>
 <div markdown="1">
 Fabric lets air through, and the jet makes it flutter. Two ideas help:
 
-* **An insert in the gripper.** A 3D-printed insert stops the vibration. The gripper then picks up fabric in different positions and from a longer distance ([IEEE T-ASE, 2023][tase-2023]).
-* **A guided air jet.** The jet is blocked or turned away from the fabric, as the smoke shows ([IEEE CASE, 2025][case-2025]).
+* **An insert in the gripper.** A 3D-printed insert stops the vibration. The gripper then picks up fabric in different positions and from a longer distance ([Mykhailyshyn et al., IEEE T-ASE, 2023][tase-2023]).
+* **A guided air jet.** The jet is blocked or turned away from the fabric, as the smoke shows ([Mykhailyshyn et al., IEEE CASE, 2025][case-2025]).
 
 More videos and all tested materials are on the page [Grasping and Manipulation of Deformable Objects](/portfolio/portfolio-1/).
 </div>
@@ -109,7 +109,7 @@ More videos and all tested materials are on the page [Grasping and Manipulation 
 
 When a robot speeds up, the gripper needs more force to keep hold of the object. If the robot tilts the gripper in the right way, gravity and inertia press the object against the pads, and less air is enough.
 
-For an ABB IRB 4600 robot, the calculated energy for one transport task fell by 7 to 54%, depending on how the object was picked up and how fast the robot moved ([Journal of Electrical Engineering, 2017][jee-2017]). With this robot, tilting only pays off for objects above 0.6&nbsp;kg and accelerations above 3&nbsp;m/s². In another example, on a curved path, the energy fell by 41% ([IJARS, 2018][ijars-2018]).
+For an ABB IRB 4600 robot, the calculated energy for one transport task fell by 7 to 54%, depending on how the object was picked up and how fast the robot moved ([Savkiv et al., Journal of Electrical Engineering, 2017][jee-2017]). With this robot, tilting only pays off for objects above 0.6&nbsp;kg and accelerations above 3&nbsp;m/s². In another example, on a curved path, the energy fell by 41% ([Savkiv et al., IJARS, 2018][ijars-2018]).
 
 More about this is on the page [Optimization of the Orientation of the Robot Arm Wrist](/portfolio/portfolio-7/).
 
