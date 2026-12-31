@@ -5,16 +5,19 @@ type: "Conference Proceedings Talk"
 permalink: /talks/2017-Experimental Research of the Manipulatiom Process by the Objects Using Bernoulli Gripping Devices
 venue: "In Young Scientists Forum on Applied Physics and Engineering, International IEEE Conference"
 date: 2017-10-17
+last_modified_at: 2026-12-31
 location: "Lviv, Ukraine"
 citation: 'R. Mykhailyshyn, V. Savkiv, M. Mikhalishin, F. Duchon, (2017). &quot;Experimental Research of the Manipulation Process by the Objects Using Bernoulli Gripping Devices.&quot; <i>2017 IEEE International Young Scientists Forum on Applied Physics and Engineering (YSF)</i>. 8-11. https://doi.org/10.1109/YSF.2017.8126583.'
 cite_key: mykhailyshyn2017experimental
 kind: conference paper
 authors: ["Roman Mykhailyshyn", "Volodymyr Savkiv", "Mykhailo Mikhalishin", "Frantisek Duchon"]
 topics: [orientation]
-takeaway: "Experiments on the orientation of a Bernoulli gripper that keeps hold of a moving object with the least compressed air."
-question: "Which orientation of a Bernoulli gripper needs the least compressed air to keep hold of a moving object?"
-answer: "The paper studies this experimentally for a given path, speed and acceleration. The gripper needs air to keep the object in balance while the robot moves, so the orientation decides how much air is used."
-basis: abstract
+takeaway: "Tests on a real robot: with the right tilt, a Bernoulli gripper needs less lifting force, and the transport needs up to 35% less energy."
+question: "Does tilting a Bernoulli gripper during the movement save energy on a real robot?"
+answer: "Yes. With the calculated best orientation the gripper needed no lifting force up to an acceleration of 1.75 m/s², and 4.4 N instead of 7.4 N at 7 m/s². The total energy for the transport fell by up to 35%, depending on the mass of the object."
+tested: "Experiments with an ABB IRB 4600 robot, a block of 0.22 kg and accelerations of 0.5 to 7 m/s²."
+limits: "The numbers depend on the friction between the pads and the object. The friction coefficient was 0.185."
+basis: full text
 related_works:
   - key: savkiv2017energy
     why: "the energy saved with the best orientation"

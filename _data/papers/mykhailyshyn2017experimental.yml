@@ -1,0 +1,68 @@
+- heading: "Holding with air costs energy"
+  text:
+    - "A Bernoulli gripper holds an object with a stream of compressed air. The more lifting force it has to produce, the more air it uses, and compressed air is expensive. The force needed does not depend on the weight alone. It also depends on how fast the robot speeds up and on how the gripper is tilted."
+    - "In earlier papers the authors had calculated the best tilt. When the gripper is turned in the right way, the forces of the movement help to hold the object. This paper tests the calculation on a real robot."
+  figures:
+    - src: /images/papers/mykhailyshyn2017experimental-1.webp
+      alt: "Computer picture of an orange robot arm in five positions along a path, with the gripper tilted differently in each of them"
+      caption: "The robot turns the gripper while it moves: one way at the start of the path, the other way at the end."
+      source: "Fig. 2 of the paper, © 2017 IEEE"
+      size: 858x503
+- heading: "A sensor that notices when the object comes off"
+  text:
+    - "The experiments took place at the National Center of Robotics in Slovakia. An ABB IRB 4600 robot carried a Bernoulli gripper that the authors had designed and built. The object was a flat block of 0.22 kg that measured 11 × 11 × 2 cm. It touched the gripper at three points."
+    - "The robot moved the block 1.8 m along a straight line, with accelerations from 0.5 to 7 m/s² and speeds of up to 1 m/s. The surface of the block conducts electricity, so a contact and a small Arduino board could notice the moment when it came off. In this way the authors found the smallest lifting force that still holds the block. The force was measured with electronic scales."
+  figures:
+    - src: /images/papers/mykhailyshyn2017experimental-2.webp
+      alt: "Three photos: an orange robot arm with the gripper and a stack of weights, a blue Arduino board, and the wooden block on the gripper"
+      caption: "The robot with the gripper and additional weights (a), the Arduino board of the sensor (b) and the block on the gripper with the contact of the sensor (c)."
+      source: "Fig. 1 of the paper, © 2017 IEEE"
+      size: 1000x770
+- heading: "Less force, as calculated"
+  text:
+    - "With the best tilt, the gripper needed no lifting force at all up to an acceleration of 1.75 m/s². At higher accelerations it still needed much less than without tilting."
+  points:
+    - "At 2 m/s², 0.25 N were enough with the best tilt. Without tilting, the gripper needed 4.37 N."
+    - "At 7 m/s², the highest acceleration, it needed 4.4 N instead of 7.4 N."
+    - "The experiment confirms the calculation. The coefficient of determination between the two is 0.9991, and the relative error of the measurement is 2.63%."
+  figures:
+    - src: /images/papers/mykhailyshyn2017experimental-3.webp
+      alt: "Line chart of the lifting force and the acceleration. The red line without tilting is about 3 to 4 newtons above the line with the best tilt"
+      caption: "Lifting force needed at different accelerations: without tilting (red), with the best tilt as calculated (dashed line) and as measured (green squares)."
+      source: "Fig. 3 of the paper, © 2017 IEEE"
+      size: 963x638
+- heading: "Rough pads and a load in the middle"
+  text:
+    - "The object is pressed against small pads on the gripper. If the pads are slippery, the gripper has to pull harder, and it uses more air. Below a friction coefficient of about 0.2 the force rises steeply. The authors therefore recommend pads with as much friction as possible."
+    - "The second difficulty is an object whose center of mass is not in the middle. It has to be tilted more, and it needs more force. For an object of 0.9 kg the force grew from zero to about 15 N when its center of mass was 13 cm away from the axis of the gripper."
+  figures:
+    - src: /images/papers/mykhailyshyn2017experimental-4.webp
+      alt: "Line chart of the lifting force, which falls steeply up to a friction coefficient of 0.2 and then slowly"
+      caption: "The less friction, the more lifting force is needed, here for an object of 0.9 kg. Below zero no force is needed."
+      source: "Fig. 4 of the paper, © 2017 IEEE"
+      size: 1000x469
+    - src: /images/papers/mykhailyshyn2017experimental-5.webp
+      alt: "Colored surface that rises with the distance of the center of mass and is almost level along the axis of the mass"
+      caption: "The best tilt in degrees. It depends on the distance of the center of mass from the axis and hardly on the mass."
+      source: "Fig. 5 of the paper, © 2017 IEEE"
+      size: 983x590
+    - src: /images/papers/mykhailyshyn2017experimental-6.webp
+      alt: "Line chart with measured points: the lifting force grows with the distance of the center of mass, faster for the heavier object"
+      caption: "Lifting force for objects of 0.9 kg (orange) and 0.2 kg (blue) when the center of mass moves away from the axis. The points are measured."
+      source: "Fig. 5 of the paper, © 2017 IEEE"
+      size: 1000x556
+    - src: /images/papers/mykhailyshyn2017experimental-7.webp
+      alt: "Line chart with measured points: the lifting force grows with the mass, steeply if the center of mass is 5 centimeters off"
+      caption: "Lifting force for different masses: center of mass in the middle (red) and 5 cm away from the axis (blue)."
+      source: "Fig. 5 of the paper, © 2017 IEEE"
+      size: 1000x671
+- heading: "Up to 35% less energy"
+  text:
+    - "Less force means less compressed air. With the best tilt, the total energy for the same transport fell by up to 35%, depending on the mass of the object. The heavier the object is and the faster the robot speeds up, the more the tilt saves."
+    - "According to the authors, this was the first time that the orientation of a Bernoulli gripper was optimized to save energy during the transport."
+  figures:
+    - src: /images/papers/mykhailyshyn2017experimental-8.webp
+      alt: "Line chart of the energy over six seconds for objects of 1, 1.5 and 2 kilograms, each with and without the best orientation"
+      caption: "Energy over time for objects of 1, 1.5 and 2 kg. The lines with a dot are without tilting."
+      source: "Fig. 6 of the paper, © 2017 IEEE"
+      size: 1400x407

@@ -1,0 +1,44 @@
+- heading: "When the load is not in the middle"
+  text:
+    - "A Bernoulli gripper can hold a flat object in the air without touching it. If the center of mass is exactly under the gripper, the object hangs parallel to it, and the gap between them is the same everywhere."
+    - "If the center of mass is a little off to the side, the heavy side hangs lower, and the gap becomes a wedge. The same happens when the robot turns the gripper during the movement. The earlier formulas were made for parallel surfaces only. This paper gives formulas for the wedge."
+  figures:
+    - src: /images/papers/mykhailyshyn2018substantiation-1.webp
+      alt: "Technical drawing: a gripper with a tilted object below it from the side, and the round surface of the object from above with the zones of the air flow"
+      caption: "The gripper with a tilted object from the side (top) and the object from above (bottom): air chamber (1), nozzle (2) and object (3). G is the weight, and L is the distance between the center of mass and the axis of the gripper."
+      source: "Fig. 1 of the authors' manuscript, Transport Means 2018"
+      size: 693x1000
+- heading: "Air that is faster than sound"
+  text:
+    - "The air flows through the nozzle into a gap of only 0.2 to 0.3 mm. At the edge of the nozzle it reaches the speed of sound. A supply pressure of 30 kPa above the surrounding air is already enough for this. Then the air spreads out in all directions, becomes even faster, and its pressure falls far below the pressure of the surrounding air. This vacuum holds the object."
+    - "The fast flow ends suddenly in a shock wave. In the example of the paper this happens 11 to 12 mm from the center. Behind it the air is slower, and the pressure is again close to the pressure of the surrounding air."
+    - "Because the gap is different in every direction, the formulas divide the flow into narrow sectors, like the slices of a cake."
+  figures:
+    - src: /images/papers/mykhailyshyn2018substantiation-2.svg
+      alt: "Line chart of the air pressure from the nozzle to the edge of the gripper for the wide and the narrow side of the gap"
+      caption: "Pressure on the object on its two sides. On the heavy side the gap is wider and the vacuum is stronger."
+      source: "Chart drawn for this website from the values in Fig. 2 of the authors' manuscript"
+      size: 720x386
+      wide: true
+- heading: "How the object finds its balance"
+  text:
+    - "The vacuum is stronger where the gap is wider, and this is the heavy side. So the air itself holds up the heavy side. The object is in balance when two conditions are met: the lifting force is as large as the weight, and the uneven vacuum balances the load that is off to the side."
+    - "The farther the center of mass is from the axis, the more uneven the vacuum has to be, and the more the object tilts."
+  points:
+    - "Example: an object with a weight of 4 N (about 0.4 kg) under a gripper with a diameter of 60 mm. If its center of mass is about 5 mm off, it hangs 0.025 mm lower at the edge of the gripper than in the middle. At about 19 mm it is 0.075 mm."
+    - "The lighter the object, the farther its center of mass may be off."
+    - "If the object is as heavy as the gripper can carry, its center of mass has to be in the middle."
+  figures:
+    - src: /images/papers/mykhailyshyn2018substantiation-3.webp
+      alt: "Chart with blue curves for the lifting force, red curves for the distance of the center of mass and green arrows between them"
+      caption: "Chart for finding the position of an object. The green arrows show an object of 4 N: for five different tilts (δ) they lead to the distance L of its center of mass."
+      source: "Fig. 3 of the authors' manuscript, Transport Means 2018"
+      size: 1400x675
+      wide: true
+- heading: "What it means in practice"
+  text:
+    - "The center of mass should be as close to the axis of the gripper as possible. Then the object is held steadily and reliably while the robot moves. If this is not possible, the paper names other ways:"
+  points:
+    - "a stronger gripper, or less acceleration when the robot starts and stops"
+    - "several grippers on one frame"
+    - "a special shape of the surface of the gripper"

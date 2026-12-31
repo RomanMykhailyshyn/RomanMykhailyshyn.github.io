@@ -5,6 +5,7 @@ type: "Conference Proceedings Talk"
 permalink: /talks/2018-Substantiation of Bernoulli Grippers Parameters at Non-Contact Transportation of Objects with a Displaced Center of Mass
 venue: "22nd International Scientific Conference Transport Means"
 date: 2018-10-03
+last_modified_at: 2026-12-31
 location: "Trakai, Lithuania"
 citation: 'R. Mykhailyshyn, V. Savkiv, F. Duchon, P. Maruschak, O. Prentkovskis, (2018). &quot;Substantiation of Bernoulli Grippers Parameters at Non-Contact Transportation of Objects with a Displaced Center of Mass.&quot; <i>22nd International Scientific Conference Transport Means</i>. 1370-1375.'
 paperurl: "https://www.researchgate.net/profile/Roman-Mykhailyshyn/publication/328772727_Substantiation_of_Bernoulli_Grippers_Parameters_at_Non-Contact_Transportation_of_Objects_with_a_Displaced_Center_of_Mass/links/5be1fdc992851c6b27ab2e08/Substantiation-of-Bernoulli-Grippers-Parameters-at-Non-Contact-Transportation-of-Objects-with-a-Displaced-Center-of-Mass.pdf"
@@ -14,8 +15,10 @@ authors: ["R. Mykhailyshyn", "V. Savkiv", "F. Duchon", "P. Maruschak", "O. Prent
 topics: [pneumatic]
 takeaway: "Formulas for the pressure, force and torque of a Bernoulli gripper that carries a flat object whose center of mass is off-center."
 question: "How does a Bernoulli gripper hold a flat object whose center of mass is off-center?"
-answer: "The object is no longer parallel to the gripper, so the pressure in the gap becomes uneven. How uneven depends on how far the center of mass is displaced. The paper gives formulas for the pressure, the force and the torque."
-basis: abstract
+answer: "The object hangs at a small angle, and the gap becomes a wedge. The vacuum is stronger on the heavy side, where the gap is wider, and this keeps the object in balance. The paper gives formulas for the pressure, the force and the torque, and a chart to find the position of the object."
+tested: "Calculation for a gripper with a diameter of 60 mm and a nozzle of 6 mm."
+limits: "The results are calculated, not measured."
+basis: authors' manuscript
 related_works:
   - key: savkiv2019gasdynamic
     why: "the later journal article on this topic"

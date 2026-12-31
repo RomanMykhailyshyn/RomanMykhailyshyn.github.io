@@ -79,5 +79,5 @@
       size: 1000x969
 - heading: "Build it yourself"
   text:
-    - "The project page has the CAD files, the purchase list, a guide for the assembly and the code. According to the purchase list, the parts cost about $2,350 without tools."
+    - "The project page has the CAD files, the purchase list, a guide for the assembly and the code. They are under the MIT license, so anyone may use, change and share them. According to the purchase list, the parts cost about $2,350 without tools."
     - "ARTiS is also listed among the open-source hardware designs on robot-manipulation.org. This is the website of the COMPARE ecosystem, which brings together open-source products and benchmarks for robot manipulation."
