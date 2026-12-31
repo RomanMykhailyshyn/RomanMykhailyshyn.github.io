@@ -75,6 +75,10 @@ Fellowships and Awards
 * 2020:        Award of Ternopil City Council in the nomination "Young scientists and researchers", Ukraine
 * 2018:        Award of Ternopil Regional State Administration and Ternopil Regional Council on the occasion of Science Day, Ukraine
 
+Organizing Activities
+======
+* 2026: Organizer, [1st International Workshop on Industrial Applications of Robot Learning](https://aistairc.github.io/IROS2026-workshop/), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, USA
+
 Reviewing Journal Activities
 ======
 * 2024: Reviewer IEEE Robotics and Automation Letters
