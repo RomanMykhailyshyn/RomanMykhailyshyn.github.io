@@ -139,16 +139,16 @@ def check_records(records):
 
 
 def read_tutorials(keys):
-    """The tutorials: pages and projects with the line tutorial: true"""
+    """The tutorials: pages with the line tutorial: true"""
     tutorials = []
-    for path in sorted([*(ROOT / "_pages").glob("*.md"), *(ROOT / "_portfolio").glob("*.md")]):
+    for path in sorted((ROOT / "_pages").glob("*.md")):
         head = re.match(r"---\r?\n(.*?)\r?\n---", path.read_text(encoding="utf-8"), re.S)
         if not head or not re.search(r"^tutorial:\s*true", head[1], re.M):
             continue
         name = f"{path.parent.name}/{path.name}"
         f = {k: value(v) for k, v in re.findall(r"^(\w+):[ \t]*(.*?)[ \t]*\r?$", head[1], re.M)}
         f["research"] = re.findall(r"^\s+- key:\s*(\S+)", head[1], re.M)
-        for field in ("title", "permalink", "description", "share_image", "share_alt", "last_modified_at", "research"):
+        for field in ("title", "permalink", "description", "share_image", "share_alt", "project", "last_modified_at", "research"):
             if not f.get(field):
                 error(name, f"{field} is missing")
         for key in f["research"]:
@@ -160,11 +160,8 @@ def read_tutorials(keys):
             error(name, f"description has {len(f['description'])} characters, search engines show up to 160")
         if not (ROOT / "images" / f.get("share_image", "")).is_file():
             error(name, f"picture does not exist: images/{f.get('share_image')}")
-        if path.parent.name == "_pages":
-            if not f.get("project"):
-                error(name, "project is missing")
-            if len(re.findall(r"^\s+- key:.*\r?\n\s+why: \".+\"", head[1], re.M)) != len(f["research"]):
-                error(name, "every paper in research needs the line why, in double quotes")
+        if len(re.findall(r"^\s+- key:.*\r?\n\s+why: \".+\"", head[1], re.M)) != len(f["research"]):
+            error(name, "every paper in research needs the line why, in double quotes")
         tutorials.append((name, f))
     return tutorials
 

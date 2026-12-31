@@ -50,7 +50,7 @@ All pages of this site. For search engines there is an [XML version](/sitemap.xm
 
 <h2>Tutorials</h2>
 <ul>
-  {% assign tutorials = site.portfolio | concat: site.pages | where: "tutorial", true | sort: "order", "last" %}
+  {% assign tutorials = site.pages | where: "tutorial", true | sort: "order", "last" %}
   {% for tutorial in tutorials %}<li><a href="{{ tutorial.url }}">{{ tutorial.title }}</a></li>
   {% endfor %}
 </ul>

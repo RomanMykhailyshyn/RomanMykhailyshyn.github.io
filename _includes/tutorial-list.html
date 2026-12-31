@@ -3,7 +3,7 @@
   They stand in the order of the number in "order".
 {% endcomment %}
 {% include base_path %}
-{% assign tutorials = site.portfolio | concat: site.pages | where: "tutorial", true | sort: "order", "last" %}
+{% assign tutorials = site.pages | where: "tutorial", true | sort: "order", "last" %}
 <div class="projects">
 {% for tutorial in tutorials %}
 <article class="project">

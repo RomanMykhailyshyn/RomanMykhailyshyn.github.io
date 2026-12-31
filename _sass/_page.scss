@@ -500,6 +500,50 @@
   }
 }
 
+/* results of a project: two pictures beside each other, on phones below each other, each with a short text */
+.page__content .project-results {
+  display: grid;
+  gap: 1.8em 2em;
+  margin: 1.2em 0 1.8em;
+
+  @include breakpoint($small) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  figure {
+    display: block;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .project-figure {
+    margin: 0 0 0.8em;
+    padding: 0.8em;
+    aspect-ratio: 3 / 2;
+  }
+
+  > figure > a {
+    border-bottom: 0;
+  }
+
+  figcaption {
+    margin: 0;
+    color: $text-color;
+    font-family: $global-font-family;
+    font-size: 0.95rem;
+    line-height: 1.5;
+
+    a {
+      border-bottom: 1px solid;
+      color: $link-color;
+
+      &:hover {
+        color: $link-color-hover;
+      }
+    }
+  }
+}
+
 /*
    Paper pages: the summary at the top and the list of related works
    ========================================================================== */

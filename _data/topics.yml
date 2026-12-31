@@ -2,7 +2,7 @@
 # project: the page of the project that covers the topic; it then shows its papers with one sentence about each (optional)
 - id: pneumatic
   title: "Bernoulli and other pneumatic grippers"
-  project: /bernoulli-gripper/
+  project: /portfolio/portfolio-6/
 - id: deformable
   title: "Grasping fabric and other deformable materials"
   project: /portfolio/portfolio-1/

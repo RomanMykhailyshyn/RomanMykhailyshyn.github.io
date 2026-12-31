@@ -30,7 +30,7 @@ related_works:
   - key: mykhailyshyn2023optimization
     why: "what this other paper adds"
 ---
-[Project page](https://romanmykhailyshyn.github.io/bernoulli-gripper/)
+[Project page](https://romanmykhailyshyn.github.io/portfolio/portfolio-6/)
 [Download paper here](https://doi.org/10.1234/abc.2027.001)
 
 The abstract of the paper.
@@ -125,7 +125,8 @@ Do not add it for small corrections.
 ## Add one new tutorial
 
 A tutorial answers one practical question for engineers, for example `/bernoulli-gripper/`. Write one only if several of your own papers
-answer the question. Create the file `_pages/tutorial-shortname.md`:
+answer the question. It is a page of its own and does not replace the page of a project, which keeps its funding, collaboration, results
+and publications. Create the file `_pages/tutorial-shortname.md`:
 
 ```yaml
 ---
