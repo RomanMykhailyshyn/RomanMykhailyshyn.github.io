@@ -44,4 +44,12 @@ sitemap: false
 ## About
 
 - [Home page]({{ "/" | absolute_url }}): research areas, affiliation and contact
-- [CV]({{ "/cv/" | absolute_url }})
+- [CV]({{ "/cv/" | absolute_url }}): education, positions, awards, editorial appointments and professional service
+
+## Editorial appointments and professional service
+
+{% for group in site.data.service -%}
+{% for item in group.entries -%}
+- {{ item.from }}{% if item.to %} to {{ item.to }}{% endif %}: {{ item.role }}, {{ item.name }}{% if item.detail %}, {{ item.detail }}{% endif %}
+{% endfor -%}
+{% endfor -%}

@@ -75,6 +75,9 @@ Fellowships and Awards
 * 2020:        Award of Ternopil City Council in the nomination "Young scientists and researchers", Ukraine
 * 2018:        Award of Ternopil Regional State Administration and Ternopil Regional Council on the occasion of Science Day, Ukraine
 
+Editorial Appointments and Professional Service
+======
+{% include service-list.html %}
 Organizing Activities
 ======
 * 2026: Organizer, [1st International Workshop on Industrial Applications of Robot Learning](https://aistairc.github.io/IROS2026-workshop/), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, USA
@@ -94,19 +97,6 @@ Reviewing Journal Activities
 * 2019: Reviewer Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science, SAGE Publishing
 * 2019: Reviewer International Journal of Advanced Robotic Systems, SAGE Publishing
 * 2018: Reviewer IEEE Access, Institute of Electrical and Electronics Engineers Inc. (IEEE)
-
-Editing Activities
-======
-* 2022: Editor, Transport
-* 2022: Topical Advisory Panel Member, Machines
-* 2022:  Selection Committee for the Fulbright Program (Visiting Scholar)
-* 2022: Review Editor, Frontiers in Robotics and AI
-* 2022-2023:   Special Issue Guest Editor, Robotics
-* 2021:  Grant Reviewer, Ministry of Education and Science Ukraine
-* 2021:  Reviewer of Projects under the Fulbright Program (Graduate Student, Research and Development, Visiting Scholar)
-
-
-
 
 Publications
 ======

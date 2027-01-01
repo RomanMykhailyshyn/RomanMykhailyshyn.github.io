@@ -1,0 +1,7 @@
+{% comment %} The appointments of _data/service.yml as lists for the CV page {% endcomment %}
+{% for group in site.data.service %}
+### {{ group.title }}
+{% for item in group.entries %}
+* {{ item.from }}{% if item.to %} - {{ item.to | capitalize }}{% endif %}: {{ item.role }}, {% if item.url %}[{{ item.name }}]({{ item.url }}){% else %}{{ item.name }}{% endif %}{% if item.detail %}, {{ item.detail }}{% endif %}{% if item.news %} ([news]({{ item.news }})){% endif %}{% endfor %}
+
+{% endfor %}

@@ -171,6 +171,28 @@ and what was measured, and what is not known. The other tutorials show the style
 These places update themselves: the Tutorials page, the line "Tutorial" on the project page and on the page of each paper, the
 sitemap page, `/llms.txt`, both sitemaps for search engines and the data for them.
 
+## Add an editorial appointment or a news post
+
+**Appointment** (editor, panel, committee, society): add it to `_data/service.yml`. The CV page, `/llms.txt` and the data for search
+engines are made from this file. Never write anything about single manuscripts, authors, reviews or decisions.
+
+**News post:** create the file `_posts/2027-03-15-ShortName.md`:
+
+```yaml
+---
+title: 'What happened'
+date: 2027-03-15
+permalink: /posts/2027/3/ShortName/
+description: 'One sentence with your full name, up to 160 characters.'
+tags:
+  - editorial service
+---
+The text. The first paragraph is shown on the News page.
+```
+
+`date` is the day of the event. If only its year is known, write the first day of the year and add `posted: 2027-04-01`, the day when
+you wrote the post: the pages then show only the year, and search engines get the real date of the post.
+
 ## Check a build on this computer
 
 With Ruby and the gems of the `Gemfile`:

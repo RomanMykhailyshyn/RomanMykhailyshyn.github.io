@@ -96,6 +96,14 @@
       "@id": {{ person_id | jsonify }},
       "name": {{ site.name | jsonify }},
       "url": {{ home_url | jsonify }},
+      {% if page.url == "/cv/" %}
+      "hasOccupation": [
+        {% for group in site.data.service %}{% assign last_group = forloop.last %}{% for item in group.entries %}
+        { "@type": "Role", "roleName": {{ item.role | jsonify }}, "startDate": "{{ item.from }}",{% if item.to != "present" %} "endDate": "{{ item.to | default: item.from }}",{% endif %}
+          "hasOccupation": { "@type": "Occupation", "name": {{ item.role | append: ", " | append: item.name | jsonify }} } }{% unless last_group and forloop.last %},{% endunless %}
+        {% endfor %}{% endfor %}
+      ],
+      {% endif %}
       "sameAs": {{ site.social.links | jsonify }}
     },
     {% if page.cite_key %}
@@ -176,7 +184,9 @@
       "@id": {{ page_url | append: "#post" | jsonify }},
       "url": {{ page_url | jsonify }},
       "headline": {{ plain_title | jsonify }},
-      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "datePublished": {{ page.posted | default: page.date | date_to_xmlschema | jsonify }},
+      {% if page.description %}"description": {{ page.description | jsonify }},{% endif %}
+      {% if page.tags contains "editorial service" %}"about": { "@id": {{ person_id | jsonify }} },{% endif %}
       "image": {{ seo_image | jsonify }},
       "author": { "@id": {{ person_id | jsonify }} },
       "publisher": { "@id": {{ person_id | jsonify }} }

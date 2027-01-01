@@ -1,0 +1,114 @@
+# Editorial appointments and professional service. The CV page, /llms.txt and the data for search engines are made from this file.
+# from, to: the years; to: present = still running; no "to" = one year only. Write only appointments that may be public.
+# url: the official page of the journal, conference or organization (optional). news: the article on this site (optional).
+# detail: an addition after the name (optional). Newest first in each group.
+- title: "Journal Associate Editor"
+  entries:
+    - from: 2026
+      to: 2029
+      role: "Associate Editor"
+      name: "IEEE/ASME Transactions on Mechatronics"
+      url: "http://www.ieee-asme-mechatronics.info/editorial-board-members/"
+      news: /posts/2026/TMECH-Associate-Editor/
+    - from: 2025
+      to: present
+      role: "Associate Editor"
+      name: "Frontiers in Robotics and AI"
+      detail: "section Industrial Robotics and Automation"
+      url: "https://www.frontiersin.org/journals/robotics-and-ai/sections/industrial-robotics-and-automation/editors"
+- title: "Conference Associate Editor"
+  entries:
+    - from: 2027
+      role: "Associate Editor"
+      name: "IEEE International Conference on Robotics and Automation (ICRA)"
+      url: "https://2027.ieee-icra.org/"
+      news: /posts/2027/Conference-Associate-Editor/
+    - from: 2027
+      role: "Associate Editor"
+      name: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+      url: "https://2027.ieee-iros.org/"
+      news: /posts/2027/Conference-Associate-Editor/
+    - from: 2027
+      role: "Associate Editor"
+      name: "IEEE/SICE International Symposium on System Integration (SII)"
+      url: "https://sii2027.sice-si.org/"
+      news: /posts/2027/Conference-Associate-Editor/
+    - from: 2026
+      role: "Associate Editor"
+      name: "IEEE International Conference on Robotics and Automation (ICRA)"
+      url: "https://2026.ieee-icra.org/"
+    - from: 2026
+      role: "Associate Editor"
+      name: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+      url: "https://2026.ieee-iros.org/"
+    - from: 2026
+      role: "Associate Editor"
+      name: "IEEE/SICE International Symposium on System Integration (SII)"
+      url: "https://sice-si.org/SII2026/"
+    - from: 2025
+      role: "Associate Editor"
+      name: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+    - from: 2025
+      role: "Associate Editor"
+      name: "IEEE International Conference on Advanced Robotics and its Social Impacts (ARSO)"
+- title: "Editorial Board Membership"
+  entries:
+    - from: 2023
+      to: present
+      role: "Editorial Board Member"
+      name: "Transport"
+      detail: "VILNIUS TECH"
+      url: "https://journals.vilniustech.lt/index.php/transport/editorialboard"
+    - from: 2022
+      role: "Review Editor"
+      name: "Frontiers in Robotics and AI"
+- title: "Guest Editor"
+  entries:
+    - from: 2024
+      to: 2026
+      role: "Guest Editor"
+      name: "Special Issue “Advanced Grasping and Motion Control Solutions: 2nd Edition”"
+      detail: "Robotics, MDPI"
+      url: "https://www.mdpi.com/journal/robotics/special_issues/Grasping_Control_V2"
+      news: /posts/2024/Robotics-Guest-Editor/
+    - from: 2022
+      to: 2024
+      role: "Guest Editor"
+      name: "Special Issue “Advanced Grasping and Motion Control Solutions”"
+      detail: "Robotics, MDPI"
+      url: "https://www.mdpi.com/journal/robotics/special_issues/1G490RSDI8"
+      news: /posts/2024/Robotics-Guest-Editor/
+- title: "Topical Advisory Panels"
+  entries:
+    - from: 2024
+      to: present
+      role: "Topical Advisory Panel Member"
+      name: "Robotics"
+      detail: "MDPI"
+      url: "https://www.mdpi.com/journal/robotics/topical_advisory_panel"
+    - from: 2023
+      to: present
+      role: "Topical Advisory Panel Member"
+      name: "Machines"
+      detail: "MDPI"
+      url: "https://www.mdpi.com/journal/machines/topical_advisory_panel"
+- title: "Professional Society Leadership"
+  entries:
+    - from: 2024
+      to: present
+      role: "Awards and Recognition Chair"
+      name: "IEEE Ukraine Section"
+      url: "https://ieee.org.ua/section-executive-committee/"
+- title: "Scientific and Grant Review Committees"
+  entries:
+    - from: 2022
+      to: present
+      role: "Selection Committee Member"
+      name: "Fulbright Visiting Scholar Program"
+    - from: 2021
+      to: present
+      role: "Grant Reviewer"
+      name: "Ministry of Education and Science of Ukraine"
+    - from: 2021
+      role: "Reviewer of Projects"
+      name: "Fulbright Program (Graduate Student, Research and Development, Visiting Scholar)"

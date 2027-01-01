@@ -7,7 +7,7 @@
   {% include entry-picture.html %}
   <div class="publication__body">
     <h3 class="publication__title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a></h3>
-    <p class="publication__source"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+    <p class="publication__source">{% if post.posted %}<time datetime="{{ post.date | date: "%Y" }}">{{ post.date | date: "%Y" }}</time>{% else %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>{% endif %}</p>
     {% unless include.short %}<div class="publication__text">{{ intro }}</div>{% endunless %}
   </div>
 </article>
