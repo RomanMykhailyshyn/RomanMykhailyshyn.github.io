@@ -81,6 +81,7 @@ Editorial Appointments and Professional Service
 Organizing Activities
 ======
 * 2026: Organizer, [1st International Workshop on Industrial Applications of Robot Learning](https://aistairc.github.io/IROS2026-workshop/), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, USA
+* 2022: Member of the organizing team, [Texas Robotics Symposium 2022](/posts/2022/11/Texas-Robotics-Symposium/), The University of Texas at Austin, Austin, USA
 
 Reviewing Journal Activities
 ======
